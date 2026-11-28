@@ -63,7 +63,9 @@
   .avatar-characters {grid-template-columns: 1fr;}
 }
 @media(max-width:380px){.avatar-builder .avatar-controls {grid-template-columns:1fr;}}
-
+.avatar-editor > details {
+    display: none;
+}
 </style>
 
 <div class="avatar-characters">
