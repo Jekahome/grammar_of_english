@@ -139,10 +139,8 @@ class PracticeWords {
             <span> choose the correct answer:</br>
             ${quiz_html}
             </span>
-            </br>
-
+            <span class="icon mic-btn-${this.#el_exercise_control.id}">🎙️ pronunciation check </span></br></br></br>
             <span class="icon next-btn-${this.#el_exercise_control.id}">⏭️ next </span></br></br>
-            <span class="icon mic-btn-${this.#el_exercise_control.id}">🎙️ pronunciation check </span>
         `;
         
         this.#el_exercise_control.innerHTML = `<p>${control}</p>`;

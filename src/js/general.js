@@ -436,6 +436,9 @@ const a1_words_nouns = [
     ["indian", "indians", "", "индиец", 2000, "My friend is an Indian."],
     ["hundred", "hundreds", "", "сотня", 500, "There are one hundred pages in this book."],
     ["frog", "frogs", "", "лягушка", 2000, "The frog is green."],
+    ["beer", "beers", "", "пиво, сорт пива, бокал пива", 1000, "He drinks a beer with dinner."],
+    ["dentist", "dentists", "", "стоматолог", 2000, "I have an appointment with the dentist."],
+    
 ];
 
 
@@ -2149,12 +2152,32 @@ const a2_words_nouns = [
   ["parrot","parrots","","попугай",1000, "The parrot can say a few words."],
   ["gardener","gardeners","","садовник",1000, "The gardener waters the flowers."],
   ["glove", "gloves", "перчатки", 3080, "He wore a glove to protect his injured hand."],
-
-  ["rucksack", "rucksacks", "рюкзак", 5000, "I put my books in my rucksack."],
   ["earring", "earrings", "серьга", 5000, "She is wearing gold earrings."],
   ["bracelet", "bracelets", "браслет", 5000, "He gave her a silver bracelet."],
+  ["snack", "snacks", "лёгкая закуска", 2000, "I have a snack in the afternoon."],
+  ["cereal", "cereals", "хлопья, сухой завтрак; зерновые культуры", 2000, "I eat cereal for breakfast."],
+  ["housework", "", "работа по дому, домашние дела", 3000, "I do the housework every Saturday."],
+  ["cycling", "", "езда на велосипеде, велоспорт", 3000, "Cycling is good exercise."],
+  ["haircut", "haircuts", "стрижка, причёска", 3000, "I need a haircut."],
+  ["pancake", "pancakes", "блины, оладьи", 2000, "I like pancakes with honey."],
+  ["calculator", "calculators", "калькулятор", 3000, "I use a calculator at school."],
+  ["keyboard", "keyboards", "клавиатура", 2000, "My keyboard is new."],
+  ["shampoo", "shampoos", "шампунь", 3000, "This shampoo smells nice."],
+  ["violin", "violins", "скрипка", 3000, "She plays the violin."],
+  ["tax", "taxes", "налог", 500, "I pay tax every year."],
+  ["password", "passwords", "пароль", 2000, "I forgot my password."],
+  ["tyre", "tyres", "автомобильная шина", 3000, "My car has a flat tyre."],
+  ["motorway", "motorways", "автомагистраль", 3000, "We drive on the motorway."],
+  ["jumper", "jumpers", "свитер, джемпер, прыгающий человек", 2000, "He is wearing a blue jumper."],
+  ["timetable", "timetables", "расписание, график", 2000, "I check my timetable every morning."],
+  ["vocabulary", "", "словарный запас, лексика", 2000, "I learn new vocabulary every day."],
+  ["pronunciation", "pronunciations", "произношение", 2000, "English pronunciation is difficult for me."],
+  ["bedsheet", "bedsheets", "простыня", 4000, "I change my bedsheet every week."],
+  ["charger", "chargers", "зарядное устройство", 3000, "Where is my phone charger?"],
+  ["backpack", "backpacks", "рюкзак", 2000, "My backpack is very heavy."],
+  ["rucksack", "rucksacks", "рюкзак", 5000, "I put my books in my rucksack."],
 
-];
+]; 
 
 const a2_words_adverbs = [
     ["still", "все еще,  до сих пор", 126, "I am still at work."],
@@ -3149,6 +3172,11 @@ const b1_words_nouns = [
   ["hedgehog","hedgehogs","","ёж",7000, "A hedgehog was walking across the garden."],
   ["tortoise","tortoises","","сухопутная черепаха",7000, "The tortoise moved slowly across the path."],
   ["jaguar","jaguars","","ягуар",10000, "We saw a jaguar at the wildlife park."],
+  ["marathon","marathons","","марафон",4000, "He runs a marathon every year."],
+  ["audiobook","audiobooks","","аудиокнига",5000, "I listen to an audiobook every evening."],
+  ["smoothie","smoothies","","смузи, густой фруктовый напиток",5000, "I make a smoothie with bananas and milk"],
+  
+  
 ];
 
 const b1_words_verbs = [

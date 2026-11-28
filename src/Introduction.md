@@ -265,6 +265,25 @@ That young man is wearing brown trousers.
 
 > Так же, Сергей Че, предлагает использовать технику Lexical Approach, которая предполагает использовать общие словосоченания и подставлять в предложение другие изучаемые словосочения.
 
+> [Слова которые произносят неверно](https://www.youtube.com/watch?v=aVJXiBKKkmI)
+>
+> * *Hello, Hi, Hope, Heart* - первый звук "x" на выдохе 
+> * *said* - не "сэйд", а "сэд"
+> * *says* - не "сэйз", а "сэз"
+> * *hotel* - без ударения на "o",  а "how + tel"
+> * *vegetables* - произносится как "vej + tuh + bl"
+> * *comfortable* - произносится как "kuhmf + tr + bl"
+> * *Woman* - произносится как "wu + muhn"
+> * *Women* - произносится как "wi + muhn"
+> * *Iron* - произносится как "ai + urn"
+> * *Answer* - произносится буз "w", как "an + sir"
+> * *Jewellery* - произносится буз "w", как "jool + ry"
+> * слова с окончанием *-mb* (*comb, tomb, thumb, bomb, lamb*) произносится без звука "b"
+>    * *comb* - произносится как "kowm"
+
+
+
+
 
 `SPEAK` — учиться/привыкать следует при чтении **вслух** и повторяя за диктором с самопроверкой
 [1](https://www.google.com/intl/en/chrome/demos/speech.html), [2](https://voicenotebook.com/) (проверить в браузере, как распознается речь). 

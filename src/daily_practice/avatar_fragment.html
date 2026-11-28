@@ -1,0 +1,175 @@
+<div class="avatar-builder">
+  <div class="avatar-layout">
+    <div class="avatar-preview">
+    <svg viewBox="-50 0 400 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Customizable cartoon character">
+        <defs><clipPath id="bodyClip"><path d="M94 235 Q75 239 61 278 L39 370 H261 L239 278 Q225 239 206 235 Q150 255 94 235Z"/></clipPath></defs>
+        <!-- Character is built from separate scalable SVG layers. -->
+        <defs>
+        <clipPath id="torsoPatternClip"><path d="M105 241 Q118 231 130 231 Q150 254 170 231 Q182 231 195 241 L197 385 Q150 397 103 385Z"/></clipPath>
+        <pattern id="pat-stripes" patternUnits="userSpaceOnUse" width="18" height="18"><rect width="18" height="18" fill="none"/><path d="M5 0V18" stroke="#fff" stroke-width="6" opacity=".7"/></pattern>
+        <pattern id="pat-check" patternUnits="userSpaceOnUse" width="24" height="24"><path d="M0 8H24 M8 0V24" stroke="#fff" opacity=".62" stroke-width="5"/></pattern>
+        <pattern id="pat-dots" patternUnits="userSpaceOnUse" width="22" height="22"><circle cx="11" cy="11" r="4.5" fill="#fff" opacity=".77"/></pattern>
+        </defs>
+        <g id="character">
+        <!-- Lower body: pants, shorts, skirts, legs and shoes -->
+        <ellipse cx="150" cy="613" rx="104" ry="11" fill="#1c2730" opacity=".10"/>
+        <g id="lower-body" stroke="#26232a" stroke-width="3" stroke-linejoin="round">
+        <g data-bottom="jeans" hidden>
+            <path d="M99 361 L201 361 L199 566 L157 566 L150 410 L143 566 L101 566Z" fill="var(--bottom)"/>
+            <path d="M150 384 L150 409 M107 387 L193 387 M106 550 L143 550 M157 550 L195 550" fill="none" stroke="#25252b" stroke-width="2" opacity=".45"/>
+        </g>
+        <g data-bottom="trousers" hidden>
+            <path d="M99 361 L201 361 L199 566 L157 566 L150 414 L143 566 L101 566Z" fill="var(--bottom)"/>
+            <path d="M150 384 L150 415" fill="none" stroke="#26232a" stroke-width="2"/>
+        </g>
+        <g data-bottom="shorts" hidden>
+            <path d="M99 361 L201 361 L202 432 L154 432 L150 403 L146 432 L98 432Z" fill="var(--bottom)"/>
+            <path d="M150 386 V408" fill="none"/>
+            <path d="M107 431 L104 566 L141 566 L145 432 M156 432 L159 566 L196 566 L193 431" fill="var(--skin)"/>
+        </g>
+        <g data-bottom="skirt" hidden>
+            <path d="M109 376 L103 566 L142 566 L145 405 L155 405 L158 566 L197 566 L191 376Z" fill="var(--skin)"/>
+            <path d="M111 354 L189 354 L230 448 Q150 467 70 448Z" fill="var(--bottom)"/>
+            <path d="M111 378 Q150 389 189 378" fill="none" stroke="#26232a" stroke-width="2"/>
+        </g>
+        </g>
+        <!-- Socks between trousers and footwear -->
+        <g id="socks" hidden stroke="#28252b" stroke-width="2"><path d="M102 523 L144 523 L143 573 L101 573Z M156 523 L198 523 L199 573 L157 573Z" fill="var(--socks)"/><path d="M102 540H144 M156 540H198" fill="none" stroke="#eee" stroke-width="4"/></g>
+        <!-- Footwear -->
+        <g id="shoes" stroke="#26232a" stroke-width="3" stroke-linejoin="round">
+        <g data-shoes="sneakers" hidden>
+            <path d="M100 555 L145 555 L145 598 Q143 610 128 610 L65 610 Q53 602 66 591 L101 578Z" fill="var(--shoes)"/>
+            <path d="M155 555 L200 555 L199 578 L234 591 Q247 602 235 610 L172 610 Q157 610 155 598Z" fill="var(--shoes)"/>
+            <path d="M69 603 H143 M157 603 H232" stroke="#fff" stroke-width="5"/>
+            <path d="M107 582 L131 582 M104 591 L130 591 M169 582 L193 582 M170 591 L196 591" stroke="#fff" stroke-width="3"/>
+        </g>
+        <g data-shoes="boots" hidden>
+            <path d="M99 522 L145 522 L145 598 Q143 611 126 611 L65 611 Q51 602 67 591 L99 581Z" fill="var(--shoes)"/>
+            <path d="M155 522 L201 522 L201 581 L233 591 Q249 602 235 611 L174 611 Q157 611 155 598Z" fill="var(--shoes)"/>
+            <path d="M65 603 H143 M157 603 H235" stroke="#26232a" stroke-width="4"/>
+        </g>
+        <g data-shoes="flats" hidden>
+            <path d="M100 577 L144 577 L146 603 Q145 610 129 610 L66 610 Q58 599 72 590Z" fill="var(--shoes)"/>
+            <path d="M156 577 L200 577 L228 590 Q242 599 234 610 L171 610 Q155 610 154 603Z" fill="var(--shoes)"/>
+        </g>
+        </g>
+        <!-- Back hair and body -->
+        <g id="hair-back"><g data-hair="long" hidden><path d="M65 112 Q48 31 150 30 Q251 31 235 112 L249 288 Q218 309 201 271 L193 158 H107 L99 271 Q77 309 51 288Z" fill="var(--hair)" stroke="#26232a" stroke-width="3"/></g><g data-hair="bob" hidden><path d="M65 115 Q48 31 150 30 Q251 31 235 115 L238 236 Q207 260 192 221 L190 163 H110 L108 221 Q93 260 62 236Z" fill="var(--hair)" stroke="#26232a" stroke-width="3"/></g><g data-hair="ponytail" hidden><path d="M207 83 Q271 74 262 153 Q277 204 233 240 Q215 239 226 199 Q247 153 207 125Z" fill="var(--hair)" stroke="#26232a" stroke-width="3"/></g></g>
+        <g id="body" stroke="#26232a" stroke-width="3" stroke-linejoin="round">
+        <!-- arms behind the shirt, separate sleeves and hands -->
+        <path d="M96 244 Q69 245 58 274 L43 358 Q40 372 54 377 L71 380 Q85 374 83 358 Q88 325 91 305 Q98 273 96 244Z" fill="var(--arm-color)"/>
+        <path d="M204 244 Q231 245 242 274 L257 358 Q260 372 246 377 L229 380 Q215 374 217 358 Q212 325 209 305 Q202 273 204 244Z" fill="var(--arm-color)"/>
+        <!-- shirt body -->
+        <path d="M93 244 Q111 231 130 231 Q150 254 170 231 Q189 231 207 244 L209 385 Q150 397 91 385Z" fill="var(--clothes)"/>
+        <g data-clothing="tanktop" hidden>
+        <!-- Skin-coloured armholes cover the default shirt shoulders. -->
+        <path d="M89 241 L120 231 L116 290 L92 307 L73 290Z M180 231 L211 241 L227 290 L208 307 L184 290Z" fill="var(--skin)" stroke="none"/>
+        <!-- Narrow straps, bare shoulders, and a sleeveless fitted top. -->
+        <path d="M118 231 L130 231 Q132 252 150 256 Q168 252 170 231 L182 231 L185 275 L187 382 Q150 392 113 382 L115 275Z" fill="var(--clothes)" stroke="#26232a" stroke-width="2.5"/>
+        <path d="M130 231 Q150 268 170 231" fill="none" stroke="#26232a" stroke-width="2"/>
+        </g>
+        <g data-clothing="tshirt" hidden><path d="M121 231 Q150 265 179 231" fill="none" stroke="#26232a" stroke-width="3"/><path d="M59 293 L85 300 M215 300 L241 293" stroke="#26232a" stroke-width="2"/></g>
+        <g data-clothing="sweater" hidden><path d="M118 232 Q150 271 182 232" fill="none" stroke="#26232a" stroke-width="4"/><path d="M92 375 H208 M48 348 L79 354 M221 354 L252 348" fill="none" stroke="#26232a" stroke-width="4"/></g>
+        <g data-clothing="hoodie" hidden><path d="M112 234 Q106 281 150 286 Q194 281 188 234" fill="none" stroke="#26232a" stroke-width="4"/><path d="M128 287 V315 M172 287 V315" fill="none" stroke="white" stroke-width="3"/><path d="M110 345 Q150 337 190 345 V375 H110Z" fill="none" stroke="#26232a" stroke-width="2.5"/></g>
+        <g data-clothing="shirt" hidden><path d="M115 231 L149 265 L132 275 L105 249Z M185 231 L151 265 L168 275 L195 249Z" fill="white" stroke="#26232a" stroke-width="2"/><path d="M150 266 V389" stroke="#26232a" stroke-width="2.5"/><circle cx="157" cy="299" r="2.6" fill="#26232a"/><circle cx="157" cy="335" r="2.6" fill="#26232a"/></g>
+        <g data-clothing="jacket" hidden><path d="M110 233 L150 276 L190 233 L207 244 L181 316 L152 285 L119 316 L93 244Z" fill="var(--jacket)" stroke="#26232a" stroke-width="2.5"/><path d="M150 283 V390 M101 354 H131 M170 354 H199" fill="none" stroke="#26232a" stroke-width="2.5"/></g>
+        <g data-clothing="dress" hidden><path d="M98 245 Q150 270 202 245 L200 348 L242 446 Q150 461 58 446 L100 348Z" fill="var(--clothes)" stroke="#26232a" stroke-width="3"/><path d="M100 349 Q150 360 200 349" fill="none" stroke="#26232a" stroke-width="2.5"/><path d="M117 231 Q150 263 183 231" fill="none" stroke="#26232a" stroke-width="2.5"/></g>
+        </g>
+        <!-- Clothing patterns stay clipped to the torso -->
+        <g id="patterns" clip-path="url(#torsoPatternClip)" pointer-events="none">
+        <rect x="103" y="229" width="94" height="170" data-pattern="striped" fill="url(#pat-stripes)" hidden/>
+        <rect x="103" y="229" width="94" height="170" data-pattern="checked" fill="url(#pat-check)" hidden/>
+        <rect x="103" y="229" width="94" height="170" data-pattern="spotted" fill="url(#pat-dots)" hidden/>
+        </g>
+        <!-- Short sleeves: the underlying arms are skin-coloured all the way to the hands. -->
+        <g id="short-sleeves" hidden stroke="#26232a" stroke-width="3" stroke-linejoin="round">
+        <path d="M96 244 Q69 245 58 274 L51 299 L91 307 Q98 273 96 244Z" fill="var(--clothes)"/>
+        <path d="M204 244 Q231 245 242 274 L249 299 L209 307 Q202 273 204 244Z" fill="var(--clothes)"/>
+        </g>
+        <!-- Coat layers over clothes, but under face and accessories -->
+        <g id="outerwear" hidden stroke="#26232a" stroke-width="3" stroke-linejoin="round">
+        <path d="M90 237 Q62 243 50 269 L34 364 L78 374 L89 303 L85 409 Q150 434 215 409 L211 303 L222 374 L266 364 L250 269 Q238 243 210 237 L172 259 L150 273 L128 259Z" fill="var(--coat)"/>
+        <path id="coat-tails" d="M85 387 L78 481 Q150 505 222 481 L215 387Z" fill="var(--coat)"/>
+        <path d="M125 237 L150 279 L116 331 L91 249Z M175 237 L150 279 L184 331 L209 249Z" fill="var(--coat)" stroke-width="2"/>
+        <path d="M150 278 V422" fill="none"/><circle cx="158" cy="321" r="3" fill="#26232a"/><circle cx="158" cy="356" r="3" fill="#26232a"/><circle cx="158" cy="390" r="3" fill="#26232a"/>
+        </g>
+        <!-- Cartoon hands with four distinct rounded fingers. Above coat cuffs so fingers remain visible. -->
+        <g id="hands" transform="translate(0 12)" fill="var(--skin)" stroke="#26232a" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+        <g id="left-hand">
+            <path d="M44 348 L70 353 Q78 363 79 372 Q84 383 76 389 Q70 393 67 387 L69 394 Q71 402 65 404 Q59 406 56 398 L54 388 L57 398 Q58 406 52 407 Q46 407 44 399 L42 388 L43 399 Q43 407 37 407 Q29 405 31 396 L34 382 Q28 389 23 383 Q18 377 28 367Z"/>
+            <path d="M42 388 L43 399 M54 388 L56 398 M66 385 L69 394" fill="none" stroke-width="1.6"/>
+        </g>
+        <use href="#left-hand" transform="translate(300 0) scale(-1 1)"/>
+        <!-- Gold ring on the middle finger of the character's right hand. -->
+        <g id="ring" hidden stroke-linejoin="round" stroke-linecap="round">
+            <path d="M45 391 Q50 394 56 391" fill="none" stroke="#a87315" stroke-width="5"/>
+            <path d="M45 390 Q50 393 56 390" fill="none" stroke="#f1cb54" stroke-width="3"/>
+            <circle cx="50.5" cy="389.7" r="2.8" fill="#fff0a0" stroke="#a87315" stroke-width="0.8"/>
+        </g>
+        </g>
+        <!-- Belt at the waist -->
+        <g id="belt" hidden><rect x="98" y="373" width="104" height="12" rx="2" fill="#45332b" stroke="#292323" stroke-width="2"/><rect x="141" y="371" width="20" height="17" rx="2" fill="#f4ca5d" stroke="#4d3b2d" stroke-width="2"/></g>
+        <!-- Head group: declared in SVG, not dynamically reconstructed by JavaScript -->
+        <g id="head-transform">
+        <!-- Neck, ears, face -->
+        <rect data-avatar-part="neck" x="130" y="218" width="40" height="42" rx="8" fill="var(--skin)" stroke="#26232a" stroke-width="2"/>
+        <ellipse cx="64" cy="151" rx="16" ry="23" fill="var(--skin)" stroke="#26232a" stroke-width="2.5"/><ellipse cx="236" cy="151" rx="16" ry="23" fill="var(--skin)" stroke="#26232a" stroke-width="2.5"/>
+        <ellipse cx="150" cy="146" rx="88" ry="105" fill="var(--skin)" stroke="#26232a" stroke-width="3"/>
+        <g id="face"><g id="left-eye"><ellipse cx="116" cy="139" rx="19" ry="24" fill="white" stroke="#26232a" stroke-width="2.5"/><circle cx="122" cy="141" r="9" fill="var(--eyes)"/><circle cx="123" cy="142" r="4.5" fill="#17151a"/></g><g id="right-eye"><ellipse cx="184" cy="139" rx="19" ry="24" fill="white" stroke="#26232a" stroke-width="2.5"/><circle cx="178" cy="141" r="9" fill="var(--eyes)"/><circle cx="177" cy="142" r="4.5" fill="#17151a"/></g><path d="M150 152 Q140 172 150 177" fill="none" stroke="#26232a" stroke-width="2.3" stroke-linecap="round"/><path d="M127 204 Q150 218 173 204" fill="none" stroke="#26232a" stroke-width="3" stroke-linecap="round"/></g>
+        <g id="freckles" hidden fill="#b46f4b"><circle cx="86" cy="178" r="2.7"/><circle cx="96" cy="183" r="2.4"/><circle cx="105" cy="176" r="2.3"/><circle cx="194" cy="176" r="2.3"/><circle cx="204" cy="183" r="2.4"/><circle cx="214" cy="178" r="2.7"/></g>
+        <!-- Hair foreground -->
+        <g id="hair-front" fill="var(--hair)" stroke="#26232a" stroke-width="3"><g data-hair="short" hidden><path d="M65 115 Q62 34 150 35 Q238 34 235 115 Q208 87 181 94 Q150 73 125 95 Q91 81 65 115Z"/></g><g data-hair="side_part" hidden><path d="M65 115 Q63 30 150 35 Q237 30 235 115 Q208 91 175 86 Q142 94 120 115 Q147 65 125 60 Q95 65 65 115Z"/></g><g data-hair="spiky" hidden><path d="M65 115 L55 75 L85 85 L80 35 L120 65 L140 20 L160 65 L195 30 L190 75 L230 55 L220 95 L235 115 Q200 90 180 95 Q150 75 125 95 Q95 80 65 115Z"/></g><g data-hair="curly" hidden><path d="M65 115 Q40 100 60 75 Q45 40 85 55 Q90 20 125 45 Q150 10 175 45 Q215 20 220 65 Q255 65 235 110 Q205 85 180 95 Q150 70 125 95 Q95 80 65 115Z"/></g><g data-hair="long" hidden><path d="M65 115 Q65 30 150 35 Q235 30 235 115 Q210 85 180 95 Q150 70 125 95 Q90 80 65 115Z"/></g><g data-hair="bob" hidden><path d="M65 115 Q65 30 150 35 Q235 30 235 115 Q210 90 180 95 Q150 70 125 95 Q90 80 65 115Z"/></g><g data-hair="ponytail" hidden><path d="M65 115 Q65 30 150 35 Q235 30 235 115 Q210 90 180 95 Q150 70 125 95 Q90 80 65 115Z"/></g><g data-hair="afro" hidden><path d="M65 125 Q35 110 50 75 Q35 35 75 45 Q75 5 115 30 Q145 0 165 30 Q205 0 220 45 Q265 40 250 85 Q265 120 235 125 Q210 90 180 95 Q150 70 125 95 Q95 80 65 125Z"/></g>
+        <!-- Mohawk: tall central crest with exposed, closely shaved sides. -->
+        <g data-hair="mohawk" hidden>
+        <path d="M106 88 Q110 63 116 55 L111 32 L133 42 L145 8 L156 33 L179 14 L181 49 L199 39 L191 73 L200 96 Q176 76 152 82 Q127 76 106 88Z"/>
+        </g></g>
+        <!-- Optional forehead tattoo, with literal English vocabulary word. -->
+        <g id="tattoo" hidden><text x="190" y="111" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="bold" letter-spacing=".2" fill="#28242b">入れ墨 🦄​</text></g>
+        <!-- Wrinkles help show senior age -->
+        <g id="wrinkles" hidden fill="none" stroke="#8b5a4a" stroke-width="2.2" opacity=".7" stroke-linecap="round"><path d="M92 111 Q113 105 130 110 M171 110 Q188 105 207 111 M86 158 L101 163 M199 163 L214 158 M118 216 Q150 230 181 216"/></g>
+        <!-- Jewelry is in front of clothes and hair -->
+        <g id="necklace" hidden><path d="M110 240 Q115 294 150 300 Q185 294 190 240" fill="none" stroke="#e0a42e" stroke-width="5" stroke-dasharray="2 5" stroke-linecap="round"/><circle cx="150" cy="300" r="7" fill="#f5ca4b" stroke="#916d25" stroke-width="2"/></g>
+        <g id="earrings" hidden><circle cx="62" cy="173" r="5" fill="#f4c64a" stroke="#896e24" stroke-width="1.5"/><circle cx="238" cy="173" r="5" fill="#f4c64a" stroke="#896e24" stroke-width="1.5"/></g>
+        <!-- One large hoop on the character's right ear (left side of the image). -->
+        <g id="single-hoop" hidden><circle cx="62" cy="188" r="15" fill="none" stroke="#a87516" stroke-width="6"/><circle cx="62" cy="188" r="15" fill="none" stroke="#f8d76c" stroke-width="3"/><circle cx="62" cy="173" r="4" fill="#e9bd41" stroke="#81561b" stroke-width="1.5"/></g>
+        <g id="glasses"><g data-glasses="round" hidden><circle cx="116" cy="140" r="27" fill="none" stroke="#27232b" stroke-width="4"/><circle cx="184" cy="140" r="27" fill="none" stroke="#27232b" stroke-width="4"/><path d="M143 140 Q150 134 157 140 M89 136 L67 130 M211 136 L233 130" fill="none" stroke="#27232b" stroke-width="4"/></g><g data-glasses="square" hidden><rect x="88" y="114" width="55" height="49" rx="9" fill="none" stroke="#27232b" stroke-width="4"/><rect x="157" y="114" width="55" height="49" rx="9" fill="none" stroke="#27232b" stroke-width="4"/><path d="M143 139 H157 M88 135 L67 130 M212 135 L233 130" fill="none" stroke="#27232b" stroke-width="4"/></g><g data-glasses="sunglasses" hidden><rect x="87" y="115" width="57" height="48" rx="12" fill="#242936" stroke="#171820" stroke-width="4"/><rect x="156" y="115" width="57" height="48" rx="12" fill="#242936" stroke="#171820" stroke-width="4"/><path d="M144 139 H156 M87 132 L66 127 M213 132 L234 127" stroke="#171820" stroke-width="4"/></g></g>
+        <!-- Necklace, scarf, watches, handbags are independently selectable -->
+        <g id="scarf" hidden stroke="#27232b" stroke-width="2.5"><path d="M109 227 Q150 257 191 227 L195 251 Q150 284 105 251Z" fill="var(--scarf)"/><path d="M169 253 L185 340 L155 349 L149 264Z" fill="var(--scarf)"/><path d="M160 337 L184 330" stroke="#fff" opacity=".65"/></g><g id="facial-hair"><g data-facial="mustache" hidden>
+        <!-- Slender, almost horizontal Dali moustache, tapered into upward curled tips. -->
+        <path d="M150 189
+                C140 185 133 189 122 190
+                C113 191 106 188 102 181
+                C109 186 116 185 124 185
+                C134 184 143 184 150 188
+                C157 184 166 184 176 185
+                C184 185 191 186 198 181
+                C194 188 187 191 178 190
+                C167 189 160 185 150 189Z"
+                fill="var(--hair)"/>
+        <!-- Left end turns sharply upward into a thin, open loop. -->
+        <path d="M103 185 C98 181 97 174 99 167 C100 162 106 160 109 164 C111 167 109 170 106 169"
+                fill="none" stroke="var(--hair)" stroke-width="2.8" stroke-linecap="round"/>
+        <!-- Symmetrical right-hand loop. -->
+        <path d="M197 185 C202 181 203 174 201 167 C200 162 194 160 191 164 C189 167 191 170 194 169"
+                fill="none" stroke="var(--hair)" stroke-width="2.8" stroke-linecap="round"/>
+        <path d="M128 189 Q139 186 150 189 Q161 186 172 189"
+                fill="none" stroke="#26232a" stroke-width="0.9" opacity=".65"/>
+        </g><g data-facial="beard" hidden><path d="M79 189 Q85 252 150 255 Q215 252 221 189 Q211 225 190 226 Q150 263 110 226 Q89 225 79 189Z" fill="var(--hair)" stroke="#26232a" stroke-width="2"/><path d="M150 188 Q135 177 120 190 Q131 203 150 193 Q169 203 180 190 Q165 177 150 188Z" fill="var(--hair)"/></g><g data-facial="goatee" hidden><path d="M133 216 Q150 239 167 216 L160 244 Q150 256 140 244Z" fill="var(--hair)" stroke="#26232a" stroke-width="2"/></g></g>
+        <!-- Headwear is on top of hair -->
+        <g id="hats"><g data-hat="beanie" hidden><path d="M61 105 Q56 31 150 23 Q244 31 239 105Z" fill="var(--hat)" stroke="#26232a" stroke-width="3"/><rect x="60" y="94" width="180" height="27" rx="10" fill="var(--hat)" stroke="#26232a" stroke-width="3"/><circle cx="150" cy="22" r="14" fill="var(--hat)" stroke="#26232a" stroke-width="3"/></g><g data-hat="cap" hidden><path d="M66 105 Q67 36 150 38 Q234 36 234 105Z" fill="var(--hat)" stroke="#26232a" stroke-width="3"/><path d="M92 105 Q162 88 248 110 Q260 124 240 127 Q156 117 92 116Z" fill="var(--hat)" stroke="#26232a" stroke-width="3"/></g><g data-hat="winter" hidden><path d="M57 112 Q54 27 150 26 Q246 27 243 112 L227 127 L73 127Z" fill="var(--hat)" stroke="#26232a" stroke-width="3"/><rect x="60" y="103" width="180" height="29" rx="9" fill="#f7e4bc" stroke="#26232a" stroke-width="3"/><circle cx="150" cy="22" r="17" fill="#f7e4bc" stroke="#26232a" stroke-width="2"/></g></g>
+        </g> <!-- head-transform -->
+        <g id="watch" hidden><path d="M228 344 L252 344 L253 356 L227 357Z" fill="#6d4b39" stroke="#26232a" stroke-width="2"/><rect x="232" y="339" width="18" height="23" rx="4" fill="#e1e5eb" stroke="#26232a" stroke-width="2"/><path d="M241 344 V350 L246 352" stroke="#26232a" stroke-width="1.5" fill="none"/></g>
+        <g id="bag" hidden stroke="#26232a" stroke-width="3"><path d="M206 265 Q255 312 240 400" fill="none" stroke="#69432f" stroke-width="8"/><path d="M215 387 L267 387 L270 463 Q241 479 211 462Z" fill="var(--bag)"/><path d="M222 397 Q242 416 260 397" fill="none" stroke-width="2"/></g>
+        </g>
+    </svg>
+    </div>
+    <div class="avatar-editor">
+        <button data-action="random" type="button">Randomize</button>
+        <button data-action="reset" type="button">Reset</button>
+        <details>
+            <summary>Custom appearance</summary>
+            <div class="avatar-controls"></div>
+        </details>
+    </div>
+  </div>
+</div>

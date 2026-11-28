@@ -332,6 +332,7 @@
 - [Daily Practice](daily_practice/daily_practice.md)
 - [Practice understanding words](daily_practice/practice_understanding_words.md)
 - [Practice your plans](daily_practice/practice_your_plans.md) 
+- [Practice speaking on a given topic](daily_practice/practice_speaking.md)
 
  
 ---
