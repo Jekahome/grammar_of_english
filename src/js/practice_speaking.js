@@ -14,6 +14,9 @@ class PracticeSpeaking {
     aboutMyselfNLP = null;
 
     constructor() {
+      
+        this.path_url = window.location.hostname.includes('github.io') ? '/grammar_of_english': '';
+
         this.#editor_voice = new EditorVoice({callback: (result, id) => this.recognition(result, id)});
         this.aboutMyselfNLP = new AboutMyselfNLP();
         this.avatarExpressions = new AvatarExpressions();
@@ -70,7 +73,7 @@ class PracticeSpeaking {
  
         this.createAppearanceCheckbox(this);
 
-        this.sound_appearance_save = new Audio('/sources/appearance_save.opus');
+        this.sound_appearance_save = new Audio(this.path_url + '/sources/appearance_save.opus');
         this.sound_appearance_save.preload = 'auto';
     }
   

@@ -14,9 +14,7 @@ class Tom {
 
     constructor(root, practice_speaking) {
 
-        /*this.sound_name = new Audio('/sources/about_myself/tom/name.opus');
-        this.sound_name.currentTime = 0;
-        this.sound_name.play();*/
+        this.path_url = window.location.hostname.includes('github.io') ? '/grammar_of_english': '';
 
 
         this.practice_speaking = practice_speaking;
@@ -256,7 +254,7 @@ class Tom {
                 this.phrase.pause();
                 this.phrase.src = '';
             }
-            this.phrase = new Audio(`/sources/about_myself/tom/${previous[4]}.opus`);
+            this.phrase = new Audio(`${this.path_url}/sources/about_myself/tom/${previous[4]}.opus`);
             this.phrase.play();
 
             //this.#editor_voice.speak(previous[1]);
@@ -285,7 +283,7 @@ class Tom {
             this.phrase.pause();
             this.phrase.src = '';
         }
-        this.phrase = new Audio(`/sources/about_myself/tom/${message[4]}.opus`);
+        this.phrase = new Audio(`${this.path_url}/sources/about_myself/tom/${message[4]}.opus`);
         this.phrase.play();
 
         //this.#editor_voice.speak(message[1]);

@@ -13,6 +13,7 @@ class Sophie {
     phrase = null;
 
     constructor(root, practice_speaking) {
+        this.path_url = window.location.hostname.includes('github.io') ? '/grammar_of_english': '';
         this.practice_speaking = practice_speaking;
         this.#editor_voice = new EditorVoice({callback: {}});
         this.avatar = new Avatar({root});
@@ -242,7 +243,7 @@ class Sophie {
                 this.phrase.pause();
                 this.phrase.src = '';
             }
-            this.phrase = new Audio(`/sources/about_myself/sophie/${previous[4]}.opus`);
+            this.phrase = new Audio(`${this.path_url}/sources/about_myself/sophie/${previous[4]}.opus`);
             this.phrase.play();
             return null;
         }
@@ -269,7 +270,7 @@ class Sophie {
             this.phrase.pause();
             this.phrase.src = '';
         }
-        this.phrase = new Audio(`/sources/about_myself/sophie/${message[4]}.opus`);
+        this.phrase = new Audio(`${this.path_url}/sources/about_myself/sophie/${message[4]}.opus`);
         this.phrase.play();
 
         // Даже повторный ответ на вопрос записываем как новую реплику истории.
