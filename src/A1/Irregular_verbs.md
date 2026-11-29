@@ -80,7 +80,7 @@
 | leave | left | left | покидать, оставлять | 152 | She leaves for work early in the morning. - *Она уходит на работу рано утром.* |
 | lend | lent | lent | давать взаймы | 3632 | She lent me her car for the weekend. - *Она одолжила мне свою машину на выходные.* |
 | let | let | let | позволять | 158 | Let me help you with that. - *Позвольте мне помочь вам с этим.* |
-| lie | lay | lain | класть | 751 | The book lies on the table. - *Книга лежит на столе.* |
+| lie | lay | lain | лежать | 751 | The book lies on the table. - *Книга лежит на столе.* |
 | light | lit | lit | зажигать, освещать | 2395 | The light in the room is too bright. - *Свет в комнате слишком яркий.* |
 | lose | lost | lost | терять | 289 | I always lose my keys. - *Я всегда теряю свои ключи.* |
 | make | made | made | делать, мастерить | 46 | She makes delicious cakes. - *Она делает вкусные торты.* |
