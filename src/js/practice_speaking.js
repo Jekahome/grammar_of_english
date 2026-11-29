@@ -35,7 +35,6 @@ class PracticeSpeaking {
             workStudy: '',     // Where do you work or study? I study at university.
             likes: '',         // What do you like doing?     I like reading books.
             routine: '',       // What do you usually do?     I usually go for a walk after school.
-
             family: '',        // Have you got any brothers or sisters?  I have one brother.
             languages: ''      // What languages do you speak?           I speak English and Spanish.
         };

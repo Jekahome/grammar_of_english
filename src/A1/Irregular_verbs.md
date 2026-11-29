@@ -27,7 +27,7 @@
 | become | became | become | становиться | 138 | He became a doctor after many years of study. - *Он стал врачом после многих лет учебы.* |
 | begin | began | begun | начинать | 164 | Let's begin the meeting. - *Давайте начнем собрание.* |
 | bend | bent | bent | наклонять | 2231 | He bent down to tie his shoes. - *Он наклонился, чтобы завязать шнурки.* |
-| bet | bet | bet | заключать пари | 2705 | I bet $10 on the horse race. - *Я поставил 10 долларов на лошадиные бега.* |
+| bet | bet | bet | заключать пари | 2705 | I bet \$10 on the horse race. - *Я поставил 10 долларов на лошадиные бега.* |
 | bind | bound | bound | связывать | 2513 | She bound the book with a ribbon. - *Она связала книгу лентой.* |
 | bite | bit | bitten | кусать | 3189 | The dog bit the mailman. - *Собака укусила почтальона.* |
 | bleed | bled | bled | кровоточить | - | He cut his finger and it started to bleed. - *Он порезал палец, и началось кровотечение.* |
@@ -41,7 +41,7 @@
 | choose | chose | chosen | выбирать | 605 | I choose the blue shirt. - *Я выбираю синюю рубашку.* |
 | cling | clung | clung | цепляться | 4714 | The dress clung to her body. - *Платье прилипло к ее телу.* |
 | come | came | come | приходить | 70 | He comes to visit us every weekend. - *Он приходит в гости к нам каждые выходные.* |
-| cost | cost | cost | стоить | 1135 | The jacket costs $50. - *Эта куртка стоит 50 долларов.* |
+| cost | cost | cost | стоить | 1135 | The jacket costs \$50. - *Эта куртка стоит 50 долларов.* |
 | cut | cut | cut | резать | 425 | She cut the cake into slices. - *Она разрезала торт на кусочки.* |
 | deal | dealt | dealt | вести дела | 666 | He deals with customer complaints on a daily basis. - *Он ежедневно занимается жалобами клиентов.* |
 | dig | dug | dug | копать | 2516 | The dog dug a hole in the garden. - *Собака вырыла яму в саду.* |
