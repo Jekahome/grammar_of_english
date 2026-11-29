@@ -91,6 +91,14 @@ class PracticeWords {
                 const slice_verbs = example.slice(0, 5).filter((val) => val !== "");
                 word_help = slice_verbs[Math.floor(Math.random() * slice_verbs.length)];
                 break;
+            case "irregular_verbs":
+                origin = example[5];
+                origin2 = example2[5];
+                origin3 = example3[5];
+                sentence_help = example[7];
+                const slice_irregular_verbs = example.slice(0, 5).filter((val) => val !== "");
+                word_help = slice_irregular_verbs[Math.floor(Math.random() * slice_irregular_verbs.length)];
+                break;
             case "adverbs":
                 origin = example[1];
                 origin2 = example2[1];
@@ -222,6 +230,7 @@ class PracticeWords {
         <select id="parts_of_speech" title="часть речи">
             <option value="nouns">nouns</option>
             <option value="verbs">verbs</option>
+            <option value="irregular_verbs">irregular verbs</option>
             <option value="adverbs">adverbs</option>
             <option value="adjectives">adjectives</option>
             <option value="prepositions">prepositions</option>
@@ -261,6 +270,9 @@ class PracticeWords {
             case "verbs":
                 index_translate = 6;
                 break;
+            case "irregular_verbs":
+                index_translate = 6;
+                break;  
             case "adverbs":
                 index_translate = 1;
                 break;
