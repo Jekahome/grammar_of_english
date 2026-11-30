@@ -17,12 +17,17 @@ Have got ограничивается британским английским 
 * Did you **have** a dog? — У тебя была собака?
 
 Форма зависит от времени и лица: have/has (Present), had (Past), will have (Future).
-В 3 лице ед. ч. настоящего времени имеет форму **has**:
+
+(В 3 лице ед. ч. настоящего времени имеет форму **has**):
 * I **have** a dog. — У меня есть собака.
 * He **has** a dog. — У него есть собака.
 * He **didn't have** a dog. — У него не было собаки.
 * He **doesn't have** a dog. — У него нет собаки.
 * He **had** a dog. — У него была собака.
+* They **had** a dog. — У них была собака.
+* I **shall/will have** a dog. — У меня будет собака.
+* We **shall have** a dog. — У нас будет собака.
+* They **will have** a dog. — У них будет собака.
 
 В неофициальной речи **to have** и **to have not** сокращаются:
 * have → ’ve  (I've done)

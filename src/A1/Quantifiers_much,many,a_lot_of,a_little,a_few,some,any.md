@@ -47,6 +47,7 @@ A little (немного, некоторое количество) — для н
 
 #### Few:
 * A few people — несколько людей.
+* He has few friends — У него мало друзей
 * A few houses — несколько домов.
 * A few books — несколько книг.
 * A few mistakes — несколько ошибок.
@@ -58,6 +59,7 @@ A little (немного, некоторое количество) — для н
 * A little money — немного денег.
 * A little sugar — немного сахара.
 * A little time — немного времени.
+* I have very little time. — У меня очень мало времени.
 * A little juice — немного сока.
 * I can speak a little Chinese. — Я немного говорю по-китайски.
 * I can't buy this dress. I have very little money for it. — Я не могу купить это платье. У меня для этого очень мало денег.
@@ -65,18 +67,24 @@ A little (немного, некоторое количество) — для н
 
 ## Indefinite pronouns (неопределенные местоимения): some, any
 **Some** (немного, несколько, неопределенное количество) — используется в **утвердительных** предложениях с неисчисляемыми и исчисляемыми существительными во множественном числе.
+  * *He asked me some questions. — Он задал мне несколько вопросов.*
   * *I have some friends. — У меня есть несколько друзей.*
+  * *Give me some water, please. — Дайте мне, пожалуйста, воды*
 * **Someone / Somebody** — кто-то, кто-нибудь
   * *Someone is here. — Кто-то здесь.*
+  * *Somebody is knocking at the door. — Кто-то стучит в дверь.*
 * **Something** — что-то, что-нибудь.
   * *I want something to drink. — Я хочу что-нибудь выпить.*
 
 **Any** (какой-нибудь, любой) — используется в **вопросительных и отрицательных** предложениях.
    * *Do you have any questions? — У вас есть какие-нибудь вопросы?*
+   * *Have you got any interesting books? - Есть ли у вас какие-нибудь интересные книги?*
    * *There isn't any milk. — Здесь нет никакого молока.*
+   * *Have you bought any sugar? — Купили ли вы сахару?*
 * **Anyone / Anybody** — кто-нибудь, никто (в отрицаниях)
    * *Do you know anyone here? — Ты знаешь кого-нибудь здесь?*
    * *I don't know anybody. — Я не знаю никого.*
+   * *Anybody can do that. — Всякий может это сделать.*
 * **Anything** — что-нибудь, ничего (в отрицаниях)
    * *Is there anything interesting? — Здесь есть что-нибудь интересное?*
    * *I don't see anything. — Я не вижу ничего.*

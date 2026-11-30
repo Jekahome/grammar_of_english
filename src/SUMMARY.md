@@ -17,6 +17,7 @@
   - [Past Simple](A1/Past_Simple.md)
   - [Future Simple](A1/Future_Simple.md)
   - [Present Continuous](A1/Present_Continuous.md)
+  - [Gerund](A1/Gerund.md)  
   - [Verbs: to do, to have](A1/to_do_to_have.md)
   - [Table of irregular verbs](A1/Irregular_verbs.md)
   - [Preposition of, Possessive 's, Quantity nouns (принадлежность)](A1/Preposition_of.md)

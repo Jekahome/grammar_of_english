@@ -10,6 +10,15 @@
 
 ---
 
+<div id="menu_words_ru"></div>
+<div id="control_ru"></div>
+<div id="listen_and_write_ru"></div>
+
+<br>
+<table id="pixel_ru" class="pixel-table"></table><br>
+
+---
+
 Подборка уроков по группе слов 
 * [learnenglish.britishcouncil.org](https://learnenglish.britishcouncil.org/free-resources/vocabulary/a1-a2)
 
@@ -27,21 +36,38 @@
 </style>
 
 <script>
-let g_practice = null;
+let g_practice_en = null;
+let g_practice_ru = null;
+
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
+{
+        let editor_symbol = new EditorSymbol({callback: checkAnswerEn});
 
-        let editor_symbol = new EditorSymbol({callback: checkAnswer});
-
-        g_practice = new PracticeWords({
+        g_practice_en = new PracticeWords({
             el_listen_and_write: document.getElementById('listen_and_write'), 
             el_exercise_control: document.getElementById('control'), 
             el_menu_words: document.getElementById('menu_words'), 
             el_pixel: document.getElementById('pixel'),
             editor_symbol: editor_symbol
         });
-        g_practice.genExercisesListenAndWrite();
+        g_practice_en.genExercisesListenAndWrite();    
+}
+{
+        let editor_symbol = new EditorSymbol({callback: checkAnswerRu});
+
+        g_practice_ru = new PracticeWords({
+            el_listen_and_write: document.getElementById('listen_and_write_ru'), 
+            el_exercise_control: document.getElementById('control_ru'), 
+            el_menu_words: document.getElementById('menu_words_ru'), 
+            el_pixel: document.getElementById('pixel_ru'),
+            editor_symbol: editor_symbol,
+            to_en: false
+        });
+        g_practice_ru.genExercisesListenAndWrite(); 
+}
+
          
         
     } catch (error) {
@@ -49,8 +75,12 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 });
  
-function checkAnswer(value){
+function checkAnswerEn(value){
     value = textNormalize(value);
-    return value==g_practice.getAnswer();
+    return value==g_practice_en.getAnswer();
+}
+function checkAnswerRu(value){
+    value = textNormalize(value);
+    return value==g_practice_ru.getAnswer();
 }
 </script>    
