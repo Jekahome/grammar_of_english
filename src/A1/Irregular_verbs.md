@@ -1,11 +1,11 @@
 # Irregular Verbs
-Тут все 199 основных неправильных глаголов английского. **Для A1 нужно всего 40.**
+В таблице 170 основных неправильных глаголов английского но **для A1 нужно всего 51.**
 
 Для уровня A1 (Beginner) нам не нужно знать использование неправильных глаголов в Perfect, Conditionals или пассивном залоге. Задача на этом этапе — просто познакомиться с концепцией, что глаголы меняются и они, как правило, встречаются чаще остальных глаголов.
 
-> Список из 40-а неправильных глаголов:
+> Список неправильных глаголов для A1:
 >
-> <span title="быть, находиться | be – am/is/are – being – was/were – been">be</span>, <span title="начинать | begin – begins – beginning – began – begun">begin</span>, <span title="приносить, приводить | bring – brings – bringing – brought – brought">bring</span>, <span title="покупать | buy – buys – buying – bought – bought">buy</span>, <span title="выбирать | choose – chooses – choosing – chose – chosen">choose</span>, <span title="приходить, приезжать | come – comes – coming – came – come">come</span>, <span title="делать | do – does – doing – did – done">do</span>, <span title="пить | drink – drinks – drinking – drank – drunk">drink</span>, <span title="есть | eat – eats – eating – ate – eaten">eat</span>, <span title="чувствовать | feel – feels – feeling – felt – felt">feel</span>, <span title="находить | find – finds – finding – found – found">find</span>, <span title="получать, становиться | get – gets – getting – got – got">get</span>, <span title="давать | give – gives – giving – gave – given">give</span>, <span title="идти, ехать | go – goes – going – went – gone">go</span>, <span title="иметь | have – has – having – had – had">have</span>, <span title="слышать | hear – hears – hearing – heard – heard">hear</span>, <span title="знать | know – knows – knowing – knew – known">know</span>, <span title="учиться, изучать | learn – learns – learning – learned – learned">learn</span>, <span title="уходить, оставлять | leave – leaves – leaving – left – left">leave</span>, <span title="делать, создавать | make – makes – making – made – made">make</span>, <span title="встречать, знакомиться | meet – meets – meeting – met – met">meet</span>, <span title="платить | pay – pays – paying – paid – paid">pay</span>, <span title="класть, ставить | put – puts – putting – put – put">put</span>, <span title="читать | read – reads – reading – read – read">read</span>, <span title="бежать, бегать | run – runs – running – ran – run">run</span>, <span title="говорить, сказать | say – says – saying – said – said">say</span>, <span title="видеть | see – sees – seeing – saw – seen">see</span>, <span title="отправлять | send – sends – sending – sent – sent">send</span>, <span title="показывать | show – shows – showing – showed – shown">show</span>, <span title="петь | sing – sings – singing – sang – sung">sing</span>, <span title="сидеть | sit – sits – sitting – sat – sat">sit</span>, <span title="спать | sleep – sleeps – sleeping – slept – slept">sleep</span>, <span title="говорить | speak – speaks – speaking – spoke – spoken">speak</span>, <span title="плавать | swim – swims – swimming – swam – swum">swim</span>, <span title="брать, взять | take – takes – taking – took – taken">take</span>, <span title="рассказывать, сообщать | tell – tells – telling – told – told">tell</span>, <span title="думать | think – thinks – thinking – thought – thought">think</span>, <span title="понимать | understand – understands – understanding – understood – understood">understand</span>, <span title="просыпаться, будить | wake – wakes – waking – woke – woken">wake</span>, <span title="носить одежду | wear – wears – wearing – wore – worn">wear</span>, <span title="писать | write – writes – writing – wrote – written">write</span>.
+> <span title="быть, находиться | be – am/is/are – being – was/were – been">be</span>, <span title="начинать | begin – begins – beginning – began – begun">begin</span>, <span title="приносить, приводить | bring – brings – bringing – brought – brought">bring</span>, <span title="покупать | buy – buys – buying – bought – bought">buy</span>, <span title="ловить, поймать, успевать на транспорт | catch – catches – catching – caught – caught">catch</span>, <span title="выбирать | choose – chooses – choosing – chose – chosen">choose</span>, <span title="приходить, приезжать | come – comes – coming – came – come">come</span>, <span title="резать | cut – cuts – cutting – cut – cut">cut</span>, <span title="делать | do – does – doing – did – done">do</span>, <span title="рисовать, чертить | draw – draws – drawing – drew – drawn">draw</span>, <span title="пить | drink – drinks – drinking – drank – drunk">drink</span>, <span title="водить машину | drive – drives – driving – drove – driven">drive</span>, <span title="есть | eat – eats – eating – ate – eaten">eat</span>, <span title="падать, снижаться | fall – falls – falling – fell – fallen">fall</span>, <span title="чувствовать | feel – feels – feeling – felt – felt">feel</span>, <span title="находить, обнаруживать | find – finds – finding – found – found">find</span>, <span title="летать | fly – flies – flying – flew – flown">fly</span>, <span title="забывать | forget – forgets – forgetting – forgot – forgotten">forget</span>, <span title="получать, становиться | get – gets – getting – got – got">get</span>, <span title="давать, отдавать | give – gives – giving – gave – given">give</span>, <span title="идти, ехать | go – goes – going – went – gone">go</span>, <span title="иметь | have – has – having – had – had">have</span>, <span title="слышать | hear – hears – hearing – heard – heard">hear</span>, <span title="знать, быть знакомым | know – knows – knowing – knew – known">know</span>, <span title="учиться, изучать, узнавать | learn – learns – learning – learned – learned">learn</span>, <span title="уходить, оставлять, покидать | leave – leaves – leaving – left – left">leave</span>, <span title="делать, создавать, заставлять | make – makes – making – made – made">make</span>, <span title="встречать, встречаться, знакомиться | meet – meets – meeting – met – met">meet</span>, <span title="платить | pay – pays – paying – paid – paid">pay</span>, <span title="класть, ставить | put – puts – putting – put – put">put</span>, <span title="читать | read – reads – reading – read – read">read</span>, <span title="ездить верхом, ездить на велосипеде или мотоцикле | ride – rides – riding – rode – ridden">ride</span>, <span title="бежать, бегать, работать | run – runs – running – ran – run">run</span>, <span title="говорить, сказать | say – says – saying – said – said">say</span>, <span title="видеть, увидеть | see – sees – seeing – saw – seen">see</span>, <span title="продавать | sell – sells – selling – sold – sold">sell</span>, <span title="отправлять, посылать | send – sends – sending – sent – sent">send</span>, <span title="показывать | show – shows – showing – showed – shown">show</span>, <span title="петь | sing – sings – singing – sang – sung">sing</span>, <span title="сидеть | sit – sits – sitting – sat – sat">sit</span>, <span title="спать | sleep – sleeps – sleeping – slept – slept">sleep</span>, <span title="говорить, разговаривать | speak – speaks – speaking – spoke – spoken">speak</span>, <span title="плавать, плыть | swim – swims – swimming – swam – swum">swim</span>, <span title="брать, взять | take – takes – taking – took – taken">take</span>, <span title="учить, обучать, преподавать | teach – teaches – teaching – taught – taught">teach</span>, <span title="говорить, рассказывать | tell – tells – telling – told – told">tell</span>, <span title="думать, мыслить | think – thinks – thinking – thought – thought">think</span>, <span title="понимать | understand – understands – understanding – understood – understood">understand</span>, <span title="просыпаться, будить | wake – wakes – waking – woke – woken">wake</span>, <span title="носить одежду, аксессуары | wear – wears – wearing – wore – worn">wear</span>, <span title="писать | write – writes – writing – wrote – written">write</span>.
 
 <br>
 
@@ -71,15 +71,19 @@
 
 | Infinitive | Past Simple (V2) | Participle II (V3) | Translate | Frequency | Example |
 |------------|------------------|--------------------|-----------|-----------|---------|
+| abide | abode (abided) | abode (abided) | соблюдать, придерживаться, терпеть | - | She abided by the rules. - **Она соблюдала правила.** |
 | arise | arose | arisen | возникать, появляться, подниматься | 2573 | A problem arose during the meeting. - **Проблема возникла во время встречи.** |
 | awake | awoke | awoken | просыпаться, пробуждаться, пробуждать | 4650 | She awoke early in the morning. - **Она проснулась рано утром.** |
 | be | was (were) | been | быть | 2 | She is happy. - **Она счастлива.** |
+| bet | bet | bet | держать пари, делать ставку | 2705 | I bet \$10 on the horse race. - **Я поставил 10 долларов на скачки.** |
 | bear | bore | borne (born) | нести, переносить, выдерживать, рожать | 1623 | He has borne many hardships. — **Он перенес много трудностей.**<br>I was born in New York. — **Я родился в Нью-Йорке.** |
 | beat | beat | beaten | бить | 3021 | She beat the drum rhythmically. - **Она била по барабану ритмично.** |
 | become | became | become | становиться | 138 | He became a doctor after many years of study. - **Он стал врачом после многих лет учебы.** |
+| befall | befell | befallen | случаться, происходить, постигать | - | A terrible fate befell the king. - **Короля постигла ужасная судьба.** |
 | begin | began | begun | начинать | 164 | Let's begin the meeting. - **Давайте начнем собрание.** |
 | bend | bent | bent | сгибать, наклонять, наклоняться | 2231 | He bent down to tie his shoes. - **Он наклонился, чтобы завязать шнурки.** |
-| bet | bet | bet | держать пари, делать ставку | 2705 | I bet $10 on the horse race. - **Я поставил 10 долларов на скачки.** |
+| beseech | besought (beseeched) | besought (beseeched) | умолять, упрашивать, молить | - | She besought him to stay. - **Она умоляла его остаться.** |
+| bid | bid (bade) | bid (bidden) | предлагать цену, делать ставку, велеть | - | He bid \$500 for the painting. - **Он предложил 500 долларов за картину.** |
 | bind | bound | bound | связывать | 2513 | She bound the book with a ribbon. - **Она перевязала книгу лентой.** |
 | bite | bit | bitten | кусать | 3189 | The dog bit the mailman. - **Собака укусила почтальона.** |
 | bleed | bled | bled | кровоточить | - | He cut his finger and it started to bleed. - **Он порезал палец, и из него пошла кровь.** |
@@ -88,19 +92,27 @@
 | breed | bred | bred | разводить животных | - | They breed champion horses on their farm. - **Они разводят лошадей-чемпионов на своей ферме.** |
 | bring | brought | brought | приносить | 221 | Could you bring me a glass of water? - **Не могли бы вы принести мне стакан воды?** |
 | build | built | built | строить | 416 | They built a new house on the corner. - **Они построили новый дом на углу.** |
+| burn | burnt (burned) | burnt (burned) | гореть, сжигать, обжигать | 1451 | She burnt her hand while cooking. - **Она обожгла руку во время приготовления еды.** |
+| burst | burst | burst | лопаться, взрываться, разрываться | 3574 | The balloon burst suddenly. - **Воздушный шарик внезапно лопнул.** |
 | buy | bought | bought | покупать | 403 | She bought a new dress for the party. - **Она купила новое платье на вечеринку.** |
+| cast | cast | cast | бросать, отбрасывать, отливать, назначать на роль | - | The tree cast a shadow on the ground. - **Дерево отбрасывало тень на землю.** |
 | catch | caught | caught | ловить | 509 | He caught the ball with one hand. - **Он поймал мяч одной рукой.** |
 | choose | chose | chosen | выбирать | 605 | I choose the blue shirt. - **Я выбираю синюю рубашку.** |
+| cleave | cleft (clove, cleaved) | cleft (cloven, cleaved) | раскалывать, рассекать, расщеплять | - | He cleft the log in two with an axe. - **Он расколол бревно надвое топором.** |
 | cling | clung | clung | цепляться | 4714 | The dress clung to her body. - **Платье плотно облегало её тело.** |
+| clothe | clothed (clad) | clothed (clad) | одевать, снабжать одеждой, покрывать | - | She clothed her children in warm clothes. - **Она одела своих детей в тёплую одежду.** |
 | come | came | come | приходить | 70 | He comes to visit us every weekend. - **Он приходит в гости к нам каждые выходные.** |
 | cost | cost | cost | стоить | 1135 | The jacket costs \$50. - **Эта куртка стоит 50 долларов.** |
+| creep | crept | crept | ползти, красться, подкрадываться | - | The cat crept towards the bird. - **Кот подкрался к птице.** |
 | cut | cut | cut | резать | 425 | She cut the cake into slices. - **Она разрезала торт на кусочки.** |
 | deal | dealt | dealt | иметь дело, справляться, раздавать | 666 | He deals with customer complaints on a daily basis. - **Он ежедневно работает с жалобами клиентов.** |
 | dig | dug | dug | копать | 2516 | The dog dug a hole in the garden. - **Собака вырыла яму в саду.** |
 | do | did | done | делать | 18 | What are you doing? - **Что ты делаешь?** |
 | draw | drew | drawn | рисовать, тянуть | 601 | She draws beautiful pictures. - **Она рисует красивые картинки.** |
+| dream | dreamt (dreamed) | dreamt (dreamed) | мечтать, видеть сны | 2603 | She dreamt about her childhood. - **Ей приснилось её детство.** |
 | drink | drank | drunk | пить | 1258 | She drank a glass of water. - **Она выпила стакан воды.** |
 | drive | drove | driven | водить автомобиль | 493 | He drives to work every morning. - **Он ездит на работу каждое утро.** |
+| dwell | dwelt (dwelled) | dwelt (dwelled) | проживать, обитать, задерживаться на чём-либо | - | She dwelt on her past mistakes. - **Она долго думала о своих прошлых ошибках.** |
 | eat | ate | eaten | кушать | 554 | She eats breakfast every day. - **Она завтракает каждый день.** |
 | fall | fell | fallen | падать | 418 | The leaves fall from the trees in autumn. - **Листья падают с деревьев осенью.** |
 | feed | fed | fed | кормить | 1355 | She feeds her cat every evening. - **Она кормит своего кота каждый вечер.** |
@@ -108,26 +120,34 @@
 | fight | fought | fought | бороться | 672 | They fought for their freedom. - **Они боролись за свою свободу.** |
 | find | found | found | находить | 97 | She found her keys in her bag. - **Она нашла свои ключи в сумке.** |
 | flee | fled | fled | сбегать | 2982 | They fled the country to escape persecution. - **Они сбежали из страны, чтобы избежать преследования.** |
+| fling | flung | flung | бросать, швырять, метать | - | He flung his bag onto the sofa. - **Он швырнул свою сумку на диван.** |
 | fly | flew | flown | летать | 945 | Birds fly in the sky. - **Птицы летают в небе.** |
 | forbid | forbade | forbidden | запрещать | 4741 | She forbade her children to watch TV before doing their homework. - **Она запретила детям смотреть телевизор до выполнения домашнего задания.** |
 | forget | forgot | forgotten | забывать | 877 | Don't forget to buy milk. - **Не забудь купить молоко.** |
 | forgive | forgave | forgiven | прощать | 3672 | She forgave him for his mistake. - **Она простила его за его ошибку.** |
 | freeze | froze | frozen | замораживать, замерзать | 2875 | The lake freezes over in winter. - **Озеро замерзает зимой.** |
 | get | got | got (gotten) | получать | 41 | She got a new job. - **Она получила новую работу.** |
+| gild | gilded | gilded (gilt) | золотить, покрывать позолотой | - | They gilded the frame with gold leaf. - **Они покрыли раму сусальным золотом.** |
 | give | gave | given | давать | 98 | She gave me a present for my birthday. - **Она подарила мне подарок на день рождения.** |
 | go | went | gone | идти | 36 | I go to school every day. - **Я хожу в школу каждый день.** |
+| grind | ground | ground | молоть, измельчать, шлифовать | 3000 | She ground the coffee beans. - **Она смолола кофейные зёрна.** |
 | grow | grew | grown | расти | 356 | Plants grow in the garden. - **Растения растут в саду.** |
 | hang | hung | hung | висеть, вешать | 878 | The picture hangs on the wall. - **Картина висит на стене.** |
 | have | had | had | иметь | 8 | She has a dog. - **У нее есть собака.** |
 | hear | heard | heard | слышать | 198 | She hears music coming from the room. - **Она слышит музыку, идущую из комнаты.** |
+| hew | hewed | hewn (hewed) | рубить, тесать, высекать | - | He hewed a statue out of stone. - **Он высек статую из камня.** |
 | hide | hid | hidden | прятать, прятаться | 1279 | The cat hides under the bed. - **Кошка прячется под кроватью.** |
 | hit | hit | hit | ударять, попадать | 549 | He hit the ball with a bat. - **Он ударил мяч битой.** |
 | hold | held | held | держать | 217 | She holds the baby in her arms. - **Она держит младенца на руках.** |
 | hurt | hurt | hurt | причинять боль | 1160 | She hurt her leg while hiking. - **Она повредила ногу во время похода.** |
 | keep | kept | kept | хранить, держать, сохранять, соблюдать | 161 | She keeps her jewelry in a box. - **Она хранит свои украшения в коробке.** |
+| kneel | knelt (kneeled) | knelt (kneeled) | становиться на колени, стоять на коленях | 4949 | He knelt beside the bed. - **Он встал на колени рядом с кроватью.** |
+| knit | knitted (knit) | knitted (knit) | вязать, связывать | - | She knitted a warm sweater for her son. - **Она связала тёплый свитер для своего сына.** |
 | know | knew | known | знать | 49 | She knows the answer to the question. - **Она знает ответ на вопрос.** |
 | lay | laid | laid | класть, стелить | 810 | She lays the table for dinner. - **Она накрывает стол к ужину.** |
 | lead | led | led | вести, лидировать | 319 | He leads the team to victory. - **Он ведёт команду к победе.** |
+| lean | leant (leaned) | leant (leaned) | наклоняться, прислоняться, опираться | 1534 | She leant against the wall. - **Она прислонилась к стене.** |
+| leap | leapt (leaped) | leapt (leaped) | прыгать, перепрыгивать, делать скачок | 3652 | The dog leapt over the fence. - **Собака перепрыгнула через забор.** |
 | learn | learnt (learned) | learnt (learned) | учиться, узнавать | 321 | She learns French at school. - **Она учит французский в школе.** |
 | leave | left | left | покидать, оставлять | 152 | She leaves for work early in the morning. - **Она уходит на работу рано утром.** |
 | lend | lent | lent | давать взаймы | 3632 | She lent me her car for the weekend. - **Она дала мне свою машину на выходные.** |
@@ -138,57 +158,90 @@
 | make | made | made | делать, мастерить | 46 | She makes delicious cakes. - **Она делает вкусные торты.** |
 | mean | meant | meant | значить | 157 | What does this word mean? - **Что означает это слово?** |
 | meet | met | met | встречать, знакомиться | 292 | We met at the café for lunch. - **Мы встретились в кафе на обед.** |
+| mishear | misheard | misheard | ослышаться, неправильно расслышать | - | I misheard your name. - **Я неправильно расслышал твоё имя.** |
+| mislead | misled | misled | вводить в заблуждение, обманывать | - | The advertisement misled many people. - **Реклама ввела многих людей в заблуждение.** |
+| mistake | mistook | mistaken | ошибочно принимать за кого-либо или что-либо | 4000 | I mistook him for his brother. - **Я принял его за брата.** |
+| mow | mowed | mown (mowed) | косить, скашивать | - | He mowed the lawn yesterday. - **Он подстриг газон вчера.** |
 | pay | paid | paid | платить | 293 | She pays her bills online. - **Она оплачивает свои счета онлайн.** |
 | put | put | put | класть, ставить | 153 | She puts the dishes in the dishwasher. - **Она кладет посуду в посудомоечную машину.** |
 | read | read | read | читать | 346 | She reads a book every evening. - **Она читает книгу каждый вечер.** |
+| rebuild | rebuilt | rebuilt | перестраивать, восстанавливать, строить заново | 3796 | They rebuilt the house after the fire. - **Они восстановили дом после пожара.** |
 | ride | rode | ridden | ездить верхом, ездить на велосипеде или мотоцикле | 1373 | She rides her bike to work. - **Она ездит на работу на велосипеде.** |
 | ring | rang | rung | звонить, звенеть | 2388 | She rings the doorbell. - **Она звонит в дверь.** |
 | rise | rose | risen | возрастать, подниматься | 734 | The sun rises in the east. - **Солнце встает на востоке.** |
 | run | ran | run | бежать | 205 | She runs five miles every morning. - **Она бегает пять миль каждое утро.** |
+| saw | sawed | sawn (sawed) | пилить, распиливать | - | He sawed the wood into small pieces. - **Он распилил дерево на небольшие куски.** |
 | say | said | said | сказать | 20 | She said goodbye before leaving. - **Она попрощалась перед уходом.** |
 | see | saw | seen | видеть | 58 | I see a bird in the tree. - **Я вижу птицу на дереве.** |
 | seek | sought | sought | искать | 669 | We seek happiness in life. - **Мы стремимся к счастью в жизни.** |
 | sell | sold | sold | продавать | 446 | He sells his old car. - **Он продает свою старую машину.** |
 | send | sent | sent | посылать | 407 | She sends a letter to her friend. - **Она отправляет письмо своему другу.** |
 | set | set | set | устанавливать | 310 | She sets the table for dinner. - **Она накрывает стол к ужину.** |
+| sew | sewed | sewn (sewed) | шить, сшивать, пришивать | 6000 | She sewed a button onto her shirt. - **Она пришила пуговицу к своей рубашке.** |
 | shake | shook | shaken | трясти | 957 | The earthquake shakes the ground. - **Землетрясение сотрясает землю.** |
+| shave | shaved | shaved (shaven) | брить, бриться, сбривать | - | He shaved his beard yesterday. - **Он сбрил бороду вчера.** |
+| shear | sheared | shorn (sheared) | стричь, срезать, состригать | - | The farmer sheared the sheep. - **Фермер постриг овцу.** |
+| shed | shed | shed | сбрасывать, терять, проливать | 4418 | Trees shed their leaves in autumn. - **Деревья сбрасывают листья осенью.** |
 | shine | shone | shone | светить, сиять | 3447 | The sun shines brightly in the sky. - **Солнце ярко светит на небе.** |
+| shoe | shod (shoed) | shod (shoed) | подковывать, обувать | - | The blacksmith shod the horse. - **Кузнец подковал лошадь.** |
 | shoot | shot | shot | стрелять | 739 | He shoots at a target with his bow. - **Он стреляет из лука в мишень.** |
 | show | showed | shown | показывать | 181 | She shows her paintings at the art gallery. - **Она показывает свои картины в художественной галерее.** |
 | shrink | shrank | shrunk | сжиматься | 4516 | The sweater shrinks in the wash. - **Свитер садится при стирке.** |
 | shut | shut | shut | закрывать, затворять | 1563 | He shuts the door behind him. - **Он закрывает дверь за собой.** |
 | sing | sang | sung | петь | 1065 | She sings beautifully. - **Она поет красиво.** |
+| sink | sank | sunk | тонуть, погружаться, опускаться | 2842 | The boat sank during the storm. - **Лодка затонула во время шторма.** |
 | sit | sat | sat | сидеть | 271 | She sits on the bench in the park. - **Она сидит на скамейке в парке.** |
 | sleep | slept | slept | спать | 1184 | She sleeps soundly at night. - **Она крепко спит по ночам.** |
 | slide | slid | slid | скользить, сдвигать | 2242 | She slides the book across the table. - **Она сдвигает книгу по столу.** |
 | smell | smelt | smelt | пахнуть, нюхать | 2435 | The food smells delicious. - **Еда аппетитно пахнет.** |
+| sow | sowed | sown (sowed) | сеять, засевать | - | They sowed seeds in the garden. - **Они посеяли семена в саду.** |
 | speak | spoke | spoken | говорить | 341 | She speaks French fluently. - **Она свободно говорит по-французски.** |
+| speed | sped (speeded) | sped (speeded) | ускорять, ускоряться, мчаться | 3596 | The car sped down the road. - **Машина мчалась по дороге.** |
 | spell | spelt (spelled) | spelt (spelled) | произносить или писать по буквам | 4271 | He spelt his name for me. - **Он произнёс своё имя по буквам.** |
 | spend | spent | spent | тратить, проводить время | 347 | He spends his weekends with his family. - **Он проводит выходные с семьей.** |
 | spill | spilt (spilled) | spilt (spilled) | разлить | 3712 | He spills water on the floor. - **Он разливает воду на пол.** |
 | spin | spun | spun | вращать, вращаться, крутить | 2689 | The top spins around. - **Волчок вращается.** |
+| spit | spat (spit) | spat (spit) | плевать, выплёвывать | - | He spat out the food. - **Он выплюнул еду.** |
 | split | split | split | разделять, раскалывать | 2927 | They split the bill evenly. - **Они делят счет поровну.** |
 | spoil | spoilt (spoiled) | spoilt (spoiled) | портить, баловать | - | She spoils her children. - **Она балует своих детей.** |
 | spread | spread | spread | распространять, распределять, намазывать | 1405 | She spreads butter on her toast. - **Она намазывает масло на тост.** |
 | stand | stood | stood | стоять | 285 | He stands by his decision. - **Он не отказывается от своего решения.** |
 | steal | stole | stolen | воровать | 1811 | He steals a glance at his watch. - **Он украдкой смотрит на часы.** |
+| stick | stuck | stuck | приклеивать, прилипать, застревать, придерживаться | 1240 | She stuck a photo on the wall. - **Она приклеила фотографию на стену.** |
 | sting | stung | stung | жалить | - | The bee stings him on the arm. - **Пчела жалит его в руку.** |
 | stink | stank | stunk | вонять | - | The garbage stinks. - **Мусор воняет.** |
+| strew | strewed | strewn (strewed) | разбрасывать, рассыпать, устилать | - | She strewed flowers along the path. - **Она рассыпала цветы вдоль тропинки.** |
+| stride | strode | stridden | шагать, идти широкими шагами | - | He strode across the room. - **Он широкими шагами пересёк комнату.** |
 | strike | struck | struck | бастовать, ударять | 1162 | He strikes the match against the box. - **Он чиркает спичкой о коробок.** |
+| string | strung | strung | нанизывать, натягивать, продевать | - | She strung beads on a thread. - **Она нанизала бусины на нитку.** |
+| strive | strove (strived) | striven (strived) | стремиться, стараться, прилагать усилия | - | She strove to achieve her goals. - **Она стремилась достичь своих целей.** |
 | swear | swore | sworn | клясться, ругаться | 3398 | She swears to tell the truth. - **Она клянется говорить правду.** |
 | sweep | swept | swept | подметать | 2648 | She sweeps the floor every morning. - **Она метет пол каждое утро.** |
 | swell | swelled | swollen (swelled) | опухать, набухать, увеличиваться | 4917 | The river swells after heavy rain. - **Уровень воды в реке поднимается после сильного дождя.** |
 | swim | swam | swum | плавать | 2907 | He swims across the lake. - **Он переплывает озеро.** |
+| swing | swung | swung | качать, качаться, раскачивать, размахивать | 2498 | She swung her legs under the table. - **Она качала ногами под столом.** |
 | take | took | taken | брать | 64 | She takes the bus to work. - **Она едет на работу на автобусе.** |
 | teach | taught | taught | обучать | 567 | She teaches English at the university. - **Она преподает английский в университете.** |
 | tear | tore | torn | рвать | 2238 | She tears the paper in half. - **Она рвет бумагу пополам.** |
 | tell | told | told | рассказывать | 104 | She tells stories to her children. - **Она рассказывает истории своим детям.** |
 | think | thought | thought | думать | 57 | She thinks about her future. - **Она думает о своем будущем.** |
 | throw | threw | thrown | бросать | 679 | She throws the ball to her friend. - **Она бросает мяч своему другу.** |
+| thrust | thrust | thrust | толкать, совать, резко выдвигать | - | He thrust his hands into his pockets. - **Он сунул руки в карманы.** |
+| tread | trod | trodden | ступать, наступать, топтать | - | She trod on my foot. - **Она наступила мне на ногу.** |
+| unbend | unbent | unbent | разгибать, выпрямлять, разгибаться | - | He unbent the metal rod. - **Он выпрямил металлический стержень.** |
 | understand | understood | understood | понимать | 326 | She understands the instructions. - **Она понимает инструкции.** |
+| undertake | undertook | undertaken | предпринимать, браться за, брать на себя | 4019 | They undertook a new project last year. - **Они взялись за новый проект в прошлом году.** |
+| upset | upset | upset | расстраивать, огорчать | 3405 | His words upset her yesterday. - **Его слова расстроили её вчера.** |
 | wake | woke | woken | будить, просыпаться | 1804 | She wakes her children up for school. - **Она будит детей, чтобы они собрались в школу.** |
 | wear | wore | worn | носить (одежду) | 536 | She wore a red dress to the party. - **На вечеринке она была в красном платье.** |
+| weave | wove | woven | ткать, плести | 4995 | She wove a basket by hand. - **Она сплела корзину вручную.** |
+| weep | wept | wept | плакать, рыдать | - | She wept when she heard the sad news. - **Она заплакала, когда услышала печальную новость.** |
 | win | won | won | побеждать | 383 | She wins first prize in the competition. - **Она получает первый приз на соревновании.** |
+| wind | wound | wound | наматывать, обматывать, заводить (часы) | - | She winds the clock every morning. - **Она заводит часы каждое утро.** |
+| withdraw | withdrew | withdrawn | изымать, отзывать, снимать (деньги) | 2784 | He withdrew money from his bank account. - **Он снял деньги со своего банковского счёта.** |
+| wring | wrung | wrung | выжимать, выкручивать | - | She wrung the water out of the towel. - **Она выжала воду из полотенца.** |
+| write | wrote | written | писать | 235 | She writes a letter to her friend. - **Она пишет письмо своему другу.** |
+
 
 ---
 
@@ -934,6 +987,46 @@ const exercises_easy_listen_and_write_irregular_verbs_sentence = [
     ["They swam in the lake.", "Они плавали в озере."],
     ["He swam every Saturday.", "Он плавал каждую субботу."],
     ["She swam with her friends.", "Она плавала с друзьями."],
+
+    // Present Simple — write, writes
+    ["I write in my diary every day.", "Я пишу в своём дневнике каждый день."],
+    ["You write your name on the paper.", "Ты пишешь своё имя на бумаге."],
+    ["We write sentences in English.", "Мы пишем предложения на английском."],
+    ["They write emails every morning.", "Они пишут электронные письма каждое утро."],
+    ["He writes in his notebook.", "Он пишет в своей тетради."],
+    ["She writes stories for children.", "Она пишет рассказы для детей."],
+
+    // Present Continuous — writing
+    ["I am writing a letter.", "Я пишу письмо."],
+    ["You are writing a message.", "Ты пишешь сообщение."],
+    ["We are writing new words.", "Мы пишем новые слова."],
+    ["They are writing a story.", "Они пишут рассказ."],
+    ["He is writing an email.", "Он пишет электронное письмо."],
+    ["She is writing a shopping list.", "Она пишет список покупок."],
+
+    // Past Simple — wrote (V2)
+    ["I wrote a letter yesterday.", "Я написал письмо вчера."],
+    ["You wrote your name on the paper.", "Ты написал своё имя на бумаге."],
+    ["We wrote five sentences in English.", "Мы написали пять предложений на английском."],
+    ["They wrote emails yesterday morning.", "Они написали электронные письма вчера утром."],
+    ["He wrote a message to his friend.", "Он написал сообщение своему другу."],
+    ["She wrote a short story.", "Она написала короткий рассказ."],
+
+    // Present Perfect — written (V3)
+    ["I have written a letter.", "Я написал письмо."],
+    ["You have written the wrong answer.", "Ты написал неправильный ответ."],
+    ["We have written ten sentences.", "Мы написали десять предложений."],
+    ["They have written a new song.", "Они написали новую песню."],
+    ["He has written three books.", "Он написал три книги."],
+    ["She has written a shopping list.", "Она написала список покупок."],
+
+    // Future Simple — will write
+    ["I will write to you tomorrow.", "Я напишу тебе завтра."],
+    ["You will write a letter tomorrow.", "Ты напишешь письмо завтра."],
+    ["We will write a story together.", "Мы напишем рассказ вместе."],
+    ["They will write an email tonight.", "Они напишут электронное письмо сегодня вечером."],
+    ["He will write his name on the card.", "Он напишет своё имя на карточке."],
+    ["She will write a message to her mum.", "Она напишет сообщение своей маме."],
 
 ];
 
