@@ -51,17 +51,21 @@
 
 Таким образом, `borne` и `born` — это две формы V3 одного глагола, но с разным употреблением.
 
+<br>
+<h2>Exercise: listen and write: Past Simple ↔ Present Simple</h2>
+<div id="control_general_irregular_verbs_short"></div>
+<div id="listen_and_write_irregular_verbs_short"></div>
 
-
+---
 
 <br>
-<h2>Exercise: listen and write: Irregular Verbs (first 40, sentence)</h2>
+<h2>Exercise: listen and write: Irregular Verbs (sentences)</h2>
 <div id="control_general_irregular_verbs_sentence"></div>
 <div id="listen_and_write_irregular_verbs_sentence"></div>
 
 ---
 
-<h2>Exercise: listen and write: Irregular Verbs (first 40)</h2>
+<h2>Exercise: listen and write: Irregular Verbs (words)</h2>
 <div id="control_general_irregular_verbs"></div>
 <div id="listen_and_write_irregular_verbs"></div>
 
@@ -254,779 +258,311 @@
 <script>
      
 const exercises_easy_listen_and_write_irregular_verbs_sentence = [
-    ["I am a student.", "Я студент."],
-    ["He is my friend.", "Он мой друг."],
-    ["She is at home.", "Она дома."],
-    ["It is a cat.", "Это кот."],
-    
-    ["I was at school yesterday.", "Я был в школе вчера."],
-    ["He was tired last night.", "Он устал вчера вечером."],
-    ["She was happy.", "Она была счастлива."],
-    ["It was cold yesterday.", "Вчера было холодно."],
-
-    ["You are a good teacher.", "Ты хороший учитель."],
+    // be — V1 / V2
+    ["I am a student, and she is my teacher.", "Я студент, а она моя учительница."],
     ["We are friends.", "Мы друзья."],
-    ["They are at the park.", "Они в парке."],
-    
-    ["You were late yesterday.", "Ты опоздал вчера."],
+    ["I was at school yesterday.", "Я был в школе вчера."],
     ["We were at home last night.", "Мы были дома вчера вечером."],
-    ["They were happy to see us.", "Они были рады нас видеть."],
 
+    // have — V1 / V2
     ["I have a cat.", "У меня есть кот."],
-    ["You have a book.", "У тебя есть книга."],
-    ["We have a big house.", "У нас большой дом."],
-    ["They have two children.", "У них двое детей."],
     ["He has a blue car.", "У него синяя машина."],
-    ["She has a sister.", "У нее есть сестра."],
-    
     ["I had a dog when I was a child.", "У меня была собака, когда я был ребенком."],
-    ["You had a good idea.", "У тебя была хорошая идея."],
     ["We had breakfast at 8 o'clock.", "Мы позавтракали в 8 часов."],
-    ["They had a party last Saturday.", "У них была вечеринка в прошлую субботу."],
-    ["He had a cold last week.", "Он был простужен на прошлой неделе."],
-    ["She had a red dress.", "У нее было красное платье."],
 
+    // do — V1 / V2
     ["I do my homework every day.", "Я делаю домашнее задание каждый день."],
-    ["You do a good job.", "Ты хорошо справляешься с работой."],
-    ["We do exercises in class.", "Мы делаем упражнения в классе."],
-    ["They do sports on Sundays.", "Они занимаются спортом по воскресеньям."],
-    ["He does his work in the morning.", "Он делает свою работу утром."],
     ["She does the dishes after dinner.", "Она моет посуду после ужина."],
-    
     ["I did my homework yesterday.", "Я сделал домашнее задание вчера."],
-    ["You did a great job.", "Ты проделал отличную работу."],
-    ["We did exercises in class.", "Мы делали упражнения в классе."],
-    ["They did sports on Sunday.", "Они занимались спортом в воскресенье."],
-    ["He did his work in the morning.", "Он сделал свою работу утром."],
     ["She did the dishes after dinner.", "Она помыла посуду после ужина."],
 
+    // say — V1 / V2
     ["I say hello to my teacher every day.", "Я здороваюсь с учителем каждый день."],
-    ["You say thank you.", "Ты говоришь «спасибо»."],
-    ["We say goodbye at 5 o'clock.", "Мы прощаемся в 5 часов."],
-    ["They say yes to the plan.", "Они соглашаются с планом."],
-    ["He says sorry.", "Он извиняется."],
     ["She says good morning.", "Она говорит «доброе утро»."],
-    
     ["I said hello to my teacher yesterday.", "Я поздоровался с учителем вчера."],
-    ["You said thank you.", "Ты сказал «спасибо»."],
-    ["We said goodbye at 5 o'clock.", "Мы попрощались в 5 часов."],
-    ["They said yes to the plan.", "Они согласились с планом."],
     ["He said sorry.", "Он извинился."],
-    ["She said good morning.", "Она сказала «доброе утро»."],
 
+    // go — V1 / V2
     ["I go to school every day.", "Я хожу в школу каждый день."],
-    ["You go to work by bus.", "Ты ездишь на работу на автобусе."],
-    ["We go to the park on Sundays.", "Мы ходим в парк по воскресеньям."],
-    ["They go to the cinema on Fridays.", "Они ходят в кино по пятницам."],
     ["He goes to bed at 10 o'clock.", "Он ложится спать в 10 часов."],
-    ["She goes to the shop in the morning.", "Она ходит в магазин утром."],
-    
     ["I went to school yesterday.", "Я ходил в школу вчера."],
-    ["You went to work by bus.", "Ты ездил на работу на автобусе."],
-    ["We went to the park on Sunday.", "Мы ходили в парк в воскресенье."],
-    ["They went to the cinema on Friday.", "Они ходили в кино в пятницу."],
     ["He went to bed at 10 o'clock.", "Он лег спать в 10 часов."],
-    ["She went to the shop in the morning.", "Она ходила в магазин утром."],
 
-
-    ["I get good marks at school.", "Я получаю хорошие оценки в школе."],
-    ["You get presents on your birthday.", "Ты получаешь подарки на день рождения."],
+    // get — V1 / V2
     ["We get up at 7 o'clock every day.", "Мы встаем в 7 часов каждый день."],
-    ["They get home at 6 o'clock.", "Они приходят домой в 6 часов."],
-    ["He gets a letter from his friend.", "Он получает письмо от друга."],
     ["She gets tired in the evening.", "Она устает вечером."],
-    
-    ["I got good marks at school yesterday.", "Я получил хорошие оценки в школе вчера."],
-    ["You got presents on your birthday.", "Ты получил подарки на день рождения."],
     ["We got up at 7 o'clock yesterday.", "Мы встали в 7 часов вчера."],
-    ["They got home at 6 o'clock.", "Они пришли домой в 6 часов."],
-    ["He got a letter from his friend.", "Он получил письмо от друга."],
     ["She got tired in the evening.", "Она устала вечером."],
 
+    // make — V1 / V2
     ["I make my bed every morning.", "Я заправляю постель каждое утро."],
-    ["You make breakfast for the family.", "Ты готовишь завтрак для семьи."],
-    ["We make noise in the classroom.", "Мы шумим в классе."],
-    ["They make pizza on Fridays.", "Они готовят пиццу по пятницам."],
     ["He makes coffee in the morning.", "Он готовит кофе утром."],
-    ["She makes a cake for my birthday every year.", "Она каждый год готовит торт на мой день рождения."],
-    
     ["I made my bed yesterday morning.", "Я заправил постель вчера утром."],
-    ["You made breakfast for the family.", "Ты приготовил завтрак для семьи."],
-    ["We made noise in the classroom.", "Мы шумели в классе."],
-    ["They made pizza on Friday.", "Они приготовили пиццу в пятницу."],
     ["He made coffee in the morning.", "Он приготовил кофе утром."],
-    ["She made a cake for my birthday.", "Она сделала торт на мой день рождения."],
 
-
+    // know — V1 / V2
     ["I know the answer.", "Я знаю ответ."],
-    ["You know my name.", "Ты знаешь мое имя."],
-    ["We know the teacher.", "Мы знаем учителя."],
-    ["They know the way to the park.", "Они знают дорогу к парку."],
     ["He knows English well.", "Он хорошо знает английский."],
-    ["She knows how to swim.", "Она умеет плавать."],
-    
     ["I knew the answer yesterday.", "Я знал ответ вчера."],
-    ["You knew my name.", "Ты знал мое имя."],
-    ["We knew the teacher.", "Мы знали учителя."],
-    ["They knew the way to the park.", "Они знали дорогу к парку."],
     ["He knew English well.", "Он хорошо знал английский."],
-    ["She knew how to swim.", "Она умела плавать."],
 
+    // think — V1 / V2
     ["I think you are right.", "Я думаю, ты прав."],
-    ["You think about your family.", "Ты думаешь о своей семье."],
-    ["We think the film is good.", "Мы думаем, что фильм хороший."],
-    ["They think about the future.", "Они думают о будущем."],
     ["He thinks about his work.", "Он думает о своей работе."],
-    ["She thinks it is a good idea.", "Она думает, что это хорошая идея."],
-    
     ["I thought you were right.", "Я думал, что ты прав."],
-    ["You thought about your family.", "Ты думал о своей семье."],
-    ["We thought the film was good.", "Мы думали, что фильм хороший."],
-    ["They thought about the future.", "Они думали о будущем."],
     ["He thought about his work.", "Он думал о своей работе."],
-    ["She thought it was a good idea.", "Она думала, что это хорошая идея."],
 
+    // see — V1 / V2
     ["I see a bird in the tree.", "Я вижу птицу на дереве."],
-    ["You see my new bag.", "Ты видишь мою новую сумку."],
-    ["We see our friends at school.", "Мы видим наших друзей в школе."],
-    ["They see the bus coming.", "Они видят, как подъезжает автобус."],
     ["He sees a cat in the garden.", "Он видит кота в саду."],
-    ["She sees the moon at night.", "Она видит луну ночью."],
-    
     ["I saw a bird in the tree yesterday.", "Я видел птицу на дереве вчера."],
-    ["You saw my new bag.", "Ты видел мою новую сумку."],
-    ["We saw our friends at school.", "Мы видели наших друзей в школе."],
-    ["They saw the bus coming.", "Они видели, как подъезжал автобус."],
     ["He saw a cat in the garden.", "Он видел кота в саду."],
-    ["She saw the moon at night.", "Она видела луну ночью."],
 
-    ["I take a pen from my bag.", "Я беру ручку из сумки."],
-    ["You take a book from the shelf.", "Ты берешь книгу с полки."],
+    // take — V1 / V2
     ["We take the bus to school.", "Мы едем на автобусе в школу."],
-    ["They take photos at the party.", "Они фотографируют на вечеринке."],
     ["He takes a shower in the morning.", "Он принимает душ утром."],
-    ["She takes an apple from the bowl.", "Она берет яблоко из миски."],
-    
     ["I took a pen from my bag.", "Я взял ручку из сумки."],
-    ["You took a book from the shelf.", "Ты взял книгу с полки."],
-    ["We took the bus to school.", "Мы поехали на автобусе в школу."],
-    ["They took photos at the party.", "Они фотографировали на вечеринке."],
     ["He took a shower in the morning.", "Он принял душ утром."],
-    ["She took an apple from the bowl.", "Она взяла яблоко из миски."],
 
+    // come — V1 / V2
     ["I come home at 3 o'clock.", "Я прихожу домой в 3 часа."],
-    ["You come to school by bus.", "Ты приезжаешь в школу на автобусе."],
-    ["We come to the party together.", "Мы приходим на вечеринку вместе."],
-    ["They come from another city.", "Они из другого города."],
-    ["He comes to my house on Saturdays.", "Он приходит ко мне домой по субботам."],
     ["She comes to work early.", "Она приходит на работу рано."],
-    
     ["I came home at 3 o'clock yesterday.", "Я пришел домой в 3 часа вчера."],
-    ["You came to school by bus.", "Ты приехал в школу на автобусе."],
-    ["We came to the party together.", "Мы пришли на вечеринку вместе."],
-    ["They came from another city.", "Они приехали из другого города."],
-    ["He came to my house on Saturday.", "Он пришел ко мне домой в субботу."],
     ["She came to work early.", "Она пришла на работу рано."],
 
-    ["I sometimes find money on the street.", "Я иногда нахожу деньги на улице."],
-    ["You always find your keys in your bag.", "Ты всегда находишь ключи в своей сумке."],
+    // find — V1 / V2
     ["We find interesting books in the library.", "Мы находим интересные книги в библиотеке."],
-    ["They often find new cafes near the park.", "Они часто находят новые кафе рядом с парком."],
     ["He often finds his phone under the bed.", "Он часто находит свой телефон под кроватью."],
-    ["She often finds pretty flowers in the garden.", "Она часто находит красивые цветы в саду."],
-    
     ["I found money on the street yesterday.", "Я нашел деньги на улице вчера."],
-    ["You found your keys in the bag.", "Ты нашел свои ключи в сумке."],
-    ["We found interesting books in the library.", "Мы нашли интересные книги в библиотеке."],
-    ["They found a new cafe near the park.", "Они нашли новое кафе рядом с парком."],
     ["He found his phone under the bed.", "Он нашел свой телефон под кроватью."],
-    ["She found a pretty flower in the garden.", "Она нашла красивый цветок в саду."],
 
-    ["I give a present to my friend.", "Я дарю подарок своему другу."],
-    ["You give me a book.", "Ты даешь мне книгу."],
+    // give — V1 / V2
     ["We give food to the cat.", "Мы даем еду коту."],
-    ["They give money to charity.", "Они жертвуют деньги на благотворительность."],
     ["He gives his mother flowers.", "Он дарит своей маме цветы."],
-    ["She gives advice to her sister.", "Она дает совет своей сестре."],
-    
     ["I gave a present to my friend yesterday.", "Я подарил подарок своему другу вчера."],
-    ["You gave me a book.", "Ты дал мне книгу."],
-    ["We gave food to the cat.", "Мы дали еду коту."],
-    ["They gave money to charity.", "Они пожертвовали деньги на благотворительность."],
     ["He gave his mother flowers.", "Он подарил своей маме цветы."],
-    ["She gave advice to her sister.", "Она дала совет своей сестре."],
 
+    // tell — V1 / V2
     ["I tell stories to my little brother.", "Я рассказываю истории своему младшему брату."],
-    ["You tell the truth.", "Ты говоришь правду."],
-    ["We tell jokes at the party.", "Мы шутим на вечеринке."],
-    ["They tell us about their trip.", "Они рассказывают нам о своей поездке."],
     ["He tells funny stories.", "Он рассказывает смешные истории."],
-    ["She tells me a secret.", "Она рассказывает мне секрет."],
-    
     ["I told stories to my little brother.", "Я рассказывал истории своему младшему брату."],
-    ["You told the truth.", "Ты сказал правду."],
-    ["We told jokes at the party.", "Мы шутили на вечеринке."],
-    ["They told us about their trip.", "Они рассказали нам о своей поездке."],
     ["He told funny stories.", "Он рассказывал смешные истории."],
-    ["She told me a secret.", "Она рассказала мне секрет."],
 
-    ["I feel happy today.", "Я чувствую себя счастливым сегодня."],
-    ["You feel tired after work.", "Ты чувствуешь усталость после работы."],
+    // feel — V1 / V2
     ["We feel cold in winter.", "Нам холодно зимой."],
-    ["They feel good about the plan.", "Они довольны планом."],
     ["He feels sick.", "Он чувствует себя плохо."],
-    ["She feels warm in the house.", "Ей тепло в доме."],
-    
     ["I felt happy yesterday.", "Я чувствовал себя счастливым вчера."],
-    ["You felt tired after work.", "Ты чувствовал усталость после работы."],
-    ["We felt cold in winter.", "Нам было холодно зимой."],
-    ["They felt good about the plan.", "Они были довольны планом."],
     ["He felt sick.", "Он чувствовал себя плохо."],
-    ["She felt warm in the house.", "Ей было тепло в доме."],
 
+    // leave — V1 / V2
     ["I leave home at 8 o'clock.", "Я ухожу из дома в 8 часов."],
-    ["You leave your bag at school.", "Ты оставляешь свою сумку в школе."],
-    ["We leave the party early.", "Мы уходим с вечеринки рано."],
-    ["They leave the city on Friday.", "Они уезжают из города в пятницу."],
     ["He leaves his keys on the table.", "Он оставляет свои ключи на столе."],
-    ["She leaves a note for her mum.", "Она оставляет записку для мамы."],
-    
     ["I left home at 8 o'clock yesterday.", "Я ушел из дома в 8 часов вчера."],
-    ["You left your bag at school.", "Ты оставил свою сумку в школе."],
-    ["We left the party early.", "Мы ушли с вечеринки рано."],
-    ["They left the city on Friday.", "Они уехали из города в пятницу."],
     ["He left his keys on the table.", "Он оставил свои ключи на столе."],
-    ["She left a note for her mum.", "Она оставила записку для мамы."],
 
+    // put — V1 / V2
     ["I put my book on the desk.", "Я кладу книгу на стол."],
-    ["You put your phone in your bag.", "Ты кладешь телефон в сумку."],
-    ["We put food in the fridge.", "Мы ставим еду в холодильник."],
-    ["They put chairs around the table.", "Они ставят стулья вокруг стола."],
-    ["He puts his shoes under the bed.", "Он ставит свою обувь под кровать."],
     ["She puts flowers in a vase.", "Она ставит цветы в вазу."],
-    
     ["I put my book on the desk yesterday.", "Я положил книгу на стол вчера."],
-    ["You put your phone in your bag.", "Ты положил телефон в сумку."],
-    ["We put food in the fridge.", "Мы поставили еду в холодильник."],
-    ["They put chairs around the table.", "Они поставили стулья вокруг стола."],
-    ["He put his shoes under the bed.", "Он поставил свою обувь под кровать."],
     ["She put flowers in a vase.", "Она поставила цветы в вазу."],
 
-    ["I begin my homework at 4 o'clock.", "Я начинаю делать домашнее задание в 4 часа."],
-    ["You begin work at 9 o'clock.", "Ты начинаешь работу в 9 часов."],
+    // begin — V1 / V2
     ["We begin the lesson with a song.", "Мы начинаем урок с песни."],
-    ["They begin their journey in the morning.", "Они начинают свое путешествие утром."],
-    ["He begins to read a new book.", "Он начинает читать новую книгу."],
     ["She begins cooking dinner at 6 o'clock.", "Она начинает готовить ужин в 6 часов."],
-    
-    ["I began my homework at 4 o'clock yesterday.", "Я начал делать домашнее задание в 4 часа вчера."],
-    ["You began work at 9 o'clock.", "Ты начал работу в 9 часов."],
     ["We began the lesson with a song.", "Мы начали урок с песни."],
-    ["They began their journey in the morning.", "Они начали свое путешествие утром."],
-    ["He began to read a new book.", "Он начал читать новую книгу."],
     ["She began cooking dinner at 6 o'clock.", "Она начала готовить ужин в 6 часов."],
 
-    ["I show my new toy to my friend.", "Я показываю свою новую игрушку другу."],
-    ["You show me your photos.", "Ты показываешь мне свои фото."],
+    // show — V1 / V2
     ["We show our tickets at the door.", "Мы показываем наши билеты у входа."],
-    ["They show their new car.", "Они показывают свою новую машину."],
     ["He shows his drawing to the teacher.", "Он показывает свой рисунок учителю."],
-    ["She shows her passport at the airport.", "Она показывает свой паспорт в аэропорту."],
-    
-    ["I showed my new toy to my friend yesterday.", "Я показал свою новую игрушку другу вчера."],
-    ["You showed me your photos.", "Ты показал мне свои фото."],
     ["We showed our tickets at the door.", "Мы показали наши билеты у входа."],
-    ["They showed their new car.", "Они показали свою новую машину."],
     ["He showed his drawing to the teacher.", "Он показал свой рисунок учителю."],
-    ["She showed her passport at the airport.", "Она показала свой паспорт в аэропорту."],
 
-    ["I hear music coming from the room.", "Я слышу музыку из комнаты."],
-    ["You hear a noise outside.", "Ты слышишь шум на улице."],
+    // hear — V1 / V2
     ["We hear the teacher's voice.", "Мы слышим голос учителя."],
-    ["They hear the birds singing.", "Они слышат пение птиц."],
     ["He hears the phone ringing.", "Он слышит звонок телефона."],
-    ["She hears a dog barking.", "Она слышит лай собаки."],
-    
     ["I heard music coming from the room yesterday.", "Я слышал музыку из комнаты вчера."],
-    ["You heard a noise outside.", "Ты слышал шум на улице."],
-    ["We heard the teacher's voice.", "Мы слышали голос учителя."],
-    ["They heard the birds singing.", "Они слышали пение птиц."],
     ["He heard the phone ringing.", "Он слышал звонок телефона."],
-    ["She heard a dog barking.", "Она слышала лай собаки."],
 
+    // run — V1 / V2
     ["I run in the park every morning.", "Я бегаю в парке каждое утро."],
-    ["You run fast.", "Ты бегаешь быстро."],
-    ["We run to school.", "Мы бежим в школу."],
-    ["They run in the garden.", "Они бегают в саду."],
-    ["He runs for the bus.", "Он бежит, чтобы успеть на автобус."],
     ["She runs every day.", "Она бегает каждый день."],
-    
     ["I ran in the park yesterday morning.", "Я бегал в парке вчера утром."],
-    ["You ran fast.", "Ты быстро бегал."],
-    ["We ran to school.", "Мы бежали в школу."],
-    ["They ran in the garden.", "Они бегали в саду."],
-    ["He ran for the bus.", "Он бежал, чтобы успеть на автобус."],
     ["She ran every day.", "Она бегала каждый день."],
 
+    // bring — V1 / V2
     ["I bring my lunch to school.", "Я приношу свой обед в школу."],
-    ["You bring a gift to the party.", "Ты приносишь подарок на вечеринку."],
-    ["We bring our books to class.", "Мы приносим книги на урок."],
-    ["They bring their children to the park.", "Они приводят своих детей в парк."],
     ["He brings flowers for his mother.", "Он приносит цветы для мамы."],
-    ["She brings coffee to the meeting.", "Она приносит кофе на встречу."],
-    
     ["I brought my lunch to school yesterday.", "Я принес свой обед в школу вчера."],
-    ["You brought a gift to the party.", "Ты принес подарок на вечеринку."],
-    ["We brought our books to class.", "Мы принесли книги на урок."],
-    ["They brought their children to the park.", "Они привели своих детей в парк."],
     ["He brought flowers for his mother.", "Он принес цветы для мамы."],
-    ["She brought coffee to the meeting.", "Она принесла кофе на встречу."],
 
-    ["I write a letter to my friend.", "Я пишу письмо другу."],
-    ["You write your name on the paper.", "Ты пишешь свое имя на бумаге."],
+    // write — V1 / V2
     ["We write sentences in English.", "Мы пишем предложения на английском."],
-    ["They write emails every day.", "Они пишут электронные письма каждый день."],
     ["He writes in his notebook.", "Он пишет в своей тетради."],
-    ["She writes a story.", "Она пишет рассказ."],
-    
     ["I wrote a letter to my friend yesterday.", "Я написал письмо другу вчера."],
-    ["You wrote your name on the paper.", "Ты написал свое имя на бумаге."],
-    ["We wrote sentences in English.", "Мы написали предложения на английском."],
-    ["They wrote emails every day.", "Они писали электронные письма каждый день."],
-    ["He wrote in his notebook.", "Он писал в своей тетради."],
     ["She wrote a story.", "Она написала рассказ."],
 
-    ["I sit at my desk.", "Я сижу за своей партой."],
-    ["You sit on the chair.", "Ты сидишь на стуле."],
+    // sit — V1 / V2
     ["We sit together in class.", "Мы сидим вместе в классе."],
-    ["They sit on the grass.", "Они сидят на траве."],
     ["He sits next to me.", "Он сидит рядом со мной."],
-    ["She sits near the window.", "Она сидит около окна."],
-    
     ["I sat at my desk yesterday.", "Я сидел за своей партой вчера."],
-    ["You sat on the chair.", "Ты сидел на стуле."],
-    ["We sat together in class.", "Мы сидели вместе в классе."],
-    ["They sat on the grass.", "Они сидели на траве."],
     ["He sat next to me.", "Он сидел рядом со мной."],
-    ["She sat near the window.", "Она сидела около окна."],
 
+    // meet — V1 / V2
     ["I meet my friends after school.", "Я встречаюсь с друзьями после школы."],
-    ["You meet new people at the party.", "Ты знакомишься с новыми людьми на вечеринке."],
-    ["We meet at the cafe on Fridays.", "Мы встречаемся в кафе по пятницам."],
-    ["They meet their teacher in the hall.", "Они встречают своего учителя в коридоре."],
     ["He meets his brother at the station.", "Он встречает своего брата на станции."],
-    ["She meets her cousin at the airport.", "Она встречает свою двоюродную сестру в аэропорту."],
-    
     ["I met my friends after school yesterday.", "Я встретился с друзьями после школы вчера."],
-    ["You met new people at the party.", "Ты познакомился с новыми людьми на вечеринке."],
-    ["We met at the cafe on Friday.", "Мы встретились в кафе в пятницу."],
-    ["They met their teacher in the hall.", "Они встретили своего учителя в коридоре."],
     ["He met his brother at the station.", "Он встретил своего брата на станции."],
-    ["She met her cousin at the airport.", "Она встретила свою двоюродную сестру в аэропорту."],
+
+    // pay — V1 / V2
     ["I pay for my coffee.", "Я плачу за свой кофе."],
-    ["You pay for the tickets.", "Ты платишь за билеты."],
-    ["We pay for the food.", "Мы платим за еду."],
-    ["They pay for the taxi.", "Они платят за такси."],
-    ["He pays for the book.", "Он платит за книгу."],
     ["She pays for the dress.", "Она платит за платье."],
-    
     ["I paid for my coffee yesterday.", "Я заплатил за свой кофе вчера."],
-    ["You paid for the tickets.", "Ты заплатил за билеты."],
-    ["We paid for the food.", "Мы заплатили за еду."],
-    ["They paid for the taxi.", "Они заплатили за такси."],
-    ["He paid for the book.", "Он заплатил за книгу."],
     ["She paid for the dress.", "Она заплатила за платье."],
-   
+
+    // learn — V1 / V2
     ["I learn English at school.", "Я учу английский в школе."],
-    ["You learn new words every day.", "Ты учишь новые слова каждый день."],
-    ["We learn about animals.", "Мы узнаём о животных."],
-    ["They learn to read.", "Они учатся читать."],
-    ["He learns to swim.", "Он учится плавать."],
     ["She learns to cook.", "Она учится готовить."],
-    
     ["I learned five new English words at school yesterday.", "Я выучил пять новых английских слов в школе вчера."],
-    ["You learned new words.", "Ты выучил новые слова."],
-    ["We learned about animals.", "Мы узнали о животных."],
-    ["They learned to read.", "Они научились читать."],
-    ["He learned to swim.", "Он научился плавать."],
     ["She learned to cook.", "Она научилась готовить."],
 
-    ["I understand the lesson.", "Я понимаю материал урока."],
+    // understand — V1 / V2
     ["You understand the question.", "Ты понимаешь вопрос."],
-    ["We understand English.", "Мы понимаем английский."],
-    ["They understand the rules.", "Они понимают правила."],
     ["He understands the teacher.", "Он понимает учителя."],
-    ["She understands the film.", "Она понимает фильм."],
-    
-    ["I understood the lesson yesterday.", "Я понял материал урока вчера."],
     ["You understood the question.", "Ты понял вопрос."],
-    ["We understood English.", "Мы поняли английский."],
-    ["They understood the rules.", "Они поняли правила."],
     ["He understood the teacher.", "Он понял учителя."],
-    ["She understood the film.", "Она поняла фильм."],
 
+    // speak — V1 / V2
     ["I speak English.", "Я говорю по-английски."],
-    ["You speak French.", "Ты говоришь по-французски."],
-    ["We speak to our teacher.", "Мы разговариваем с учителем."],
-    ["They speak Spanish at home.", "Они говорят по-испански дома."],
-    ["He speaks loudly.", "Он говорит громко."],
     ["She speaks quietly.", "Она говорит тихо."],
-    
     ["I spoke English yesterday.", "Я говорил по-английски вчера."],
-    ["You spoke French.", "Ты говорил по-французски."],
-    ["We spoke to our teacher.", "Мы разговаривали с учителем."],
-    ["They spoke Spanish at home.", "Они говорили по-испански дома."],
-    ["He spoke loudly.", "Он говорил громко."],
     ["She spoke quietly.", "Она говорила тихо."],
 
+    // read — V1 / V2
     ["I read a book every week.", "Я читаю книгу каждую неделю."],
-    ["You read the newspaper.", "Ты читаешь газету."],
-    ["We read stories in class.", "Мы читаем рассказы в классе."],
-    ["They read magazines.", "Они читают журналы."],
     ["He reads before bed.", "Он читает перед сном."],
-    ["She reads to her little brother.", "Она читает своему младшему брату."],
-    
     ["I read a book last week.", "Я прочитал книгу на прошлой неделе."],
-    ["You read the newspaper yesterday.", "Ты читал газету вчера."],
-    ["We read stories in class yesterday.", "Мы читали рассказы на уроке вчера."],
-    ["They read magazines yesterday.", "Они читали журналы вчера."],
     ["He read before bed.", "Он читал перед сном."],
-    ["She read to her little brother.", "Она читала своему младшему брату."],
 
-    ["I buy bread at the shop.", "Я покупаю хлеб в магазине."],
-    ["You buy milk every day.", "Ты покупаешь молоко каждый день."],
+    // buy — V1 / V2
     ["We buy vegetables at the market.", "Мы покупаем овощи на рынке."],
-    ["They buy presents for friends.", "Они покупают подарки для друзей."],
-    ["He buys a new phone.", "Он покупает новый телефон."],
     ["She buys a dress for the party.", "Она покупает платье на вечеринку."],
-    
     ["I bought bread at the shop yesterday.", "Я купил хлеб в магазине вчера."],
-    ["You bought milk yesterday.", "Ты купил молоко вчера."],
-    ["We bought vegetables at the market.", "Мы купили овощи на рынке."],
-    ["They bought presents for friends.", "Они купили подарки для друзей."],
-    ["He bought a new phone.", "Он купил новый телефон."],
     ["She bought a dress for the party.", "Она купила платье на вечеринку."],
 
+    // send — V1 / V2
     ["I send a message to my friend.", "Я отправляю сообщение другу."],
-    ["You send an email.", "Ты отправляешь электронное письмо."],
-    ["We send postcards when we are on holiday.", "Мы отправляем открытки, когда мы в отпуске."],
-    ["They send letters to their family.", "Они отправляют письма своей семье."],
     ["He sends a photo to his mum.", "Он отправляет фото своей маме."],
-    ["She sends a gift by post.", "Она отправляет подарок по почте."],
-    
     ["I sent a message to my friend yesterday.", "Я отправил сообщение другу вчера."],
-    ["You sent an email.", "Ты отправил электронное письмо."],
-    ["We sent postcards when we were on holiday.", "Мы отправляли открытки, когда были в отпуске."],
-    ["They sent letters to their family.", "Они отправили письма своей семье."],
     ["He sent a photo to his mum.", "Он отправил фото своей маме."],
-    ["She sent a gift by post.", "Она отправила подарок по почте."],
 
-    ["I sometimes fall on the ice.", "Я иногда падаю на льду."],
-    ["You sometimes fall off your bike.", "Ты иногда падаешь с велосипеда."],
+    // fall — V1 / V2
     ["We fall asleep at night.", "Мы засыпаем ночью."],
-    ["They fall down on the grass.", "Они падают на траву."],
-    ["He falls from the tree.", "Он падает с дерева."],
     ["She sometimes falls in the park.", "Она иногда падает в парке."],
-    
     ["I fell on the ice yesterday.", "Я упал на льду вчера."],
-    ["You fell off your bike.", "Ты упал с велосипеда."],
-    ["We fell asleep at night.", "Мы заснули ночью."],
-    ["They fell down on the grass.", "Они упали на траву."],
-    ["He fell from the tree.", "Он упал с дерева."],
     ["She fell in the park.", "Она упала в парке."],
 
+    // cut — V1 / V2
     ["I cut paper with scissors.", "Я режу бумагу ножницами."],
-    ["You cut vegetables for soup.", "Ты режешь овощи для супа."],
-    ["We cut the cake into pieces.", "Мы режем торт на кусочки."],
-    ["They cut bread for breakfast.", "Они режут хлеб на завтрак."],
     ["He cuts his nails.", "Он стрижет ногти."],
-    ["She cuts an apple.", "Она режет яблоко."],
-    
     ["I cut paper with scissors yesterday.", "Я резал бумагу ножницами вчера."],
-    ["You cut vegetables for soup yesterday.", "Ты резал овощи для супа вчера."],
-    ["We cut the cake into pieces yesterday.", "Мы разрезали торт на кусочки вчера."],
-    ["They cut bread for breakfast yesterday.", "Они резали хлеб на завтрак вчера."],
     ["He cut his nails.", "Он подстриг ногти."],
-    ["She cut an apple.", "Она разрезала яблоко."],
 
-    ["I sell my old books.", "Я продаю свои старые книги."],
-    ["You sell lemonade in summer.", "Ты продаешь лимонад летом."],
-    ["We sell tickets for the concert.", "Мы продаем билеты на концерт."],
+    // sell — V1 / V2
     ["They sell fruit at the market.", "Они продают фрукты на рынке."],
-    ["He sells his car.", "Он продает свою машину."],
     ["She sells handmade bags.", "Она продает сумки ручной работы."],
-    
     ["I sold my old books last week.", "Я продал свои старые книги на прошлой неделе."],
-    ["You sold lemonade in summer.", "Ты продавал лимонад летом."],
-    ["We sold tickets for the concert.", "Мы продали билеты на концерт."],
-    ["They sold fruit at the market.", "Они продавали фрукты на рынке."],
-    ["He sold his car.", "Он продал свою машину."],
     ["She sold handmade bags.", "Она продавала сумки ручной работы."],
 
+    // drive — V1 / V2
     ["I drive to work every day.", "Я езжу на работу каждый день."],
-    ["You drive very well.", "Ты очень хорошо водишь машину."],
-    ["We drive to the beach on Sunday.", "Мы едем на пляж в воскресенье."],
-    ["They drive to another city.", "Они едут в другой город."],
     ["He drives a red car.", "Он водит красную машину."],
-    ["She drives slowly.", "Она ездит медленно."],
-    
     ["I drove to work yesterday.", "Я ездил на работу вчера."],
-    ["You drove very well.", "Ты очень хорошо водил машину."],
-    ["We drove to the beach on Sunday.", "Мы ездили на пляж в воскресенье."],
-    ["They drove to another city.", "Они ездили в другой город."],
     ["He drove a red car.", "Он водил красную машину."],
-    ["She drove slowly.", "Она ехала медленно."],
 
-    ["I wear a blue shirt on Mondays.", "Я ношу синюю рубашку по понедельникам."],
+    // wear — V1 / V2
     ["You wear glasses.", "Ты носишь очки."],
-    ["We wear uniforms at school.", "Мы носим форму в школе."],
-    ["They wear warm clothes in winter.", "Они носят теплую одежду зимой."],
     ["He wears a black hat.", "Он носит черную шляпу."],
-    ["She wears a red dress.", "Она носит красное платье."],
-    
     ["I wore a blue shirt yesterday.", "Вчера я был в синей рубашке."],
-    ["You wore glasses.", "Ты носил очки."],
-    ["We wore uniforms at school.", "Мы носили форму в школе."],
-    ["They wore warm clothes in winter.", "Они носили теплую одежду зимой."],
     ["He wore a black hat.", "Он носил черную шляпу."],
-    ["She wore a red dress.", "Она носила красное платье."],
 
+    // eat — V1 / V2
     ["I eat an apple every day.", "Я ем яблоко каждый день."],
-    ["You eat breakfast at 7 o'clock.", "Ты завтракаешь в 7 часов."],
-    ["We eat lunch at school.", "Мы обедаем в школе."],
-    ["They eat dinner together.", "Они ужинают вместе."],
     ["He eats soup for lunch.", "Он ест суп на обед."],
-    ["She eats a sandwich.", "Она ест сэндвич."],
-    
     ["I ate an apple yesterday.", "Я съел яблоко вчера."],
-    ["You ate breakfast at 7 o'clock.", "Ты позавтракал в 7 часов."],
-    ["We ate lunch at school.", "Мы пообедали в школе."],
-    ["They ate dinner together.", "Они поужинали вместе."],
     ["He ate soup for lunch.", "Он съел суп на обед."],
-    ["She ate a sandwich.", "Она съела сэндвич."],
 
+    // teach — V1 / V2
     ["I teach English to children.", "Я учу детей английскому."],
-    ["You teach me how to dance.", "Ты учишь меня танцевать."],
-    ["We teach at the university.", "Мы преподаем в университете."],
-    ["They teach French at school.", "Они преподают французский в школе."],
     ["He teaches history.", "Он преподает историю."],
-    ["She teaches music.", "Она преподает музыку."],
-    
     ["I taught English to children last year.", "Я учил детей английскому в прошлом году."],
-    ["You taught me how to dance.", "Ты научил меня танцевать."],
-    ["We taught at the university.", "Мы преподавали в университете."],
-    ["They taught French at school.", "Они преподавали французский в школе."],
     ["He taught history.", "Он преподавал историю."],
-    ["She taught music.", "Она преподавала музыку."],
 
-
+    // catch — V1 / V2
     ["I catch the ball.", "Я ловлю мяч."],
-    ["You catch the bus every morning.", "Ты садишься на автобус каждое утро."],
-    ["We catch fish in the river.", "Мы ловим рыбу в реке."],
-    ["They catch butterflies.", "Они ловят бабочек."],
-    ["He catches the train.", "Он успевает на поезд."],
     ["She catches a cold in winter.", "Она простужается зимой."],
-    
     ["I caught the ball yesterday.", "Я поймал мяч вчера."],
-    ["You caught the bus every morning.", "Ты садился на автобус каждое утро."],
-    ["We caught fish in the river.", "Мы ловили рыбу в реке."],
-    ["They caught butterflies.", "Они ловили бабочек."],
-    ["He caught the train.", "Он успел на поезд."],
     ["She caught a cold in winter.", "Она простудилась зимой."],
 
-    ["I draw a picture of my cat.", "Я рисую своего кота."],
-    ["You draw a flower.", "Ты рисуешь цветок."],
+    // draw — V1 / V2
     ["We draw with pencils.", "Мы рисуем карандашами."],
-    ["They draw animals.", "Они рисуют животных."],
     ["He draws a house.", "Он рисует дом."],
-    ["She draws a tree.", "Она рисует дерево."],
-    
     ["I drew a picture of my cat yesterday.", "Я нарисовал своего кота вчера."],
-    ["You drew a flower.", "Ты нарисовал цветок."],
-    ["We drew with pencils.", "Мы рисовали карандашами."],
-    ["They drew animals.", "Они рисовали животных."],
     ["He drew a house.", "Он нарисовал дом."],
-    ["She drew a tree.", "Она нарисовала дерево."],
 
-    ["I choose a book from the shelf.", "Я выбираю книгу с полки."],
-    ["You choose a gift for your friend.", "Ты выбираешь подарок для друга."],
+    // choose — V1 / V2
     ["We choose a film to watch.", "Мы выбираем фильм для просмотра."],
-    ["They choose a restaurant for dinner.", "Они выбирают ресторан для ужина."],
     ["He chooses a blue shirt.", "Он выбирает синюю рубашку."],
-    ["She chooses an apple.", "Она выбирает яблоко."],
-    
     ["I chose a book from the shelf yesterday.", "Я выбрал книгу с полки вчера."],
-    ["You chose a gift for your friend.", "Ты выбрал подарок для друга."],
-    ["We chose a film to watch.", "Мы выбрали фильм для просмотра."],
-    ["They chose a restaurant for dinner.", "Они выбрали ресторан для ужина."],
     ["He chose a blue shirt.", "Он выбрал синюю рубашку."],
-    ["She chose an apple.", "Она выбрала яблоко."],
 
-    ["I fight with my brother sometimes.", "Я иногда дерусь с братом."],
-    ["You fight for your rights.", "Ты борешься за свои права."],
-    ["We fight against a strong team.", "Мы боремся с сильной командой."],
-    ["They fight in the playground.", "Они дерутся на детской площадке."],
-    ["He fights with his friend.", "Он ссорится со своим другом."],
-    ["She fights for her team.", "Она борется за свою команду."],
-    
-    ["I fought with my brother yesterday.", "Я подрался с братом вчера."],
-    ["You fought for your rights.", "Ты боролся за свои права."],
-    ["We fought against a strong team.", "Мы боролись с сильной командой."],
-    ["They fought in the playground.", "Они дрались на детской площадке."],
-    ["He fought with his friend.", "Он поссорился со своим другом."],
-    ["She fought for her team.", "Она боролась за свою команду."],
-
+    // forget — V1 / V2
     ["I often forget my keys.", "Я часто забываю ключи."],
-    ["You forget to do your homework.", "Ты забываешь сделать домашнее задание."],
-    ["We forget names sometimes.", "Мы иногда забываем имена."],
-    ["They forget the way to school.", "Они забывают дорогу в школу."],
-    ["He forgets his phone.", "Он забывает свой телефон."],
     ["She forgets to call her mum.", "Она забывает позвонить маме."],
-    
     ["I forgot my keys yesterday.", "Я забыл ключи вчера."],
-    ["You forgot to do your homework.", "Ты забыл сделать домашнее задание."],
-    ["We forgot names sometimes.", "Мы иногда забывали имена."],
-    ["They forgot the way to school.", "Они забыли дорогу в школу."],
-    ["He forgot his phone.", "Он забыл свой телефон."],
     ["She forgot to call her mum.", "Она забыла позвонить маме."],
 
-    ["I fly to Moscow every summer.", "Я летаю в Москву каждое лето."],
+    // fly — V1 / V2
     ["You fly a kite in the park.", "Ты запускаешь воздушного змея в парке."],
-    ["We fly by plane.", "Мы летим на самолете."],
-    ["They fly to another country.", "Они летят в другую страну."],
     ["He flies a small plane.", "Он управляет маленьким самолетом."],
-    ["She flies to see her family.", "Она летит повидать свою семью."],
-    
-    ["I flew to Moscow last summer.", "Я летал в Москву прошлым летом."],
     ["You flew a kite in the park.", "Ты запускал воздушного змея в парке."],
-    ["We flew by plane.", "Мы летели на самолете."],
-    ["They flew to another country.", "Они летели в другую страну."],
     ["He flew a small plane.", "Он управлял маленьким самолетом."],
-    ["She flew to see her family.", "Она летела повидать свою семью."],
 
+    // sing — V1 / V2
     ["I sing in the shower.", "Я пою в душе."],
-    ["You sing very well.", "Ты поешь очень хорошо."],
-    ["We sing songs in class.", "Мы поем песни в классе."],
-    ["They sing at the concert.", "Они поют на концерте."],
-    ["He sings a happy song.", "Он поет веселую песню."],
     ["She sings to her baby.", "Она поет своему ребенку."],
-    
     ["I sang in the shower yesterday.", "Я пел в душе вчера."],
-    ["You sang very well.", "Ты пел очень хорошо."],
-    ["We sang songs in class.", "Мы пели песни в классе."],
-    ["They sang at the concert.", "Они пели на концерте."],
-    ["He sang a happy song.", "Он пел веселую песню."],
     ["She sang to her baby.", "Она пела своему ребенку."],
 
+    // sleep — V1 / V2
     ["I sleep eight hours every night.", "Я сплю восемь часов каждую ночь."],
-    ["You sleep on the sofa.", "Ты спишь на диване."],
-    ["We sleep in a big bed.", "Мы спим на большой кровати."],
-    ["They sleep in a tent.", "Они спят в палатке."],
     ["He sleeps with the window open.", "Он спит с открытым окном."],
-    ["She sleeps for nine hours every night.", "Она спит по девять часов каждую ночь."],
-    
     ["I slept eight hours last night.", "Я спал восемь часов прошлой ночью."],
-    ["You slept on the sofa.", "Ты спал на диване."],
-    ["We slept in a big bed.", "Мы спали на большой кровати."],
-    ["They slept in a tent.", "Они спали в палатке."],
     ["He slept with the window open.", "Он спал с открытым окном."],
-    ["She slept for nine hours last night.", "Она спала девять часов прошлой ночью."],
 
+    // drink — V1 / V2
     ["I drink water every day.", "Я пью воду каждый день."],
-    ["You drink coffee in the morning.", "Ты пьешь кофе утром."],
-    ["We drink juice for breakfast.", "Мы пьем сок на завтрак."],
-    ["They drink tea in the evening.", "Они пьют чай вечером."],
     ["He drinks milk.", "Он пьет молоко."],
-    ["She drinks lemonade.", "Она пьет лимонад."],
-    
     ["I drank water yesterday.", "Я пил воду вчера."],
-    ["You drank coffee in the morning.", "Ты пил кофе утром."],
-    ["We drank juice for breakfast.", "Мы пили сок на завтрак."],
-    ["They drank tea in the evening.", "Они пили чай вечером."],
     ["He drank milk.", "Он пил молоко."],
-    ["She drank lemonade.", "Она пила лимонад."],
 
+    // ride — V1 / V2
     ["I ride a bike to school.", "Я езжу на велосипеде в школу."],
-    ["You ride a horse.", "Ты ездишь на лошади."],
-    ["We ride in a car.", "Мы едем в машине."],
-    ["They ride the bus.", "Они едут на автобусе."],
     ["He rides a scooter.", "Он ездит на самокате."],
-    ["She rides with her father.", "Она едет с отцом."],
-    
     ["I rode a bike to school yesterday.", "Я ехал на велосипеде в школу вчера."],
-    ["You rode a horse.", "Ты ехал на лошади."],
-    ["We rode in a car.", "Мы ехали в машине."],
-    ["They rode the bus.", "Они ехали на автобусе."],
     ["He rode a scooter.", "Он ехал на самокате."],
-    ["She rode with her father.", "Она ехала с отцом."],
 
+    // wake — V1 / V2
     ["I wake up at 7 o'clock.", "Я просыпаюсь в 7 часов."],
-    ["You wake up early.", "Ты просыпаешься рано."],
-    ["We wake up when the alarm rings.", "Мы просыпаемся, когда звенит будильник."],
-    ["They wake up late on Sundays.", "Они просыпаются поздно по воскресеньям."],
-    ["He wakes up before me.", "Он просыпается раньше меня."],
     ["She wakes up her little brother.", "Она будит своего младшего брата."],
-    
     ["I woke up at 7 o'clock yesterday.", "Я проснулся в 7 часов вчера."],
-    ["You woke up early.", "Ты проснулся рано."],
-    ["We woke up when the alarm rang.", "Мы проснулись, когда зазвенел будильник."],
-    ["They woke up late on Sunday.", "Они проснулись поздно в воскресенье."],
-    ["He woke up before me.", "Он проснулся раньше меня."],
     ["She woke up her little brother.", "Она разбудила своего младшего брата."],
 
+    // swim — V1 / V2
     ["I swim in the pool.", "Я плаваю в бассейне."],
-    ["You swim very fast.", "Ты плаваешь очень быстро."],
-    ["We swim in the sea.", "Мы плаваем в море."],
-    ["They swim in the lake.", "Они плавают в озере."],
     ["He swims every Saturday.", "Он плавает каждую субботу."],
-    ["She swims with her friends.", "Она плавает с друзьями."],
-    
     ["I swam in the pool yesterday.", "Я плавал в бассейне вчера."],
-    ["You swam very fast.", "Ты плавал очень быстро."],
-    ["We swam in the sea.", "Мы плавали в море."],
-    ["They swam in the lake.", "Они плавали в озере."],
     ["He swam every Saturday.", "Он плавал каждую субботу."],
-    ["She swam with her friends.", "Она плавала с друзьями."],
-
-    // Present Simple — write, writes
-    ["I write in my diary every day.", "Я пишу в своём дневнике каждый день."],
-    ["You write your name on the paper.", "Ты пишешь своё имя на бумаге."],
-    ["We write sentences in English.", "Мы пишем предложения на английском."],
-    ["They write emails every morning.", "Они пишут электронные письма каждое утро."],
-    ["He writes in his notebook.", "Он пишет в своей тетради."],
-    ["She writes stories for children.", "Она пишет рассказы для детей."],
-
-    // Present Continuous — writing
-    ["I am writing a letter.", "Я пишу письмо."],
-    ["You are writing a message.", "Ты пишешь сообщение."],
-    ["We are writing new words.", "Мы пишем новые слова."],
-    ["They are writing a story.", "Они пишут рассказ."],
-    ["He is writing an email.", "Он пишет электронное письмо."],
-    ["She is writing a shopping list.", "Она пишет список покупок."],
-
-    // Past Simple — wrote (V2)
-    ["I wrote a letter yesterday.", "Я написал письмо вчера."],
-    ["You wrote your name on the paper.", "Ты написал своё имя на бумаге."],
-    ["We wrote five sentences in English.", "Мы написали пять предложений на английском."],
-    ["They wrote emails yesterday morning.", "Они написали электронные письма вчера утром."],
-    ["He wrote a message to his friend.", "Он написал сообщение своему другу."],
-    ["She wrote a short story.", "Она написала короткий рассказ."],
-
-    // Present Perfect — written (V3)
-    ["I have written a letter.", "Я написал письмо."],
-    ["You have written the wrong answer.", "Ты написал неправильный ответ."],
-    ["We have written ten sentences.", "Мы написали десять предложений."],
-    ["They have written a new song.", "Они написали новую песню."],
-    ["He has written three books.", "Он написал три книги."],
-    ["She has written a shopping list.", "Она написала список покупок."],
-
-    // Future Simple — will write
-    ["I will write to you tomorrow.", "Я напишу тебе завтра."],
-    ["You will write a letter tomorrow.", "Ты напишешь письмо завтра."],
-    ["We will write a story together.", "Мы напишем рассказ вместе."],
-    ["They will write an email tonight.", "Они напишут электронное письмо сегодня вечером."],
-    ["He will write his name on the card.", "Он напишет своё имя на карточке."],
-    ["She will write a message to her mum.", "Она напишет сообщение своей маме."],
 
 ];
 
@@ -1192,12 +728,81 @@ const exercises_easy_listen_and_write_irregular_verbs = [
   ["swam", "плавать, плыть (V2)"],
 ];
 
+const a1_irregular_verbs_short_examples = [
+    ["be", "быть, находиться", ["I am happy", "Я счастлив"], ["I was happy", "Я был счастлив"]],
+    ["begin", "начинать", ["I begin work", "Я начинаю работу"], ["I began work", "Я начал работу"]],
+    ["bring", "приносить, приводить", ["I bring food", "Я приношу еду"], ["I brought food", "Я принёс еду"]],
+    ["buy", "покупать", ["I buy bread", "Я покупаю хлеб"], ["I bought bread", "Я купил хлеб"]],
+    ["catch", "ловить, поймать", ["I catch the ball", "Я ловлю мяч"], ["I caught the ball", "Я поймал мяч"]],
+    ["choose", "выбирать", ["I choose a book", "Я выбираю книгу"], ["I chose a book", "Я выбрал книгу"]],
+    ["come", "приходить, приезжать", ["I come home", "Я прихожу домой"], ["I came home", "Я пришёл домой"]],
+    ["cut", "резать", ["I cut bread", "Я режу хлеб"], ["I cut bread yesterday", "Я резал хлеб вчера"]],
+    ["do", "делать", ["I do my homework", "Я делаю домашнее задание"], ["I did my homework", "Я сделал домашнее задание"]],
+    ["draw", "рисовать, чертить", ["I draw a cat", "Я рисую кота"], ["I drew a cat", "Я нарисовал кота"]],
+    ["drink", "пить", ["I drink water", "Я пью воду"], ["I drank water", "Я пил воду"]],
+    ["drive", "водить машину", ["I drive a car", "Я вожу машину"], ["I drove a car", "Я водил машину"]],
+    ["eat", "есть", ["I eat an apple", "Я ем яблоко"], ["I ate an apple", "Я съел яблоко"]],
+    ["fall", "падать", ["I sometimes fall", "Я иногда падаю"], ["I fell yesterday", "Вчера я упал"]],
+    ["feel", "чувствовать", ["I feel tired", "Я чувствую усталость"], ["I felt tired", "Я чувствовал усталость"]],
+    ["find", "находить", ["I find my keys", "Я нахожу свои ключи"], ["I found my keys", "Я нашёл свои ключи"]],
+    ["fly", "летать", ["I fly to Spain", "Я летаю в Испанию"], ["I flew to Spain", "Я летал в Испанию"]],
+    ["forget", "забывать", ["I forget names", "Я забываю имена"], ["I forgot his name", "Я забыл его имя"]],
+    ["get", "получать, становиться", ["I get presents", "Я получаю подарки"], ["I got presents", "Я получил подарки"]],
+    ["give", "давать, дарить", ["I give her flowers", "Я дарю ей цветы"], ["I gave her flowers", "Я подарил ей цветы"]],
+    ["go", "идти, ехать", ["I go to school", "Я хожу в школу"], ["I went to school", "Я ходил в школу"]],
+    ["have", "иметь", ["I have a dog", "У меня есть собака"], ["I had a dog", "У меня была собака"]],
+    ["hear", "слышать", ["I hear music", "Я слышу музыку"], ["I heard music", "Я слышал музыку"]],
+    ["know", "знать", ["I know the answer", "Я знаю ответ"], ["I knew the answer", "Я знал ответ"]],
+    ["learn", "учиться, изучать", ["I learn new words", "Я учу новые слова"], ["I learned new words", "Я выучил новые слова"]],
+    ["leave", "уходить, оставлять, покидать", ["I leave home", "Я ухожу из дома"], ["I left home", "Я ушёл из дома"]],
+    ["make", "делать, создавать", ["I make coffee", "Я готовлю кофе"], ["I made coffee", "Я приготовил кофе"]],
+    ["meet", "встречать, встречаться, знакомиться", ["I meet my friends", "Я встречаюсь с друзьями"], ["I met my friends", "Я встретился с друзьями"]],
+    ["pay", "платить", ["I pay for coffee", "Я плачу за кофе"], ["I paid for coffee", "Я заплатил за кофе"]],
+    ["put", "класть, ставить", ["I put my phone here", "Я кладу телефон сюда"], ["I put my phone here yesterday", "Я положил телефон сюда вчера"]],
+    ["read", "читать", ["I read every day", "Я читаю каждый день"], ["I read yesterday", "Я читал вчера"]],
+    ["ride", "ездить верхом, ездить на велосипеде или мотоцикле", ["I ride a bike", "Я езжу на велосипеде"], ["I rode a bike", "Я ездил на велосипеде"]],
+    ["run", "бежать, бегать", ["I run in the park", "Я бегаю в парке"], ["I ran in the park", "Я бегал в парке"]],
+    ["say", "говорить, сказать", ["I say hello", "Я здороваюсь"], ["I said hello", "Я поздоровался"]],
+    ["see", "видеть", ["I see a bird", "Я вижу птицу"], ["I saw a bird", "Я видел птицу"]],
+    ["sell", "продавать", ["I sell books", "Я продаю книги"], ["I sold books", "Я продавал книги"]],
+    ["send", "отправлять, посылать", ["I send a message", "Я отправляю сообщение"], ["I sent a message", "Я отправил сообщение"]],
+    ["show", "показывать", ["I show my photos", "Я показываю свои фотографии"], ["I showed my photos", "Я показал свои фотографии"]],
+    ["sing", "петь", ["I sing a song", "Я пою песню"], ["I sang a song", "Я пел песню"]],
+    ["sit", "сидеть", ["I sit on the sofa", "Я сижу на диване"], ["I sat on the sofa", "Я сидел на диване"]],
+    ["sleep", "спать", ["I sleep well", "Я хорошо сплю"], ["I slept well", "Я хорошо спал"]],
+    ["speak", "говорить, разговаривать", ["I speak English", "Я говорю по-английски"], ["I spoke English", "Я говорил по-английски"]],
+    ["swim", "плавать, плыть", ["I swim in the sea", "Я плаваю в море"], ["I swam in the sea", "Я плавал в море"]],
+    ["take", "брать, взять", ["I take a photo", "Я делаю фотографию"], ["I took a photo", "Я сделал фотографию"]],
+    ["teach", "учить, обучать, преподавать", ["I teach English", "Я преподаю английский"], ["I taught English", "Я преподавал английский"]],
+    ["tell", "рассказывать, сообщать", ["I tell a story", "Я рассказываю историю"], ["I told a story", "Я рассказал историю"]],
+    ["think", "думать", ["I think about you", "Я думаю о тебе"], ["I thought about you", "Я думал о тебе"]],
+    ["understand", "понимать", ["I understand you", "Я понимаю тебя"], ["I understood you", "Я понял тебя"]],
+    ["wake", "просыпаться, будить", ["I wake up early", "Я просыпаюсь рано"], ["I woke up early", "Я проснулся рано"]],
+    ["wear", "носить одежду, аксессуары", ["I wear glasses", "Я ношу очки"], ["I wore glasses", "Я носил очки"]],
+    ["write", "писать", ["I write", "Я пишу"], ["I wrote", "Я писал"]],
+];
+
+let g_practice_irregular_verbs_short = null;
 let g_practice_irregular_verbs_sentence = null;
 let g_practice_irregular_verbs = null;
      
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
+ {
+        // <div id="control_general_irregular_verbs_short"></div>
+        // <div id="listen_and_write_irregular_verbs_short"></div>
+
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbsShort, suffix_id: 'irregular_verbs_short'});
+        g_practice_irregular_verbs_short = new PracticeIrregularVerbs({
+            el_listen_and_write: document.getElementById('listen_and_write_irregular_verbs_short'), 
+            el_exercise_control: document.getElementById('control_general_irregular_verbs_short'), 
+            exercises_listen_and_write: getRandomMix(a1_irregular_verbs_short_examples, false),
+            editor_symbol: editor_symbol
+        });
+        g_practice_irregular_verbs_short.genExercisesListenAndWrite();
+
+ }
  {
         let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbsSentence, suffix_id: 'irregular_verbs_sentence'});
      
@@ -1227,7 +832,10 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 });
  
- 
+function checkAnswerGeneralIrregularVerbsShort(value){
+    value = textNormalize(value);
+    return value==g_practice_irregular_verbs_short.getAnswer();
+}
 function checkAnswerGeneralIrregularVerbsSentence(value){
     value = textNormalize(value);
     return value==g_practice_irregular_verbs_sentence.getAnswer();
