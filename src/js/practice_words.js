@@ -74,11 +74,13 @@ class PracticeWords {
         let origin3 = "";
         let word_help = "";
         let sentence_help = "";
+        let say_for_ru = '';
+        let answer_ru ='';
 
         if (this.to_en){
             switch (this.#menu_parts_of_speech) {
                 case "nouns": 
-                    origin = example[3];// перевод
+                    origin = example[3];// ru
                     origin2 = example2[3];
                     origin3 = example3[3];
                     
@@ -135,65 +137,77 @@ class PracticeWords {
         }else{
             switch (this.#menu_parts_of_speech) {
                 case "nouns": 
-                    origin = `${example[0]}  (<i>${example[5]}<i>)`;// en
-                    
+                    say_for_ru = example[5];
+                    const noun_variants1 = example.slice(0, 2).filter(val => val !== "");
+                    answer_ru = example[Math.floor(Math.random() * noun_variants1.length)];
+                    origin = `${answer_ru}  (<i>${example[5]}<i>)`;// en
                     const noun_variants2 = example2.slice(0, 2).filter(val => val !== "");
                     origin2 = `${example2[Math.floor(Math.random() * noun_variants2.length)]} (<i>${example2[5]}</i>)`;
                     const noun_variants3 = example3.slice(0, 2).filter(val => val !== "");
                     origin3 = `${example3[Math.floor(Math.random() * noun_variants3.length)]} (<i>${example3[5]}</i>)`;
-                    
                     sentence_help = '';
-                     
                     word_help = example[3];
                     break;
                 case "verbs":
-                    origin = `${example[0]}  (<i>${example[8]}</i>)`;
+                    say_for_ru = example[7];
+                    const verb_variants1 = example.slice(0, 5).filter(val => val !== "");
+                    answer_ru = example[Math.floor(Math.random() * verb_variants1.length)];
+                    origin = `${answer_ru}  (<i>${example[8]}</i>)`;
                     const verb_variants2 = example2.slice(0, 5).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * verb_variants2.length)]}  (<i>${example[8]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * verb_variants2.length)]}  (<i>${example2[8]}</i>)`;
                     const verb_variants3 = example3.slice(0, 5).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * verb_variants3.length)]}  (<i>${example[8]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * verb_variants3.length)]}  (<i>${example3[8]}</i>)`;
                     sentence_help = '';
-                    
                     word_help = example[6];
                     break;
                 case "irregular_verbs":
-                    origin = `${example[0]}  (<i>${example[7]}</i>)`;
+                    say_for_ru = example[7];
+                    const iverb_variants1 = example.slice(0, 5).filter(val => val !== "");
+                    answer_ru = example[Math.floor(Math.random() * iverb_variants1.length)];
+                    origin = `${answer_ru}  (<i>${example[7]}</i>)`;
                     const iverb_variants2 = example2.slice(0, 5).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * iverb_variants2.length)]}  (<i>${example[7]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * iverb_variants2.length)]}  (<i>${example2[7]}</i>)`;
                     const iverb_variants3 = example3.slice(0, 5).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * iverb_variants3.length)]}  (<i>${example[7]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * iverb_variants3.length)]}  (<i>${example3[7]}</i>)`;
                     sentence_help = '';
-                    
                     word_help = example[5];
                     break;
                 case "adverbs":
+                    say_for_ru = example[3];
+                    answer_ru = example[0];
                     origin = `${example[0]}  (<i>${example[3]}</i>)`;
-                    origin2 = `${example2[0]}  (<i>${example[3]}</i>)`;
-                    origin3 = `${example3[0]}  (<i>${example[3]}</i>)`;
+                    origin2 = `${example2[0]}  (<i>${example2[3]}</i>)`;
+                    origin3 = `${example3[0]}  (<i>${example3[3]}</i>)`;
                     sentence_help = '';
                     word_help = example[1];
                     break;
                 case "adjectives":
-                    origin = `${example[0]}  (<i>${example[5]}</i>)`;
+                    say_for_ru = example[5];
+                    const adjectives_variants1 = example.slice(0, 3).filter(val => val !== "");
+                    answer_ru = example[Math.floor(Math.random() * adjectives_variants1.length)];
+                    origin = `${answer_ru}  (<i>${example[5]}</i>)`;
                     const adjectives_variants2 = example2.slice(0, 3).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * adjectives_variants2.length)]}  (<i>${example[5]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * adjectives_variants2.length)]}  (<i>${example2[5]}</i>)`;
                     const adjectives_variants3 = example3.slice(0, 3).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * adjectives_variants3.length)]}  (<i>${example[5]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * adjectives_variants3.length)]}  (<i>${example3[5]}</i>)`;
                     sentence_help = '';
-                    
-                    word_help = example3[3];
+                    word_help = example[3];
                     break;
                 case "prepositions":
+                    say_for_ru = example[3];
+                    answer_ru = example[0];
                     origin = `${example[0]}  (<i>${example[3]}</i>)`;
-                    origin2 = `${example2[0]}  (<i>${example[3]}</i>)`;
-                    origin3 = `${example3[0]}  (<i>${example[3]}</i>)`;
+                    origin2 = `${example2[0]}  (<i>${example2[3]}</i>)`;
+                    origin3 = `${example3[0]}  (<i>${example3[3]}</i>)`;
                     sentence_help = '';
                     word_help = example[1];
                     break;
                 case "pronouns":
+                    say_for_ru = example[3];
+                    answer_ru = example[0];
                     origin = `${example[0]} (<i>${example[3]}</i>)`;
-                    origin2 = `${example2[0]} (<i>${example[3]}</i>)`;
-                    origin3 = `${example3[0]} (<i>${example[3]}</i>)`;
+                    origin2 = `${example2[0]} (<i>${example2[3]}</i>)`;
+                    origin3 = `${example3[0]} (<i>${example3[3]}</i>)`;
                     sentence_help = '';
                     word_help = example[1];
                     break;  
@@ -201,8 +215,12 @@ class PracticeWords {
         }
 
 
+        if (this.to_en){
+            this.#answer = this.textNormalize(word_help);
+        }else{
+            this.#answer = this.textNormalize(answer_ru);
+        }
 
-        this.#answer = this.textNormalize(word_help);
         
         const options = [origin, origin2, origin3].sort(() => Math.random() - 0.5);
         const quiz_html = `
@@ -225,9 +243,12 @@ class PracticeWords {
         
         this.#el_exercise_control.innerHTML = `<p>${control}</p>`;
         
-        // Вешаем обработчики после вставки HTML
         this.#el_exercise_control.querySelector(`.play-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
-            this.playSentence(word_help);
+            if (this.to_en){
+                this.playSentence(word_help);
+            }else{
+                this.playSentence(say_for_ru); 
+            }
         });
         
         this.#el_exercise_control.querySelector(`.help-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
@@ -296,14 +317,14 @@ class PracticeWords {
 
     createMenuWords(){
         this.#el_menu_words.insertAdjacentHTML('beforeend', `
-        <select id="level" title="уровень">
+        <select id="level_${this.to_en}" title="уровень">
             <option value="A1">A1</option>
             <option value="A2">A2</option>
             <option value="B1">B1</option>
             <option value="B2">B2</option>
             <option value="C1">C1</option>
         </select>
-        <select id="parts_of_speech" title="часть речи">
+        <select id="parts_of_speech_${this.to_en}" title="часть речи">
             <option value="nouns">nouns</option>
             <option value="verbs">verbs</option>
             <option value="irregular_verbs">irregular verbs</option>
@@ -315,8 +336,8 @@ class PracticeWords {
         <hr><br>
         `);
 
-        const levelSelect = this.#el_menu_words.querySelector('#level');
-        const posSelect = this.#el_menu_words.querySelector('#parts_of_speech');
+        const levelSelect = this.#el_menu_words.querySelector(`#level_${this.to_en}`);
+        const posSelect = this.#el_menu_words.querySelector(`#parts_of_speech_${this.to_en}`);
 
         levelSelect.addEventListener('change', (e) => {
             if (!e.target.matches('select')) return;

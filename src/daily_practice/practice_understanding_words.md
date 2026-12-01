@@ -1,14 +1,19 @@
 # Practice understanding words
 
-<div id="menu_words"></div>
-<div id="control"></div>
-<div id="listen_and_write"></div>
+
+### En to Ru
+
+<div id="menu_words_en"></div>
+<div id="control_en"></div>
+<div id="listen_and_write_en"></div>
  
 <br>
-<table id="pixel" class="pixel-table"></table><br>
+<table id="pixel_en" class="pixel-table"></table><br>
 
 
 ---
+
+### Ru to En
 
 <div id="menu_words_ru"></div>
 <div id="control_ru"></div>
@@ -46,10 +51,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         let editor_symbol = new EditorSymbol({callback: checkAnswerEn});
 
         g_practice_en = new PracticeWords({
-            el_listen_and_write: document.getElementById('listen_and_write'), 
-            el_exercise_control: document.getElementById('control'), 
-            el_menu_words: document.getElementById('menu_words'), 
-            el_pixel: document.getElementById('pixel'),
+            el_listen_and_write: document.getElementById('listen_and_write_en'), 
+            el_exercise_control: document.getElementById('control_en'), 
+            el_menu_words: document.getElementById('menu_words_en'), 
+            el_pixel: document.getElementById('pixel_en'),
             editor_symbol: editor_symbol
         });
         g_practice_en.genExercisesListenAndWrite();    
