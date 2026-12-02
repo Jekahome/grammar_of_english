@@ -18,6 +18,8 @@ class Record {
     #active = false;
     #destroyed = false;
     #session = 0;
+    discardRecording = false;
+    #blob = null;
 
     constructor(audioElement, {
         silenceMs = 1800,
@@ -35,8 +37,13 @@ class Record {
         this.threshold = threshold;
     }
 
+    get blob() {
+        return this.#blob;
+    }
+
     async start() {
         if (this.#destroyed || this.#active) return;
+        this.#blob = null;
         this.#active = true;
         const session = ++this.#session;
         let stream;
@@ -44,12 +51,24 @@ class Record {
             if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
                 throw new Error('Microphone recording is not supported in this browser/context');
             }
+            const discardRecording = this.discardRecording;
+
             stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+
             if (this.#destroyed || !this.#active || session !== this.#session) {
                 stream.getTracks().forEach(track => track.stop());
                 return;
             }
             this.#stream = stream;
+
+            // Skip initial microphone noise.
+            await new Promise(resolve => setTimeout(resolve, 60));
+
+            if (this.#destroyed || !this.#active || session !== this.#session) {
+                this.#cleanupStream(stream);
+                return;
+            }
+
             const chunks = [];
             const recorder = new MediaRecorder(stream);
             this.#recorder = recorder;
@@ -58,15 +77,20 @@ class Record {
             recorder.addEventListener('dataavailable', event => {
                 if (event.data.size > 0) chunks.push(event.data);
             });
+           
             recorder.addEventListener('stop', () => {
-                if (!this.#destroyed && chunks.length && session === this.#session) {
+                if (!discardRecording && !this.#destroyed && chunks.length && session === this.#session) {
                     const blob = new Blob(chunks, { type: mimeType || chunks[0].type });
+                    this.#blob = blob;
+
                     if (this.#url) URL.revokeObjectURL(this.#url);
+
                     this.#url = URL.createObjectURL(blob);
                     this.#audio.src = this.#url;
                     this.#audio.style.display = 'block';
                     this.#audio.load();
                 }
+
                 this.#cleanupStream(stream);
             });
 

@@ -14,6 +14,7 @@ class PracticeYourPlans {
     #exercises_listen_and_write = [];
     recognition_timer = null;
     #records = [];
+    static #microphoneInitialized = false;
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[]}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -121,7 +122,16 @@ class PracticeYourPlans {
     }
    
     genExercisesListenAndWrite(){
-        this.#index_listen_and_write += 1; 
+        this.#records.forEach(record => record.destroy());
+        this.#records = [];
+
+        if (this.recognition_timer) {
+            clearTimeout(this.recognition_timer);
+            this.recognition_timer = null;
+        }
+
+        this.#index_listen_and_write += 1;
+          
         if (this.#index_listen_and_write == this.#exercises_listen_and_write.length){
             this.#index_listen_and_write = 0;
         }
@@ -307,6 +317,21 @@ class PracticeYourPlans {
             console.log("you need write");
         }.bind(this));        
 
+         // TODO: убрать стартовый шум включения микрофона
+        if (!PracticeYourPlans.#microphoneInitialized) {
+            PracticeYourPlans.#microphoneInitialized = true;
+            const record = this.#records[0];
+            const button = this.#el_exercise_control.querySelector(
+                `.mic-btn-1-${this.#el_exercise_control.id}`
+            );
+            record.discardRecording = true;
+            button.click();
+            setTimeout(() => {
+                button.click();
+                record.stop();
+                record.discardRecording = false;
+            }, 500);
+        }
     }
 
     showClue(id) {

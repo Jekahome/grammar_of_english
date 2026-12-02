@@ -10,6 +10,7 @@ class Practice {
     #exercises_listen_and_write = [];
     #answer = '';
     recognition_timer = null;
+    static #microphoneInitialized = false;
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[], editor_symbol}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -99,6 +100,22 @@ class Practice {
         this.#el_exercise_control.querySelector(`.mic-btn-${this.#el_exercise_control.id}`).addEventListener('click', (e) => {
             this.micOn(e.currentTarget);
         });
+
+        // TODO: убрать стартовый шум включения микрофона
+        if (!Practice.#microphoneInitialized) {
+            Practice.#microphoneInitialized = true;
+            const record = this.#record;
+            const button = this.#el_exercise_control.querySelector(
+                `.mic-btn-${this.#el_exercise_control.id}`
+            );
+            record.discardRecording = true;
+            button.click();
+            setTimeout(() => {
+                button.click();
+                record.stop();
+                record.discardRecording = false;
+            }, 500);
+        }
     }
 
     playSentence(sentence) {

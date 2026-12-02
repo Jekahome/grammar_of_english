@@ -11,7 +11,18 @@ class Listen {
     #manualBtnNext = null;  
     #manualBtnRepeat = null;
     #manualBtnReplay = null;
+    #manualBtnRecordMic = null;
+    #manualBtnRecordSave = null;
+    #manualInputRecord  = null;
+    #manualRecordedAudio = null;
     subtitleTimeInfo = null;
+    #editor_voice = null;
+    recognition_timer = null;
+    #record = null;
+    static #microphoneInitialized = false;
+    #savedRecordings = new Map();
+    #downloadBtn = null;
+    #manualControls = null;
   
     subs = [];
     index = 0;
@@ -43,7 +54,10 @@ class Listen {
         container.appendChild(container_complexity);
         const br = document.createElement('br');
         container.appendChild(br);
- 
+        
+        this.recognition_timer = null;
+        this.#editor_voice = new EditorVoice({callback: (result, id) => this.recognition(result, id)});
+        
         this.createAudioSettings(container, audio);
         this.init();
         this.loadVTT(subtitles).then(e=>{
@@ -68,6 +82,26 @@ class Listen {
                 this.updateBody();
             }
         });
+    }
+
+    recognition(recognition, id=null) {
+        if (this.recognition_timer) {
+            clearTimeout(this.recognition_timer);
+        }
+        this.recognition_timer = setTimeout(() => {
+            this.setRecognition(recognition);
+            this.recognition_timer = null;
+        }, 500);
+    }
+
+    setRecognition(recognition) {
+        document.getElementById('listen-manual-input-record').value = recognition;
+    }
+
+    micOn(micEl, id) {
+        // Audio is recorded independently and stops automatically after silence.
+        this.#record.start();
+        this.#editor_voice.micOn(micEl, id);
     }
 
     async loadVTT(url) {
@@ -225,11 +259,11 @@ class Listen {
             this.#audio = listen_audio;
         }
 
-        // 2. Создаем Details (Settings Page)
+        // 2. Создаем Details (Settings)
         const details = document.createElement('details');
         
         const summary = document.createElement('summary');
-        summary.textContent = 'settings page';
+        summary.textContent = 'settings';
         details.appendChild(summary);
 
         const ul = document.createElement('ul');
@@ -300,6 +334,14 @@ class Listen {
             `;
             ul_inner.appendChild(li1_inner2);
 
+            const li1_inner3 = document.createElement('li');
+            li1_inner3.innerHTML = `
+            <label>
+                <input type="radio" name="mode" id="listen-mode-manual-record"> Manual with record
+            </label>
+            `;
+            ul_inner.appendChild(li1_inner3);
+
             li4.appendChild(ul_inner);
             ul.appendChild(li4);
         }
@@ -362,13 +404,20 @@ class Listen {
         //===========================================
         const listen_mode_auto = details.querySelector('#listen-mode-auto');
         const listen_mode_manual = details.querySelector('#listen-mode-manual');
- 
+        const listen_mode_manual_record = details.querySelector('#listen-mode-manual-record');
+
         listen_mode_auto.addEventListener('change', (e) => {
             if (e.target.checked) { 
                 this.#mode = "auto"; 
                 this.#manualBtnNext.style.display = 'none'; 
                 this.#manualBtnRepeat.style.display = 'none'; 
                 this.#manualBtnReplay.style.display = 'none';
+                this.#manualBtnRecordMic.style.display = 'none';
+                this.#manualBtnRecordSave.style.display = 'none';
+                this.#downloadBtn.style.display = 'none';
+                this.#manualInputRecord.style.display = 'none';
+                this.#manualRecordedAudio.style.display = 'none';
+                this.#manualControls.style.cssText = '';
             }
         });
         listen_mode_manual.addEventListener('change', (e) => {
@@ -378,9 +427,63 @@ class Listen {
                 this.#manualBtnRepeat.style.display = ''; 
                 this.#manualBtnReplay.style.display = '';
                 this.subtitleTimeInfo.style.display = '';
+                this.#manualBtnRecordMic.style.display = 'none';
+                this.#manualBtnRecordSave.style.display = 'none';
+                this.#downloadBtn.style.display = 'none';
+                this.#manualInputRecord.style.display = 'none';
+                this.#manualRecordedAudio.style.display = 'none';
+                this.#manualControls.style.cssText = `
+                    display: inline-flex;
+                    align-items: center;
+                    gap: 4px;
+                `;
+            }
+        });
+        listen_mode_manual_record.addEventListener('change', (e) => {
+            if (e.target.checked) { 
+                this.#mode = "manual"; 
+                this.#manualBtnNext.style.display = ''; 
+                this.#manualBtnRepeat.style.display = ''; 
+                this.#manualBtnReplay.style.display = '';
+                this.subtitleTimeInfo.style.display = '';
+                this.#manualBtnRecordMic.style.display = '';
+                this.#manualBtnRecordSave.style.display = '';
+                this.#downloadBtn.style.display = '';
+                this.#manualInputRecord.style.display = '';
+                this.#manualRecordedAudio.style.display = '';
+                this.#manualControls.style.cssText = `
+                    display: flex;
+                    align-items: center;
+                    justify-content: flex-start;
+                    gap: 4px;
+                    width: 100%;
+                    margin: 8px 0;
+                `;
+
+                if (!Listen.#microphoneInitialized) {
+                    Listen.#microphoneInitialized = true;
+
+                    const record = this.#record;
+                    const button = this.#manualBtnRecordMic;
+
+                    // TODO: убрать стартовый шум включения микрофона
+                    record.discardRecording = true;
+                    button.click();
+                    setTimeout(() => {
+                        button.click();
+                        record.stop();
+                        record.discardRecording = false;
+                    }, 500);
+                }
             }
         });
 
+
+        this.#manualControls = document.createElement('div');
+        this.#manualControls.id = 'listen-manual-controls';
+        container.appendChild(this.#manualControls);
+
+        
         const manualBtnRepeat = document.createElement('button');
         manualBtnRepeat.textContent = '< Prev';
         manualBtnRepeat.id = 'listen-manual-repeat';
@@ -388,6 +491,16 @@ class Listen {
         manualBtnRepeat.style.display = 'none';
         manualBtnRepeat.addEventListener('click', () => {
             if (!this.subs.length) return;
+
+            if (this.#record) {
+                this.#record.destroy();
+                this.#record = null;
+            }
+            if (this.recognition_timer) {
+                clearTimeout(this.recognition_timer);
+                this.recognition_timer = null;
+            }
+            this.#record = new Record(this.#manualRecordedAudio);
 
             this.index = Math.max(0, this.index - 1);
 
@@ -397,7 +510,7 @@ class Listen {
             this.updateBody();
             this.#audio.play();
         });
-        container.appendChild(manualBtnRepeat);
+        this.#manualControls.appendChild(manualBtnRepeat);
         this.#manualBtnRepeat = manualBtnRepeat;
 
 
@@ -415,7 +528,7 @@ class Listen {
             this.#audio.currentTime = current.start;
             this.#audio.play();
         });
-        container.appendChild(manualBtnReplay);
+        this.#manualControls.appendChild(manualBtnReplay);
         this.#manualBtnReplay = manualBtnReplay;
 
         document.addEventListener('keydown', (event) => {
@@ -443,6 +556,17 @@ class Listen {
         manualBtnNext.addEventListener('click', () => {
             if (!this.subs.length) return;
 
+            if (this.#record) {
+                this.#record.destroy();
+                this.#record = null;
+            }
+            if (this.recognition_timer) {
+                clearTimeout(this.recognition_timer);
+                this.recognition_timer = null;
+            }
+            
+            this.#record = new Record(this.#manualRecordedAudio);
+
             this.index = Math.min(
                 this.subs.length - 1,
                 this.index + 1
@@ -454,7 +578,7 @@ class Listen {
             this.updateBody();
             this.#audio.play();
         });
-        container.appendChild(manualBtnNext);
+        this.#manualControls.appendChild(manualBtnNext);
         this.#manualBtnNext = manualBtnNext;
 
 
@@ -468,7 +592,82 @@ class Listen {
         `;
         this.subtitleTimeInfo = subtitleTimeInfo;
         this.startSubtitleTimeTracking();
-        container.appendChild(this.subtitleTimeInfo);
+        this.#manualControls.appendChild(this.subtitleTimeInfo);
+
+
+
+
+        // кнопки управления записью
+
+
+        const manualBtnRecordMic = document.createElement('button');
+        manualBtnRecordMic.textContent = '🎙️';
+        manualBtnRecordMic.id = 'listen-manual-record-mic';
+        manualBtnRecordMic.className = 'control-manual-btn';
+        manualBtnRecordMic.style.display = 'none';
+        manualBtnRecordMic.style.flexShrink = '0';
+        manualBtnRecordMic.addEventListener('click', (e) => {
+           this.micOn(e.currentTarget);
+        });
+        this.#manualControls.appendChild(manualBtnRecordMic);
+        this.#manualBtnRecordMic = manualBtnRecordMic;
+
+
+        const manualBtnRecordSave = document.createElement('button');
+        manualBtnRecordSave.textContent = '💾';
+        manualBtnRecordSave.title = 'Save audio file';
+        manualBtnRecordSave.id = 'listen-manual-record-save';
+        manualBtnRecordSave.className = 'control-manual-btn';
+        manualBtnRecordSave.style.flexShrink = '0';
+        manualBtnRecordSave.style.display = 'none';
+        manualBtnRecordSave.addEventListener('click', () => {
+            console.log('Save');
+            this.saveRecording();
+        });
+        this.#manualControls.appendChild(manualBtnRecordSave);
+        this.#manualBtnRecordSave = manualBtnRecordSave;
+
+
+        const downloadBtn = document.createElement('button');
+        downloadBtn.textContent = '⬇︎ (0)';
+        downloadBtn.title = 'Download all audio files';
+        downloadBtn.className = 'control-manual-btn';
+        downloadBtn.disabled = true;
+        downloadBtn.style.display = 'none';
+        downloadBtn.style.flexShrink = '0';
+        downloadBtn.addEventListener('click', () => {
+            console.log('Download all audio files');
+            this.downloadRecordings();
+        });
+        this.#manualControls.appendChild(downloadBtn);
+        this.#downloadBtn = downloadBtn;
+
+
+
+        // <audio id="recorded-audio" controls style="display:none; width:100%;"></audio>
+        const manualRecordedAudio = document.createElement('audio');
+        manualRecordedAudio.id = 'recorded-audio';
+        manualRecordedAudio.controls = true;
+        manualRecordedAudio.style.cssText = `
+            display: none;
+            flex: 1;
+            min-width: 0;
+            height: 36px;
+        `;
+        this.#manualControls.appendChild(manualRecordedAudio);
+        this.#manualRecordedAudio = manualRecordedAudio;
+        this.#record = new Record(this.#manualRecordedAudio);
+
+        const manualInputRecord = document.createElement('textarea');
+        manualInputRecord.id = 'listen-manual-input-record';
+        manualInputRecord.lang = "en";
+        manualInputRecord.spellcheck = "true";
+        manualInputRecord.rows = "2";
+        manualInputRecord.style.width = '100%';
+        manualInputRecord.style.boxSizing = 'border-box';
+        manualInputRecord.style.display = 'none';
+        container.appendChild(manualInputRecord);
+        this.#manualInputRecord = manualInputRecord;
 
         //===========================================
 
@@ -485,6 +684,27 @@ class Listen {
 
         styleTag.textContent = listen_css_editor.value;   
         container.appendChild(listen_subs);
+
+    }
+
+    saveRecording() {
+        const blob = this.#record?.blob;
+
+        if (!blob || this.index < 0) return;
+
+        this.#savedRecordings.set(this.index, blob);
+
+        if (this.#downloadBtn) {
+            this.#downloadBtn.disabled = false;
+            this.#downloadBtn.textContent =
+                `⬇︎ (${this.#savedRecordings.size}/${this.subs.length})`;
+        }
+
+        this.#manualBtnRecordSave.textContent = '💾 ✓';
+
+        setTimeout(() => {
+            this.#manualBtnRecordSave.textContent = '💾';
+        }, 1000);
     }
 
     renderComplexity(container_complexity) {
@@ -563,6 +783,144 @@ class Listen {
         };
 
         this.subtitleTimeTrackingId = requestAnimationFrame(tick);
+    }
+
+    async downloadRecordings() {
+        if (!this.#savedRecordings.size) return;
+
+        const button = this.#downloadBtn;
+        button.disabled = true;
+        button.textContent = 'Preparing...';
+
+        const AudioContextClass =
+            window.AudioContext || window.webkitAudioContext;
+
+        let context = null;
+
+        try {
+            context = new AudioContextClass({
+                sampleRate: 24000
+            });
+
+            // Sort recordings by subtitle index.
+            const recordings = [...this.#savedRecordings.entries()]
+                .sort((a, b) => a[0] - b[0]);
+
+            const audioParts = [];
+            let totalLength = 0;
+
+            for (const [index, blob] of recordings) {
+                const arrayBuffer = await blob.arrayBuffer();
+                const decoded = await context.decodeAudioData(arrayBuffer);
+
+                const samples = new Float32Array(decoded.length);
+
+                // Convert audio to mono.
+                for (let channel = 0; channel < decoded.numberOfChannels; channel++) {
+                    const data = decoded.getChannelData(channel);
+
+                    for (let i = 0; i < data.length; i++) {
+                        samples[i] += data[i] / decoded.numberOfChannels;
+                    }
+                }
+
+                audioParts.push(samples);
+                totalLength += samples.length;
+            }
+
+            // Merge all audio fragments.
+            const merged = new Float32Array(totalLength);
+
+            let offset = 0;
+
+            for (const part of audioParts) {
+                merged.set(part, offset);
+                offset += part.length;
+            }
+
+            // Create a single WAV file.
+            const wav = this.createWav(merged, context.sampleRate);
+
+            const url = URL.createObjectURL(wav);
+            const link = document.createElement('a');
+
+            link.href = url;
+
+            const title = (document.querySelector('main h1')?.textContent.trim()
+                || 'my-audiobook')
+                .replace('Listen:','')
+                .replace(/[<>:"/\\|?*]/g, '')
+                .trim()
+                .replace(/\s+/g, '_');
+
+            const now = new Date();
+            const pad = n => String(n).padStart(2, '0');
+
+            const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+            const time = `${pad(now.getHours())}-${pad(now.getMinutes())}-${pad(now.getSeconds())}`;
+
+            link.download = `${title || 'my-audiobook'}_${date}_${time}.wav`;
+
+            document.body.appendChild(link);
+            link.click();
+            link.remove();
+
+            setTimeout(() => URL.revokeObjectURL(url), 1000);
+
+        } catch (error) {
+            console.error('Listen: audio export failed:', error);
+        } finally {
+            if (context) await context.close().catch(() => {});
+
+            button.disabled = false;
+            button.textContent =
+                `⬇︎ (${this.#savedRecordings.size}/${this.subs.length})`;
+        }
+    }
+
+    createWav(samples, sampleRate) {
+        const buffer = new ArrayBuffer(44 + samples.length * 2);
+        const view = new DataView(buffer);
+
+        const writeString = (offset, value) => {
+            for (let i = 0; i < value.length; i++) {
+                view.setUint8(offset + i, value.charCodeAt(i));
+            }
+        };
+
+        // WAV header.
+        writeString(0, 'RIFF');
+        view.setUint32(4, buffer.byteLength - 8, true);
+        writeString(8, 'WAVE');
+
+        // Format chunk.
+        writeString(12, 'fmt ');
+        view.setUint32(16, 16, true);
+        view.setUint16(20, 1, true); // PCM
+        view.setUint16(22, 1, true); // Mono
+        view.setUint32(24, sampleRate, true);
+        view.setUint32(28, sampleRate * 2, true);
+        view.setUint16(32, 2, true);
+        view.setUint16(34, 16, true);
+
+        // Data chunk.
+        writeString(36, 'data');
+        view.setUint32(40, samples.length * 2, true);
+
+        // Float32 to signed 16-bit PCM.
+        for (let i = 0; i < samples.length; i++) {
+            const sample = Math.max(-1, Math.min(1, samples[i]));
+
+            view.setInt16(
+                44 + i * 2,
+                sample < 0 ? sample * 0x8000 : sample * 0x7fff,
+                true
+            );
+        }
+
+        return new Blob([buffer], {
+            type: 'audio/wav'
+        });
     }
 }
 

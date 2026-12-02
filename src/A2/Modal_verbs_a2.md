@@ -12,6 +12,7 @@
 * have to – необходимость/обязанность (I have to work tomorrow.)
 
 * need to – необходимость (Do I need to bring my passport?)
+  * You needn't go there – Тебе нет необходимости идти туда.
 
 На A2 добавляются вежливые формы (would, could, may, might) и разные степени обязательности (must, have to, need to).
 

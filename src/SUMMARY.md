@@ -22,7 +22,7 @@
   - [Table of irregular verbs](A1/Irregular_verbs.md)
   - [Preposition of, Possessive 's, Quantity nouns (принадлежность)](A1/Preposition_of.md)
   - [Possessive forms of sentences (притяжательные формы предложений)](A1/Possessive_forms_of_sentences.md)
-  - [Modal verbs: Can, Must, Should, Will](A1/Modal_verbs_can_must_should_will.md)
+  - [Modal verbs: Can, Must, May, Should, Will](A1/Modal_verbs_can_must_should_will.md)
   - [Questions](A1/Questions_A1.md)
     - [Questions: General question](A1/General_question.md)
     - [Questions: Interrogative Adverbs (where, when, why, how)](A1/Interrogative_adverbs_where_when_why_how.md)

@@ -1,4 +1,4 @@
-# Modal verbs: Can, Must, Should, Will
+# Modal verbs: Can, Must, May, Should, Will
 
 На этом уровне учат только самые базовые модальные глаголы и их простые значения:
 * can / can’t / cannot – умение, разрешение и возможность (*I can swim.* / *I can’t drive.*)
@@ -27,17 +27,22 @@
 1. **Нет окончания -s в 3 лице**
 
    * *She must go.* ✅
-   * (Не *She musts go*) ❌
+   * (*She musts go*) ❌
 
 2. **После них идёт глагол без to**
 
    * *I must study.* ✅
-   * (Не *I must to study*) ❌
+   * (*I must to study*) ❌
 
 3. **Ограниченная форма**
 
    * У модальных глаголов обычно нет форм прошедшего времени (must → в прошлом заменяется на had to).
    * У них нет инфинитива (*to must* не существует).
+
+4. **Вопрос и отрицание эти глаголы образуют без вспомогательного глагола do:**
+   * *Can you speak English? – Вы можете говорить по английский?*
+   * *He cannot speak English. – Он не может говорить по английский.*
+   * *You must not forget it. – Ты не должен забывать это.*
 
 ---
 
@@ -82,6 +87,7 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 ### Разрешение или возможность:
 * ***Can** I use your phone? — Можно мне воспользоваться твоим телефоном?*
 * *You **can** go home now. — Ты можешь идти домой сейчас.*
+* *You **can** take the book. — Ты можеш взять эту книгу.*
 * ***Can** you help me? — Можешь мне помочь?*
 * *It **can** rain tomorrow. — Завтра может пойти дождь.*
 * *I **can't** lift this box. — Я не могу поднять эту коробку.*
@@ -92,7 +98,6 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 * ***Could** you pass me the salt, please? — Можете передать мне соль, пожалуйста?*
 * *She **could** have been late because of the traffic. — Она могла опоздать из-за пробок.*
 * *She said she **could** help me. — Она сказала, что может мне помочь.*
-
 * *I **could not** sleep last night. – Я не мог спать прошлой ночью.*
 * *He **could not** open the door. – Он не смог открыть дверь.*
 * *We **could not** hear the music. – Мы не могли слышать музыку.*
@@ -128,6 +133,11 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 
 * У **can** нет формы будущего → для будущего используют **will be able to** (I will be able to swim next summer). Но это уже уровень A2–B1.
 * У **can** нет инфинитива (*to can* ❌). Вместо этого → *to be able to*.
+   * *I will be able to speak English. — Я смогу говорить по-английски.*
+   * *Will you be able to speak English? — Ты сможешь говорить по-английски?*
+
+
+
 
 <h2>Exercise: listen and write modal verb Can</h2>
 <div id="control_can"></div>
@@ -137,7 +147,7 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 
 </details>
 
-## Must / mustn’t 
+## Must / mustn’t / may
 
 <br>
 <details>
@@ -145,8 +155,9 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 
 ###  Значение
 
-* **must** = обязанность, необходимость (нужно / должен).
+* **must** = должествование, обязанность, необходимость (нужно / должен).
 * **mustn’t** = запрет (нельзя).
+* **may** = мочь, в смысле иметь разрешение 
 
 Это используется, когда правило или обязанность **строгое и важное**.
  
@@ -154,22 +165,38 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 ### Структура
 
 **Утверждение:**
+
 `Subject + must + verb (без to)`
 
+`Subject + may + verb (без to)`
+
 * *I must go. – Я должен идти.*
+* *I may go. – Возможно, я пойду.*
+* *You may sit here. – Ты можешь сесть здесь.*
 
 **Отрицание:**
+
 `Subject + mustn’t + verb`
 
+`Subject + may not + verb`
+
 * *You mustn’t run here. – Здесь нельзя бегать.*
+* *He may not come. – Возможно, он не придёт.*
+* *You may not enter. – Тебе нельзя входить.*
 
 **Вопрос:**
+
 `Must + subject + verb?`
 
+`May + subject + verb?`
+
 * *Must we be quiet? – Мы должны быть тихо?*
-  
+* *May I come in? – Могу я войти?*
+* *May I ask a question? – Могу я задать вопрос?*
+
 ###  Примеры
 
+* *You must speak English. – Ты должен говорить по-английски.*
 * *You must do your homework. – Ты должен сделать домашнее задание.*
 * *I must call my mother. – Я должен позвонить маме.*
 * *You mustn’t smoke here. – Здесь нельзя курить.*
@@ -181,7 +208,11 @@ Can не имеет различных форм (например, `-ing`, `-ed`
 * В A1 **must** = строгая обязанность, правило.
 * В A1 **mustn’t** = строгий запрет.
 * Не используют ещё значения «логический вывод» (He must be tired) — это будет на **B1**.
-  
+* У **may** нет формы будущего → для будущего используют **be allowed to**
+* У **must** нет формы будущего → для будущего используют **have to**
+   * *You will have to speak English. — Ты должен будешь говорить по-английски.*
+   * *He had to speak English. — Он должен был говорить по-английски.*
+   * *Did he have to speak English? — Он должен был говорить по-английски?*
 
 <h2>Exercise: listen and write modal verb Must</h2>
 <div id="control_must"></div>
@@ -419,10 +450,10 @@ const exercises_easy_listen_and_write_can = [
     ["We couldn't open the box.", "Мы не смогли открыть коробку."],
     ["He could not speak English then.", "Он не мог говорить по-английски тогда."],
     ["They couldn't run to the bus.", "Они не смогли добежать до автобуса."],
-  
 ];
+
 const exercises_easy_listen_and_write_must = [
-       ["I must open the door.", "Я должен открыть дверь."],
+    ["I must open the door.", "Я должен открыть дверь."],
     ["Must you open the door?", "Ты должен открыть дверь?"],
     ["I must not open the door.", "Я не должен открывать дверь."],
     ["She must make dinner.", "Она должна приготовить ужин."],
@@ -513,6 +544,106 @@ const exercises_easy_listen_and_write_must = [
     ["Must we give money, not dollars?", "Мы должны дать деньги, а не доллары?"],
     ["We mustn’t give dollars.", "Нам нельзя давать доллары."],
   
+
+    // Permission — разрешение
+    ["You may open the door.", "Ты можешь открыть дверь."],
+    ["May I open the door?", "Могу я открыть дверь?"],
+    ["You may not open the door.", "Тебе нельзя открывать дверь."],
+
+    ["You may sit here.", "Ты можешь сесть здесь."],
+    ["May I sit here?", "Могу я здесь сесть?"],
+    ["You may not sit here.", "Тебе нельзя здесь сидеть."],
+
+    ["You may take my book.", "Ты можешь взять мою книгу."],
+    ["May I take your book?", "Могу я взять твою книгу?"],
+    ["You may not take my book.", "Тебе нельзя брать мою книгу."],
+
+    ["You may use my phone.", "Ты можешь воспользоваться моим телефоном."],
+    ["May I use your phone?", "Могу я воспользоваться твоим телефоном?"],
+    ["You may not use my phone.", "Тебе нельзя пользоваться моим телефоном."],
+
+    ["You may go outside.", "Ты можешь выйти на улицу."],
+    ["May I go outside?", "Могу я выйти на улицу?"],
+    ["You may not go outside.", "Тебе нельзя выходить на улицу."],
+
+    ["You may eat here.", "Ты можешь здесь есть."],
+    ["May I eat here?", "Могу я здесь поесть?"],
+    ["You may not eat here.", "Тебе нельзя здесь есть."],
+
+    ["You may come in.", "Ты можешь войти."],
+    ["May I come in?", "Могу я войти?"],
+    ["You may not come in.", "Тебе нельзя входить."],
+
+    ["You may ask a question.", "Ты можешь задать вопрос."],
+    ["May I ask a question?", "Могу я задать вопрос?"],
+    ["You may not ask questions now.", "Тебе нельзя сейчас задавать вопросы."],
+
+    ["You may leave now.", "Ты можешь сейчас уйти."],
+    ["May I leave now?", "Могу я сейчас уйти?"],
+    ["You may not leave now.", "Тебе нельзя сейчас уходить."],
+
+    ["You may play in the garden.", "Ты можешь играть в саду."],
+    ["May we play in the garden?", "Можем мы поиграть в саду?"],
+    ["You may not play in the garden.", "Вам нельзя играть в саду."],
+
+    // Polite requests — вежливые просьбы
+    ["May I have some water?", "Можно мне немного воды?"],
+    ["May I have some coffee?", "Можно мне кофе?"],
+    ["May I have your name?", "Могу я узнать ваше имя?"],
+    ["May I see your ticket?", "Могу я посмотреть ваш билет?"],
+    ["May I help you?", "Могу я вам помочь?"],
+    ["May I speak to your mother?", "Могу я поговорить с твоей мамой?"],
+    ["May I close the window?", "Могу я закрыть окно?"],
+    ["May I try this dress on?", "Могу я примерить это платье?"],
+    ["May I take a photo?", "Могу я сделать фотографию?"],
+    ["May we come tomorrow?", "Можем мы прийти завтра?"],
+
+    // Possibility — вероятность
+    ["It may rain today.", "Возможно, сегодня пойдёт дождь."],
+    ["It may not rain today.", "Возможно, сегодня дождя не будет."],
+
+    ["He may come tomorrow.", "Возможно, он придёт завтра."],
+    ["He may not come tomorrow.", "Возможно, он не придёт завтра."],
+
+    ["She may be at home.", "Возможно, она дома."],
+    ["She may not be at home.", "Возможно, её нет дома."],
+
+    ["They may visit us on Sunday.", "Возможно, они навестят нас в воскресенье."],
+    ["They may not visit us on Sunday.", "Возможно, они не навестят нас в воскресенье."],
+
+    ["I may buy a new phone.", "Возможно, я куплю новый телефон."],
+    ["I may not buy a new phone.", "Возможно, я не куплю новый телефон."],
+
+    ["We may go to the beach tomorrow.", "Возможно, мы пойдём на пляж завтра."],
+    ["We may not go to the beach tomorrow.", "Возможно, мы не пойдём на пляж завтра."],
+
+    ["He may know the answer.", "Возможно, он знает ответ."],
+    ["He may not know the answer.", "Возможно, он не знает ответа."],
+
+    ["She may call me tonight.", "Возможно, она позвонит мне сегодня вечером."],
+    ["She may not call me tonight.", "Возможно, она не позвонит мне сегодня вечером."],
+
+    ["They may be tired.", "Возможно, они устали."],
+    ["They may not be tired.", "Возможно, они не устали."],
+
+    ["I may see him tomorrow.", "Возможно, я увижу его завтра."],
+    ["I may not see him tomorrow.", "Возможно, я не увижу его завтра."],
+
+    // Possibility + Continuous — предположение о текущем действии
+    ["He may be sleeping now.", "Возможно, он сейчас спит."],
+    ["He may not be sleeping now.", "Возможно, он сейчас не спит."],
+
+    ["She may be making dinner.", "Возможно, она готовит ужин."],
+    ["She may not be making dinner.", "Возможно, она не готовит ужин."],
+
+    ["They may be playing in the garden.", "Возможно, они играют в саду."],
+    ["They may not be playing in the garden.", "Возможно, они не играют в саду."],
+
+    ["He may be reading a book.", "Возможно, он читает книгу."],
+    ["He may not be reading a book.", "Возможно, он не читает книгу."],
+
+    ["She may be working now.", "Возможно, она сейчас работает."],
+    ["She may not be working now.", "Возможно, она сейчас не работает."],
 ];
 
 const exercises_easy_listen_and_write_should = [

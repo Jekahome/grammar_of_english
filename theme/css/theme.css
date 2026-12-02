@@ -148,8 +148,8 @@ body {
 
 .control-manual-btn {
     /*display: block;*/
-    margin: 20px auto 0;
-    padding: 6px 30px;
+    margin: 10px auto 10px;
+    padding: 6px 10px;
     background: #052099;
     color: white;
     border: none;
