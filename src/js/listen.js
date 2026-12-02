@@ -621,7 +621,6 @@ class Listen {
         manualBtnRecordSave.style.flexShrink = '0';
         manualBtnRecordSave.style.display = 'none';
         manualBtnRecordSave.addEventListener('click', () => {
-            console.log('Save');
             this.saveRecording();
         });
         this.#manualControls.appendChild(manualBtnRecordSave);
@@ -636,7 +635,6 @@ class Listen {
         downloadBtn.style.display = 'none';
         downloadBtn.style.flexShrink = '0';
         downloadBtn.addEventListener('click', () => {
-            console.log('Download all audio files');
             this.downloadRecordings();
         });
         this.#manualControls.appendChild(downloadBtn);
@@ -690,9 +688,11 @@ class Listen {
     saveRecording() {
         const blob = this.#record?.blob;
 
-        if (!blob || this.index < 0) return;
+        if (!blob) return;
 
-        this.#savedRecordings.set(this.index, blob);
+        const index = this.index === -1 ? 0 : this.index;
+
+        this.#savedRecordings.set(index, blob);
 
         if (this.#downloadBtn) {
             this.#downloadBtn.disabled = false;
@@ -839,11 +839,16 @@ class Listen {
             }
 
             // Create a single WAV file.
-            const wav = this.createWav(merged, context.sampleRate);
+            //const wav = this.createWav(merged, context.sampleRate);
+            //const url = URL.createObjectURL(wav);
+            //const ex_file = 'wav';
 
-            const url = URL.createObjectURL(wav);
+            const mp3 = this.createMp3(merged, context.sampleRate);
+            const url = URL.createObjectURL(mp3);
+            const ex_file = 'mp3';
+
             const link = document.createElement('a');
-
+  
             link.href = url;
 
             const title = (document.querySelector('main h1')?.textContent.trim()
@@ -859,7 +864,7 @@ class Listen {
             const date = `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
             const time = `${pad(now.getHours())}-${pad(now.getMinutes())}-${pad(now.getSeconds())}`;
 
-            link.download = `${title || 'my-audiobook'}_${date}_${time}.wav`;
+            link.download = `${title || 'my-audiobook'}_${date}_${time}.${ex_file}`;
 
             document.body.appendChild(link);
             link.click();
@@ -876,6 +881,27 @@ class Listen {
             button.textContent =
                 `⬇︎ (${this.#savedRecordings.size}/${this.subs.length})`;
         }
+    }
+
+    createMp3(samples, sampleRate, bitrate = 64) {
+        const encoder = new lamejs.Mp3Encoder(1, sampleRate, bitrate);
+        const chunks = [];
+        const pcm = new Int16Array(samples.length);
+
+        for (let i = 0; i < samples.length; i++) {
+            const s = Math.max(-1, Math.min(1, samples[i]));
+            pcm[i] = s < 0 ? s * 32768 : s * 32767;
+        }
+
+        for (let i = 0; i < pcm.length; i += 1152) {
+            const chunk = encoder.encodeBuffer(pcm.subarray(i, i + 1152));
+            if (chunk.length) chunks.push(chunk);
+        }
+
+        const tail = encoder.flush();
+        if (tail.length) chunks.push(tail);
+
+        return new Blob(chunks, { type: 'audio/mpeg' });
     }
 
     createWav(samples, sampleRate) {

@@ -78,9 +78,23 @@ class Record {
                 if (event.data.size > 0) chunks.push(event.data);
             });
            
-            recorder.addEventListener('stop', () => {
+            recorder.addEventListener('stop', async () => {
+                this.#cleanupStream(stream);
+
                 if (!discardRecording && !this.#destroyed && chunks.length && session === this.#session) {
-                    const blob = new Blob(chunks, { type: mimeType || chunks[0].type });
+                    let blob = new Blob(chunks, {
+                        type: mimeType || chunks[0].type
+                    });
+
+                    try {
+                        blob = await this.#trimAudioStart(blob, 30);
+                    } catch (error) {
+                        console.error('Record: audio trimming failed:', error);
+                        return;
+                    }
+
+                    if (this.#destroyed || session !== this.#session) return;
+
                     this.#blob = blob;
 
                     if (this.#url) URL.revokeObjectURL(this.#url);
@@ -90,8 +104,6 @@ class Record {
                     this.#audio.style.display = 'block';
                     this.#audio.load();
                 }
-
-                this.#cleanupStream(stream);
             });
 
             // Start recording before analysing amplitude.
@@ -179,5 +191,91 @@ class Record {
         this.#audio.load();
         if (this.#url) URL.revokeObjectURL(this.#url);
         this.#url = null;
+    }
+
+    async #trimAudioStart(blob, milliseconds) {
+        const AudioContextClass =
+            window.AudioContext || window.webkitAudioContext;
+
+        const context = new AudioContextClass();
+
+        try {
+            const decoded = await context.decodeAudioData(
+                await blob.arrayBuffer()
+            );
+
+            const sampleRate = decoded.sampleRate;
+            const channels = decoded.numberOfChannels;
+
+            const skipSamples = Math.round(
+                sampleRate * milliseconds / 1000
+            );
+
+            const length = decoded.length - skipSamples;
+
+            if (length <= 0) {
+                throw new Error('Audio is too short to trim');
+            }
+
+            const dataSize = length * channels * 2;
+            const buffer = new ArrayBuffer(44 + dataSize);
+            const view = new DataView(buffer);
+
+            const writeString = (offset, value) => {
+                for (let i = 0; i < value.length; i++) {
+                    view.setUint8(offset + i, value.charCodeAt(i));
+                }
+            };
+
+            // WAV header.
+            writeString(0, 'RIFF');
+            view.setUint32(4, 36 + dataSize, true);
+            writeString(8, 'WAVE');
+
+            writeString(12, 'fmt ');
+            view.setUint32(16, 16, true);
+            view.setUint16(20, 1, true);
+            view.setUint16(22, channels, true);
+            view.setUint32(24, sampleRate, true);
+            view.setUint32(28, sampleRate * channels * 2, true);
+            view.setUint16(32, channels * 2, true);
+            view.setUint16(34, 16, true);
+
+            writeString(36, 'data');
+            view.setUint32(40, dataSize, true);
+
+            const channelData = [];
+
+            for (let channel = 0; channel < channels; channel++) {
+                channelData.push(decoded.getChannelData(channel));
+            }
+
+            // Copy samples, skipping the initial 30 ms.
+            let offset = 44;
+
+            for (let i = skipSamples; i < decoded.length; i++) {
+                for (let channel = 0; channel < channels; channel++) {
+                    const sample = Math.max(
+                        -1,
+                        Math.min(1, channelData[channel][i])
+                    );
+
+                    view.setInt16(
+                        offset,
+                        sample < 0
+                            ? sample * 0x8000
+                            : sample * 0x7fff,
+                        true
+                    );
+
+                    offset += 2;
+                }
+            }
+
+            return new Blob([buffer], { type: 'audio/wav' });
+
+        } finally {
+            await context.close().catch(() => {});
+        }
     }
 }
