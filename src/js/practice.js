@@ -1,6 +1,7 @@
 'use strict';
 
 class Practice {
+    static #microphoneInitialized = false;
     #el_listen_and_write = null;
     #el_exercise_control = null;
     #editor_voice = null;
@@ -10,7 +11,7 @@ class Practice {
     #exercises_listen_and_write = [];
     #answer = '';
     recognition_timer = null;
-    static #microphoneInitialized = false;
+    #completed = new Set();
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[], editor_symbol}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -20,6 +21,12 @@ class Practice {
 
         this.#editor_symbol = editor_symbol;
         this.#editor_symbol.createListenAndWrite(el_listen_and_write);
+
+        this.#editor_symbol.attachCallback((result) => {
+            this.checkProgress(result);
+        });
+
+        this.updateProgress();
 
         this.recognition_timer = null;
     }
@@ -49,6 +56,12 @@ class Practice {
     }
 
     genExercisesListenAndWrite() {
+        const nextIndex = this.getNextExerciseIndex();
+
+        if (nextIndex === -1) {
+            return;
+        }
+
         // Release the previous audio recording before replacing its HTML element.
         if (this.#record) {
             this.#record.destroy();
@@ -59,10 +72,8 @@ class Practice {
             this.recognition_timer = null;
         }
 
-        this.#index_listen_and_write += 1;
-        if (this.#index_listen_and_write == this.#exercises_listen_and_write.length) {
-            this.#index_listen_and_write = 0;
-        }
+        this.#index_listen_and_write = nextIndex;
+
         let example = this.#exercises_listen_and_write[this.#index_listen_and_write];
 
         let origin = example[0];
@@ -127,11 +138,57 @@ class Practice {
     }
 
     nextSentence() {
+        if (this.isCompleted()) {
+            return;
+        }
+
         this.#editor_symbol.clearEditor();
         this.genExercisesListenAndWrite();
     }
 
     getAnswer() {
         return this.#answer;
+    }
+
+    checkProgress(result) {
+        if (!result || this.#index_listen_and_write < 0) {
+            return;
+        }
+
+        this.#completed.add(this.#index_listen_and_write);
+        this.updateProgress();
+    }
+
+    updateProgress() {
+        this.#editor_symbol.setProgress(
+            this.#completed.size,
+            this.#exercises_listen_and_write.length
+        );
+    }
+
+    isCompleted() {
+        return this.#completed.size ===
+            this.#exercises_listen_and_write.length;
+    }
+
+    getNextExerciseIndex() {
+        const total = this.#exercises_listen_and_write.length;
+
+        if (total === 0 || this.isCompleted()) {
+            return -1;
+        }
+
+        let index = this.#index_listen_and_write;
+
+        // Find the next unfinished exercise.
+        for (let i = 0; i < total; i++) {
+            index = (index + 1) % total;
+
+            if (!this.#completed.has(index)) {
+                return index;
+            }
+        }
+
+        return -1;
     }
 }

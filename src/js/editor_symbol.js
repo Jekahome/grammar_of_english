@@ -6,6 +6,8 @@ class EditorSymbol {
     #callback_practice = null;
     #currentText = '';
     #id = 'editor_symbol'
+    #elProgressBar = null;
+    #elProgressText = null;
 
     constructor({callback, suffix_id=null}) {
         this.#callback = callback;
@@ -31,10 +33,11 @@ class EditorSymbol {
             this.#callback_practice(result);
         }
     }
+
     clearEditor() {
         this.#elEditorText.value = '';
         this.#currentText = '';
-        this.renderText(this.#currentText);
+        this.#elEditorText.classList.remove('on', 'error');
         this.#elEditorText.focus();
     }
 
@@ -44,11 +47,13 @@ class EditorSymbol {
         const allowedPattern = /^[a-zA-Z0-9\s\n. ,!?'()\-]$/;
         return allowedPattern.test(char);
     }
+
     isAllowedSentence(sentence) {
         // Английские буквы, цифры, знаки пунктуации, пробелы, переносы строк
         const allowedPattern = /^[a-zA-Z0-9\s\n.,!?'()\-]+$/;
         return allowedPattern.test(sentence);
     }
+
     setRecognition(text){
         if (text && this.isAllowedSentence(text)) {
             this.#currentText = text;
@@ -79,8 +84,28 @@ class EditorSymbol {
         elEditorText.lang = 'en';
         elEditorText.rows = 1;
 
-        // Собираем структуру
         editorContainer.appendChild(elEditorText);
+
+        // Собираем структуру
+        // Progress bar
+        const progressContainer = document.createElement('div');
+        progressContainer.className = 'practice-progress';
+
+        const progressTrack = document.createElement('div');
+        progressTrack.className = 'practice-progress-track';
+
+        this.#elProgressBar = document.createElement('div');
+        this.#elProgressBar.className = 'practice-progress-bar';
+
+        this.#elProgressText = document.createElement('div');
+        this.#elProgressText.className = 'practice-progress-text';
+        this.#elProgressText.textContent = '0%';
+
+        progressTrack.appendChild(this.#elProgressBar);
+        progressContainer.appendChild(progressTrack);
+        progressContainer.appendChild(this.#elProgressText);
+
+        editorContainer.appendChild(progressContainer);
         container.appendChild(editorContainer);
 
         elEditorText.addEventListener('input', function(e) {
@@ -127,5 +152,14 @@ class EditorSymbol {
 
        this.#elEditorText = elEditorText;//document.getElementById(this.#id);
     }*/
+
+   setProgress(completed, total) {
+        const percent = total > 0
+            ? Math.floor(completed / total * 100)
+            : 0;
+
+        this.#elProgressBar.style.width = `${percent}%`;
+        this.#elProgressText.textContent = `${percent}% (${completed}/${total})`;
+    }
 }
  

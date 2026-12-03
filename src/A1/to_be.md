@@ -421,6 +421,13 @@ I hope to be here next week. - Я надеюсь быть здесь на сле
 
 
 
+
+<h2>Exercise: listen and write</h2>
+<div id="control"></div>
+<div id="listen_and_write"></div>
+
+<br>
+
 <details>
 <summary>Примеры:</summary>
 
@@ -632,11 +639,6 @@ I don't want to be late. — Я не хочу опаздывать.
 They decided to be honest. — Они решили быть честными.
 ```
 </details>
-
-<h2>Exercise: listen and write</h2>
-<div id="control"></div>
-<div id="listen_and_write"></div>
-
 
 <script>
 

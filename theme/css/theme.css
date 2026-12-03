@@ -158,3 +158,32 @@ body {
     cursor: pointer;
     transition: background 0.3s;
 }
+
+/*progressbar practice*/
+.practice-progress {
+    width: 100%;
+    margin-top: 6px;
+}
+
+.practice-progress-track {
+    width: 100%;
+    height: 4px;
+    background-color: rgba(128, 128, 128, 0.2);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.practice-progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #65a765;
+    border-radius: 3px;
+    transition: width 0.3s ease;
+}
+
+.practice-progress-text {
+    margin-top: 3px;
+    font-size: 11px;
+    text-align: right;
+    opacity: 0.7;
+}

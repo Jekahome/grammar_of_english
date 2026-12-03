@@ -377,7 +377,6 @@ Do you need anything else? — Вам нужно что-нибудь еще?
   <source src="/sources/dull_sound_th.mp3" type="audio/mpeg">
 </audio>
  
----
 
 </details>
 
@@ -440,6 +439,11 @@ Examples:
 
 ![oblique case](../img/pronouns/oblique_case.png)
 
+Важно отработать три основные конструкции:
+* Прямое дополнение: *I see **him**.*
+* Косвенное дополнение:	 *I give **him** a book.*
+* Дополнение после предлога: *I speak to **him**.*
+
 Examples:
 * *He sees **me** — Он видит меня.*
 * *Give **them** the books — Дайте им книги.*
@@ -448,7 +452,7 @@ Examples:
 * *I look at **him** — Я смотрю на него.*
 * *I see **you** — Я вижу тебя.*
 * *Tell **me** — Скажи мне.*
-* *Take it — Возьми это.*
+* *Take **it** — Возьми это.*
 * *Let **me** take an apple — Позвольте мне взять яблоко.*
 * *Give **them** a lamp — Дай им лампу.*
 * *Give **us** the boxes — Дайте нам коробки.*
@@ -458,8 +462,8 @@ Examples:
 * *Tell **them** — Скажите им.*
 * *Tell **her** — Скажите ей.*
 * *Tell **him** — Скажите ему.*
-* *Find it — Найдите его.*
-* *Find it (the book) — Найдите ее (книгу).*
+* *Find **it** — Найдите его.*
+* *Find **it** (the book) — Найдите ее (книгу).*
 * *Find **her** (student) — Найдите ее (студентку).*
 * *Find **them** — Найдите их.*
 * *I see **them** — Я вижу их.*
@@ -619,7 +623,7 @@ I see a child. — Я вижу ребенка.
 You know this man. — Ты знаешь этого мужчину.
 He goes to school. — Он ходит в школу.
 She takes the water. — Она берет воду.
-It works every day. — Это работает каждый день.
+It works everyday. — Это работает каждый день.
 We think about life. — Мы думаем о жизни.
 They want a new car. — Они хотят новую машину.
 I need my room. — Мне нужна моя комната.
@@ -657,7 +661,7 @@ Who do you know in this city? — Кого ты знаешь в этом гор�
 How do you find the place? — Как ты находишь место?
 What does he want? — Что он хочет?
 When do we use this? — Когда мы используем это?
-I see you every day. — Я вижу тебя каждый день.
+I see you everyday. — Я вижу тебя каждый день.
 She knows him very well. — Она знает его очень хорошо.
 We help her with work. — Мы помогаем ей с работой.
 They need it for the house. — Это нужно им для дома.
@@ -860,85 +864,106 @@ What are those? They are birds. — Что это там? — Это птицы.
 <script>
 
 const exercises_easy_listen_and_write_nominative_case = [
-    ["I am a boy", "Я мальчик."],
-    ["He is a doctor", "Он врач."],
-    ["She is a teacher", "Она учительница."],
-    ["She is a driver", "Она водитель."],
-    ["It is big", "Оно большое."],
-    ["We are children", "Мы дети."],
-    ["You are kind", "Ты добрый."],
-    ["They are clever", "Они умные."],
-    ["They are my friends", "Они мои друзья."]
+    // I — я
+    ["I am a boy.", "Я мальчик."],
+    ["I am happy.", "Я счастлив."],
+    ["I like music.", "Я люблю музыку."],
+    ["I speak English.", "Я говорю по-английски."],
+
+    // You — ты, вы
+    ["You are kind.", "Ты добрый."],
+    ["You are my friends.", "Вы мои друзья."],
+    ["You read books.", "Ты читаешь книги."],
+    ["You work together.", "Вы работаете вместе."],
+
+    // He — он
+    ["He is a doctor.", "Он врач."],
+    ["He is tall.", "Он высокий."],
+    ["He plays football.", "Он играет в футбол."],
+    ["He drinks coffee.", "Он пьёт кофе."],
+
+    // She — она
+    ["She is a teacher.", "Она учительница."],
+    ["She is a driver.", "Она водитель."],
+    ["She reads books.", "Она читает книги."],
+    ["She likes animals.", "Она любит животных."],
+
+    // It — он, она, оно
+    ["It is big.", "Оно большое."],
+    ["It is a cat.", "Это кот."],
+    ["It works well.", "Это хорошо работает."],
+    ["It looks nice.", "Это выглядит красиво."],
+
+    // We — мы
+    ["We are children.", "Мы дети."],
+    ["We are at home.", "Мы дома."],
+    ["We live here.", "Мы живём здесь."],
+    ["We study English.", "Мы изучаем английский."],
+
+    // They — они
+    ["They are clever.", "Они умные."],
+    ["They are my friends.", "Они мои друзья."],
+    ["They play tennis.", "Они играют в теннис."],
+    ["They go to school.", "Они ходят в школу."],
 ];
 
 const exercises_easy_listen_and_write_oblique_case = [
     // --- Личные местоимения в косвенном падеже (Me, You, Him, Her, It, Us, Them) ---
-    ["Call me tonight.", "Позвони мне сегодня вечером."],
-    ["I don't know you.", "Я не знаю тебя."],
-    ["Look at him, he is happy.", "Посмотри на него, он счастлив."],
-    ["Give her a cup of tea.", "Дай ей чашку чая."],
-    ["I found it in the room.", "Я нашел это в комнате."],
-    ["Please, wait for us.", "Пожалуйста, подождите нас."],
-    ["I see them every morning.", "Я вижу их каждое утро."],
-    ["Tell me a story.", "Расскажи мне историю."],
-    ["Show him the photo.", "Покажи ему фото."],
-    ["Ask her a question.", "Задай ей вопрос."],
-    ["Bring it to the kitchen.", "Принеси это на кухню."],
-    ["Visit us on Sunday.", "Навести нас в воскресенье."],
-    ["Help them with the bags.", "Помоги им с сумками."],
-    ["I can hear you clearly.", "Я слышу тебя отчетливо."],
-    ["Listen to me, please.", "Послушай меня, пожалуйста."],
-    ["Send her an email.", "Отправь ей письмо (email)."],
-    ["Take it, it is a gift.", "Возьми это, это подарок."],
-    ["Buy them some bread.", "Купи им немного хлеба."],
-    ["We love our cat, we feed it.", "Мы любим нашего кота, мы кормим его."],
-    ["Don't follow us.", "Не иди за нами."],
-    ["Meet me at 5 o'clock.", "Встреть меня в 5 часов."],
-    ["I believe you.", "Я верю тебе."],
-    ["Can you hear him?", "Ты слышишь его?"],
-    ["Give her your hand.", "Дай ей свою руку."],
-    ["Put it in the box.", "Положи это в коробку."],
-    ["Tell us a joke.", "Расскажи нам шутку."],
-    ["I don't see them.", "Я не вижу их."],
-    ["Write me a letter.", "Напиши мне письмо."],
-    ["Watch him carefully.", "Следи за ним внимательно."],
-    ["I know her very well.", "Я знаю её очень хорошо."],
-    ["Read it again.", "Прочитай это еще раз."],
-    ["Call us later.", "Позвони нам позже."],
-    ["Buy them some milk.", "Купи им немного молока."],
-    ["Trust me.", "Доверься мне."],
-    ["Forget it.", "Забудь об этом."],
-    ["Look at us now.", "Посмотри на нас сейчас."],
-    ["Help them with the homework.", "Помоги им с домашним заданием."],
-    ["I want to see her.", "Я хочу увидеть её."],
-    ["Take him to the doctor.", "Отведи его к врачу."],
-    ["We miss you.", "Мы скучаем по тебе (вам)."],
-
+    // Me — меня, мне, мной
     ["He sees me.", "Он видит меня."],
-    ["Give them the books.", "Дайте им книги."],
-    ["Tell him.", "Скажите ему."],
-    ["I give her a notebook.", "Я даю ей тетрадь."],
-    ["I look at him.", "Я смотрю на него."],
+    ["She knows me.", "Она знает меня."],
+    ["Tell me a story.", "Расскажи мне историю."],
+    ["Give me a book.", "Дай мне книгу."],
+    ["Listen to me.", "Послушай меня."],
+    ["Come with me.", "Пойдём со мной."],
+
+    // You — тебя, тебе, тобой, вас, вам, вами
     ["I see you.", "Я вижу тебя."],
-    ["Tell me.", "Скажи мне."],
-    ["Let me take an apple.", "Позвольте мне взять яблоко."],
-    ["Give them a lamp.", "Дай им лампу."],
-    ["Give us the boxes.", "Дайте нам коробки."],
-    ["Put them on the table.", "Положи их на стол."],
-    ["Tell them.", "Скажите им."],
-    ["Tell her.", "Скажите ей."],
-    ["Find it.", "Найдите это."],
-    ["Find it (the book).", "Найдите её (книгу)."],
-    ["Find her (the student).", "Найдите её (студентку)."],
-    ["Find them.", "Найдите их."],
-    ["I see them.", "Я вижу их."],
-    ["They see me.", "Они видят меня."],
-    ["We see him.", "Мы видим его."],
-    ["He sees her.", "Он видит её."],
-    ["You see us.", "Вы видите нас."],
-    ["She sees you.", "Она видит вас."],
+    ["We know you.", "Мы знаем вас."],
+    ["I will tell you a story.", "Я расскажу тебе историю."],
+    ["She gives you some water.", "Она даёт вам немного воды."],
+    ["I think about you.", "Я думаю о тебе."],
+    ["We can go with you.", "Мы можем пойти с вами."],
+
+    // Him — его, ему, им, о нём
+    ["I know him.", "Я знаю его."],
+    ["She sees him everyday.", "Она видит его каждый день."],
+    ["Give him a cup of tea.", "Дай ему чашку чая."],
+    ["Show him the photo.", "Покажи ему фотографию."],
+    ["Look at him.", "Посмотри на него."],
+    ["I work with him.", "Я работаю с ним."],
+
+    // Her — её, ей, ею, о ней
+    ["I see her.", "Я вижу её."],
+    ["He knows her very well.", "Он очень хорошо её знает."],
+    ["Give her a book.", "Дай ей книгу."],
+    ["Tell her your name.", "Скажи ей своё имя."],
     ["Look at her.", "Посмотри на неё."],
-    ["She looks at us.", "Она смотрит на нас."]
+    ["I often think about her.", "Я часто думаю о ней."],
+
+    // It — его, её, это
+    ["I like it.", "Мне это нравится."],
+    ["I found it.", "Я нашёл это."],
+    ["Put it on the table.", "Положи это на стол."],
+    ["Read it again.", "Прочитай это ещё раз."],
+    ["Look at it.", "Посмотри на это."],
+    ["Don't talk about it.", "Не говори об этом."],
+
+    // Us — нас, нам, нами
+    ["They see us.", "Они видят нас."],
+    ["She knows us.", "Она знает нас."],
+    ["Tell us a story.", "Расскажи нам историю."],
+    ["Give us some bread.", "Дай нам немного хлеба."],
+    ["Wait for us.", "Подожди нас."],
+    ["Come with us.", "Пойдём с нами."],
+
+    // Them — их, им, ими, о них
+    ["I see them.", "Я вижу их."],
+    ["We know them.", "Мы знаем их."],
+    ["Give them the books.", "Дай им книги."],
+    ["Show them your room.", "Покажи им свою комнату."],
+    ["Look at them.", "Посмотри на них."],
+    ["I work with them.", "Я работаю с ними."],
 ];
 
 
@@ -947,139 +972,225 @@ const exercises_easy_listen_and_write_oblique_case_2 = [
     // --- Личные местоимения в косвенном падеже (Me, You, Him, Her, It, Us, Them) ---
     // --- Распространённые глаголы и модальные глаголы ---
     // --- Have ---
+     // Have — иметь
     ["I have it.", "У меня это есть."],
     ["Do you have them?", "Они у тебя есть?"],
-    ["We have it for you.", "У нас это есть для тебя."],
+    ["We have a gift for you.", "У нас есть подарок для тебя."],
 
-    // --- Want ---
-    ["I want you to help me.", "Я хочу, чтобы ты помог мне."],
-    ["She wants him to come.", "Она хочет, чтобы он пришёл."],
-    ["They want us to help them.", "Они хотят, чтобы мы помогли им."],
+    // Want — хотеть
+    ["I want it.", "Я хочу это."],
+    ["She wants to see him.", "Она хочет увидеть его."],
+    ["They want to help us.", "Они хотят помочь нам."],
 
-    // --- Go ---
+    // Go — идти, ехать
     ["Go with me.", "Иди со мной."],
-    ["I go to him every day.", "Я хожу к нему каждый день."],
-    ["She goes with them.", "Она ходит с ними."],
+    ["He goes to school with her.", "Он ходит в школу с ней."],
+    ["She goes to work with them.", "Она ездит на работу с ними."],
 
-    // --- Get ---
+    // Get — получать, доставать
     ["Get it for me, please.", "Достань это для меня, пожалуйста."],
-    ["I got it from her.", "Я получил это от неё."],
-    ["Can you get them for us?", "Ты можешь достать их для нас?"],
+    ["I got a letter from her.", "Я получил письмо от неё."],
+    ["Can you get it for us?", "Ты можешь достать это для нас?"],
 
-    // --- Take ---
+    // Take — брать, отводить
     ["Take it with you.", "Возьми это с собой."],
-    ["Take them to him.", "Отнеси их ему."],
+    ["Take him to school.", "Отведи его в школу."],
     ["She took me to the doctor.", "Она отвела меня к врачу."],
 
-    // --- Make ---
+    // Make — делать, создавать
     ["Make it for me.", "Сделай это для меня."],
-    ["She made them for us.", "Она сделала их для нас."],
+    ["She made dinner for us.", "Она приготовила нам ужин."],
     ["I can make it for you.", "Я могу сделать это для тебя."],
 
-    // --- Come ---
+    // Come — приходить
     ["Come with me.", "Пойдём со мной."],
-    ["Come to us tomorrow.", "Приходи к нам завтра."],
+    ["Come with us tomorrow.", "Пойдём с нами завтра."],
     ["He came to see her.", "Он пришёл навестить её."],
 
-    // --- Can ---
-    ["Can you help me?", "Ты можешь помочь мне?"],
-    ["I can see them.", "Я могу видеть их."],
-    ["She can take us home.", "Она может отвезти нас домой."],
-
-    // --- Could ---
-    ["Could you help him?", "Не могли бы вы помочь ему?"],
-    ["Could you give it to me?", "Не могли бы вы дать это мне?"],
-    ["I could hear them.", "Я мог слышать их."],
-
-    // --- May ---
-    ["May I ask you a question?", "Можно задать тебе вопрос?"],
-    ["You may take it.", "Ты можешь взять это."],
-    ["She may visit us tomorrow.", "Возможно, она навестит нас завтра."],
-
-    // --- Might ---
-    ["He might call me later.", "Возможно, он позвонит мне позже."],
-    ["They might invite us.", "Возможно, они пригласят нас."],
-    ["I might give it to her.", "Возможно, я отдам это ей."],
-
-    // --- Must ---
-    ["You must help him.", "Ты должен помочь ему."],
-    ["We must find them.", "Мы должны найти их."],
-    ["She must tell us the truth.", "Она должна сказать нам правду."],
-
-    // --- Will ---
-    ["I will call you tomorrow.", "Я позвоню тебе завтра."],
-    ["They will help us.", "Они помогут нам."],
-    ["She will give it to him.", "Она отдаст это ему."],
-
-    // --- Would ---
-    ["Would you help me?", "Не могли бы вы помочь мне?"],
-    ["I would like to see her.", "Я хотел бы увидеть её."],
-    ["He would take us home.", "Он отвёз бы нас домой."],
-
-    // --- Should ---
-    ["You should tell him.", "Тебе следует сказать ему."],
-    ["We should help them.", "Нам следует помочь им."],
-    ["Should I call her?", "Мне следует позвонить ей?"],
-
-    // --- Do ---
-    ["Do you know me?", "Ты знаешь меня?"],
+    // Do — делать
+    ["Do it for me.", "Сделай это для меня."],
     ["I do it for you.", "Я делаю это для тебя."],
-    ["She doesn't understand us.", "Она не понимает нас."],
+    ["She did it for us.", "Она сделала это для нас."],
 
-    // --- Say ---
+    // Say — говорить, сказать
     ["Say it to me.", "Скажи это мне."],
-    ["He said it to her.", "Он сказал это ей."],
+    ["He said hello to her.", "Он поздоровался с ней."],
     ["What did you say to them?", "Что ты сказал им?"],
 
-    // --- Know ---
-    ["I know him very well.", "Я очень хорошо знаю его."],
+    // Know — знать
+    ["I know him very well.", "Я очень хорошо его знаю."],
     ["Do you know them?", "Ты знаешь их?"],
     ["She knows us.", "Она знает нас."],
 
-    // --- Think ---
-    ["I think about you every day.", "Я думаю о тебе каждый день."],
+    // Think — думать
+    ["I think about you everyday.", "Я думаю о тебе каждый день."],
     ["What do you think of him?", "Что ты думаешь о нём?"],
-    ["She thinks about them a lot.", "Она много думает о них."],
+    ["She often thinks about them.", "Она часто думает о них."],
 
-    // --- See ---
+    // See — видеть
     ["I see her every morning.", "Я вижу её каждое утро."],
-    ["Can you see it?", "Ты можешь это видеть?"],
+    ["Can you see it?", "Ты видишь это?"],
     ["We saw them yesterday.", "Мы видели их вчера."],
 
-    // --- Give ---
+    // Give — давать
     ["Give it to me.", "Дай это мне."],
     ["He gave them to us.", "Он дал их нам."],
-    ["I will give her the book.", "Я дам ей книгу."],
+    ["Give her the book.", "Дай ей книгу."],
 
-    // --- Use ---
+    // Use — использовать
     ["You can use it.", "Ты можешь использовать это."],
-    ["I use it every day.", "Я использую это каждый день."],
+    ["I use it everyday.", "Я использую это каждый день."],
     ["She uses them at work.", "Она использует их на работе."],
 
-    // --- Need ---
-    ["I need you.", "Ты мне нужен / нужна."],
+    // Need — нуждаться
+    ["I need you.", "Ты мне нужен."],
     ["We need them today.", "Они нужны нам сегодня."],
     ["Do you need it?", "Тебе это нужно?"],
 
-    // --- Like ---
+    // Like — любить, нравиться
     ["I like it.", "Мне это нравится."],
     ["She likes him.", "Он ей нравится."],
     ["They like us.", "Мы им нравимся."],
 
-    // --- Help ---
-    ["Please, help me.", "Пожалуйста, помоги мне."],
+    // Help — помогать
+    ["Please help me.", "Пожалуйста, помоги мне."],
     ["I can help them.", "Я могу помочь им."],
     ["He helped us yesterday.", "Он помог нам вчера."],
 
-    // --- Ask ---
+    // Ask — спрашивать
     ["Ask her about it.", "Спроси её об этом."],
     ["I asked him a question.", "Я задал ему вопрос."],
-    ["Can I ask you something?", "Можно спросить тебя кое о чём?"],
+    ["Can I ask you a question?", "Могу я задать тебе вопрос?"],
 
-    // --- Tell ---
-    ["Tell me the truth.", "Скажи мне правду."],
+    // Tell — рассказывать, сообщать
+    ["Tell me your name.", "Скажи мне своё имя."],
     ["Tell them about us.", "Расскажи им о нас."],
-    ["She told him everything.", "Она рассказала ему всё."]
+    ["She told him a story.", "Она рассказала ему историю."],
+
+    // Call — звонить
+    ["Call me tonight.", "Позвони мне сегодня вечером."],
+    ["I call her everyday.", "Я звоню ей каждый день."],
+    ["We called them yesterday.", "Мы позвонили им вчера."],
+
+    // Bring — приносить
+    ["Bring me some water.", "Принеси мне немного воды."],
+    ["Bring it to him.", "Принеси это ему."],
+    ["She brought us some food.", "Она принесла нам немного еды."],
+
+    // Buy — покупать
+    ["Buy me an apple.", "Купи мне яблоко."],
+    ["I bought her a dress.", "Я купил ей платье."],
+    ["We bought them some milk.", "Мы купили им немного молока."],
+
+    // Show — показывать
+    ["Show me your room.", "Покажи мне свою комнату."],
+    ["Show it to her.", "Покажи это ей."],
+    ["He showed us his car.", "Он показал нам свою машину."],
+
+    // Send — отправлять
+    ["Send me a message.", "Отправь мне сообщение."],
+    ["I sent her a photo.", "Я отправил ей фотографию."],
+    ["Send it to them.", "Отправь это им."],
+
+    // Write — писать
+    ["Write me a letter.", "Напиши мне письмо."],
+    ["She writes to him every week.", "Она пишет ему каждую неделю."],
+    ["I wrote to them yesterday.", "Я написал им вчера."],
+
+    // Hear — слышать
+    ["I can hear you.", "Я слышу тебя."],
+    ["Can you hear me?", "Ты слышишь меня?"],
+    ["We heard them.", "Мы слышали их."],
+
+    // Find — находить
+    ["I found it under the bed.", "Я нашёл это под кроватью."],
+    ["We can't find him.", "Мы не можем найти его."],
+    ["She found them in the garden.", "Она нашла их в саду."],
+
+    // Meet — встречать
+    ["Meet me at the station.", "Встреть меня на вокзале."],
+    ["I met her yesterday.", "Я встретил её вчера."],
+    ["We often meet them.", "Мы часто встречаем их."],
+
+    // Love — любить
+    ["I love you.", "Я люблю тебя."],
+    ["She loves him.", "Она любит его."],
+    ["They love us.", "Они любят нас."],
+
+    // Understand — понимать
+    ["I understand you.", "Я понимаю тебя."],
+    ["He doesn't understand me.", "Он не понимает меня."],
+    ["We understand them.", "Мы понимаем их."],
+
+    // Look at — смотреть на
+    ["Look at me.", "Посмотри на меня."],
+    ["She looks at him.", "Она смотрит на него."],
+    ["They look at us.", "Они смотрят на нас."],
+
+    // Listen to — слушать
+    ["Listen to me.", "Послушай меня."],
+    ["I always listen to her.", "Я всегда слушаю её."],
+    ["We listen to them.", "Мы слушаем их."],
+
+    // Wait for — ждать
+    ["Wait for me.", "Подожди меня."],
+    ["She waits for him.", "Она ждёт его."],
+    ["We are waiting for them.", "Мы ждём их."],
+
+    // Talk to — разговаривать с
+    ["Talk to me.", "Поговори со мной."],
+    ["I often talk to her.", "Я часто разговариваю с ней."],
+    ["We talked to them yesterday.", "Мы разговаривали с ними вчера."],
+
+    // Speak to — разговаривать с
+    ["Can I speak to you?", "Могу я поговорить с тобой?"],
+    ["She speaks to him everyday.", "Она разговаривает с ним каждый день."],
+    ["He spoke to us.", "Он поговорил с нами."],
+
+    // Sit with — сидеть с
+    ["Sit with me.", "Сядь со мной."],
+    ["She sits with him.", "Она сидит с ним."],
+    ["We sat with them.", "Мы сидели с ними."],
+
+    // Can — мочь
+    ["Can you help me?", "Ты можешь помочь мне?"],
+    ["I can see them.", "Я вижу их."],
+    ["She can take us home.", "Она может отвезти нас домой."],
+
+    // Could — мог, могли бы
+    ["Could you help him?", "Не могли бы вы помочь ему?"],
+    ["Could you give it to me?", "Не могли бы вы дать это мне?"],
+    ["I could hear them.", "Я слышал их."],
+
+    // May — разрешение, вероятность
+    ["May I ask you a question?", "Могу я задать тебе вопрос?"],
+    ["You may take it.", "Ты можешь взять это."],
+    ["She may visit us tomorrow.", "Возможно, она навестит нас завтра."],
+
+    // Might — вероятность
+    ["He might call me later.", "Возможно, он позвонит мне позже."],
+    ["She might come with us.", "Возможно, она пойдёт с нами."],
+    ["I might give it to her.", "Возможно, я отдам это ей."],
+
+    // Must — должен
+    ["You must help him.", "Ты должен помочь ему."],
+    ["We must find them.", "Мы должны найти их."],
+    ["She must tell us.", "Она должна сказать нам."],
+
+    // Will — будущее время
+    ["I will call you tomorrow.", "Я позвоню тебе завтра."],
+    ["They will help us.", "Они помогут нам."],
+    ["She will give it to him.", "Она отдаст это ему."],
+
+    // Would — вежливая просьба, желание
+    ["Would you help me?", "Не могли бы вы помочь мне?"],
+    ["I would like to see her.", "Я хотел бы увидеть её."],
+    ["Would you go with us?", "Не хотели бы вы пойти с нами?"],
+
+    // Should — следует
+    ["You should tell him.", "Тебе следует сказать ему."],
+    ["We should help them.", "Нам следует помочь им."],
+    ["Should I call her?", "Мне следует позвонить ей?"],
 ];
 
 const exercises_easy_listen_and_write_demonstrative_pronouns  = [
@@ -1136,6 +1247,9 @@ const exercises_easy_listen_and_write_demonstrative_pronouns  = [
     ["Who are these people?", "Кто эти люди?"],
 ];
 
+/*
+const exercises_easy_listen_and_write_all = [...exercises_easy_listen_and_write_nominative_case, ...exercises_easy_listen_and_write_oblique_case, ...exercises_easy_listen_and_write_demonstrative_pronouns];
+*/
 
 const exercises_easy_listen_and_write_all = [
     ["This is my brother.", "Это мой брат."],
@@ -1146,7 +1260,6 @@ const exercises_easy_listen_and_write_all = [
     ["Give me those pens.", "Дай мне те ручки."],
     ["I can't see those birds.", "Я не вижу тех птиц."],
     ["Who are these people?", "Кто эти люди?"],
-
     ["I have a family.", "У меня есть семья."],
     ["You have time.", "У тебя есть время."],
     ["He has a house.", "У него есть дом."],
@@ -1158,7 +1271,7 @@ const exercises_easy_listen_and_write_all = [
     ["You know this man.", "Ты знаешь этого мужчину."],
     ["He goes to school.", "Он ходит в школу."],
     ["She takes the water.", "Она берет воду."],
-    ["It works every day.", "Это работает каждый день."],
+    ["It works everyday.", "Это работает каждый день."],
     ["We think about life.", "Мы думаем о жизни."],
     ["They want a new car.", "Они хотят новую машину."],
     ["I need my room.", "Мне нужна моя комната."],
@@ -1196,7 +1309,7 @@ const exercises_easy_listen_and_write_all = [
     ["How do you find the place?", "Как ты находишь место?"],
     ["What does he want?", "Что он хочет?"],
     ["When do we use this?", "Когда мы используем это?"],
-    ["I see you every day.", "Я вижу тебя каждый день."],
+    ["I see you everyday.", "Я вижу тебя каждый день."],
     ["She knows him very well.", "Она знает его очень хорошо."],
     ["We help her with work.", "Мы помогаем ей с работой."],
     ["They need it for the house.", "Это нужно им для дома."],
@@ -1390,140 +1503,6 @@ const exercises_easy_listen_and_write_all = [
     ["What are those? They are boats.", "Что это там? — Это лодки."],
     ["What are those? Those are birds.", "Что это там? — Это птицы."],
     ["What are those? They are birds.", "Что это там? — Это птицы."],
-
-    ["I have it.", "У меня это есть."],
-    ["Do you have them?", "Они у тебя есть?"],
-    ["We have it for you.", "У нас это есть для тебя."],
-
-    // --- Want ---
-    ["I want you to help me.", "Я хочу, чтобы ты помог мне."],
-    ["She wants him to come.", "Она хочет, чтобы он пришёл."],
-    ["They want us to help them.", "Они хотят, чтобы мы помогли им."],
-
-    // --- Go ---
-    ["Go with me.", "Иди со мной."],
-    ["I go to him every day.", "Я хожу к нему каждый день."],
-    ["She goes with them.", "Она ходит с ними."],
-
-    // --- Get ---
-    ["Get it for me, please.", "Достань это для меня, пожалуйста."],
-    ["I got it from her.", "Я получил это от неё."],
-    ["Can you get them for us?", "Ты можешь достать их для нас?"],
-
-    // --- Take ---
-    ["Take it with you.", "Возьми это с собой."],
-    ["Take them to him.", "Отнеси их ему."],
-    ["She took me to the doctor.", "Она отвела меня к врачу."],
-
-    // --- Make ---
-    ["Make it for me.", "Сделай это для меня."],
-    ["She made them for us.", "Она сделала их для нас."],
-    ["I can make it for you.", "Я могу сделать это для тебя."],
-
-    // --- Come ---
-    ["Come with me.", "Пойдём со мной."],
-    ["Come to us tomorrow.", "Приходи к нам завтра."],
-    ["He came to see her.", "Он пришёл навестить её."],
-
-    // --- Can ---
-    ["Can you help me?", "Ты можешь помочь мне?"],
-    ["I can see them.", "Я могу видеть их."],
-    ["She can take us home.", "Она может отвезти нас домой."],
-
-    // --- Could ---
-    ["Could you help him?", "Не могли бы вы помочь ему?"],
-    ["Could you give it to me?", "Не могли бы вы дать это мне?"],
-    ["I could hear them.", "Я мог слышать их."],
-
-    // --- May ---
-    ["May I ask you a question?", "Можно задать тебе вопрос?"],
-    ["You may take it.", "Ты можешь взять это."],
-    ["She may visit us tomorrow.", "Возможно, она навестит нас завтра."],
-
-    // --- Might ---
-    ["He might call me later.", "Возможно, он позвонит мне позже."],
-    ["They might invite us.", "Возможно, они пригласят нас."],
-    ["I might give it to her.", "Возможно, я отдам это ей."],
-
-    // --- Must ---
-    ["You must help him.", "Ты должен помочь ему."],
-    ["We must find them.", "Мы должны найти их."],
-    ["She must tell us the truth.", "Она должна сказать нам правду."],
-
-    // --- Will ---
-    ["I will call you tomorrow.", "Я позвоню тебе завтра."],
-    ["They will help us.", "Они помогут нам."],
-    ["She will give it to him.", "Она отдаст это ему."],
-
-    // --- Would ---
-    ["Would you help me?", "Не могли бы вы помочь мне?"],
-    ["I would like to see her.", "Я хотел бы увидеть её."],
-    ["He would take us home.", "Он отвёз бы нас домой."],
-
-    // --- Should ---
-    ["You should tell him.", "Тебе следует сказать ему."],
-    ["We should help them.", "Нам следует помочь им."],
-    ["Should I call her?", "Мне следует позвонить ей?"],
-
-    // --- Do ---
-    ["Do you know me?", "Ты знаешь меня?"],
-    ["I do it for you.", "Я делаю это для тебя."],
-    ["She doesn't understand us.", "Она не понимает нас."],
-
-    // --- Say ---
-    ["Say it to me.", "Скажи это мне."],
-    ["He said it to her.", "Он сказал это ей."],
-    ["What did you say to them?", "Что ты сказал им?"],
-
-    // --- Know ---
-    ["I know him very well.", "Я очень хорошо знаю его."],
-    ["Do you know them?", "Ты знаешь их?"],
-    ["She knows us.", "Она знает нас."],
-
-    // --- Think ---
-    ["I think about you every day.", "Я думаю о тебе каждый день."],
-    ["What do you think of him?", "Что ты думаешь о нём?"],
-    ["She thinks about them a lot.", "Она много думает о них."],
-
-    // --- See ---
-    ["I see her every morning.", "Я вижу её каждое утро."],
-    ["Can you see it?", "Ты можешь это видеть?"],
-    ["We saw them yesterday.", "Мы видели их вчера."],
-
-    // --- Give ---
-    ["Give it to me.", "Дай это мне."],
-    ["He gave them to us.", "Он дал их нам."],
-    ["I will give her the book.", "Я дам ей книгу."],
-
-    // --- Use ---
-    ["You can use it.", "Ты можешь использовать это."],
-    ["I use it every day.", "Я использую это каждый день."],
-    ["She uses them at work.", "Она использует их на работе."],
-
-    // --- Need ---
-    ["I need you.", "Ты мне нужен / нужна."],
-    ["We need them today.", "Они нужны нам сегодня."],
-    ["Do you need it?", "Тебе это нужно?"],
-
-    // --- Like ---
-    ["I like it.", "Мне это нравится."],
-    ["She likes him.", "Он ей нравится."],
-    ["They like us.", "Мы им нравимся."],
-
-    // --- Help ---
-    ["Please, help me.", "Пожалуйста, помоги мне."],
-    ["I can help them.", "Я могу помочь им."],
-    ["He helped us yesterday.", "Он помог нам вчера."],
-
-    // --- Ask ---
-    ["Ask her about it.", "Спроси её об этом."],
-    ["I asked him a question.", "Я задал ему вопрос."],
-    ["Can I ask you something?", "Можно спросить тебя кое о чём?"],
-
-    // --- Tell ---
-    ["Tell me the truth.", "Скажи мне правду."],
-    ["Tell them about us.", "Расскажи им о нас."],
-    ["She told him everything.", "Она рассказала ему всё."],
 ];
 
 const exercises_practice3_nominative_case = [
@@ -1714,7 +1693,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
 
         {
-            let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase, suffix_id: "oblique_case_2"});
+            let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase2, suffix_id: "oblique_case_2"});
             g_practice_oblique_case_2 = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_oblique_case_2'), 
                 el_exercise_control: document.getElementById('control_oblique_case_2'), 
@@ -1777,6 +1756,10 @@ function checkAnswerNominativeCase(value){
 function checkAnswerObliqueCase(value){
     value = textNormalize(value);
     return value==g_practice_oblique_case.getAnswer();
+}
+function checkAnswerObliqueCase2(value){
+    value = textNormalize(value);
+    return value==g_practice_oblique_case_2.getAnswer();
 }
 function checkAnswerDemonstrativePronouns(value){
     value = textNormalize(value);
