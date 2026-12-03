@@ -122,7 +122,7 @@
 
 ### Сокращения в речи
 
-[@englishbad Как говорить на Английском БЫСТРО](https://www.youtube.com/watch?v=Y5hMgMaeKn0)
+[@englishbad Как говорить на Английском БЫСТРО](https://www.youtube.com/watch?v=Y5hMgMaeKn0) и [тут](https://www.youtube.com/watch?v=gR_lKGH7BxA)
 
 <video width="400" controls  class="quiet-loop">
   <source src="/sources/abbreviations_of_words.mp4" type="video/mp4">

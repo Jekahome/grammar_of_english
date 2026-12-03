@@ -819,7 +819,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
  
-        let editor_symbol = new EditorSymbol({callback: checkAnswer, suffix_id="to_be"});
+        let editor_symbol = new EditorSymbol({callback: checkAnswer, suffix_id: "to_be"});
 
         g_practice = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write'), 
