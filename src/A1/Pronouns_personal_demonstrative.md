@@ -608,257 +608,7 @@ Examples:
 
 
 
-<details>
-<summary>Примеры:</summary>
-
-```
-I have a family. — У меня есть семья.
-You have time. — У тебя есть время.
-He has a house. — У него есть дом.
-She has a mother. — У нее есть мама.
-It is a big city. — Это большой город.
-We have a problem. — У нас есть проблема.
-They have money. — У них есть деньги.
-I see a child. — Я вижу ребенка.
-You know this man. — Ты знаешь этого мужчину.
-He goes to school. — Он ходит в школу.
-She takes the water. — Она берет воду.
-It works everyday. — Это работает каждый день.
-We think about life. — Мы думаем о жизни.
-They want a new car. — Они хотят новую машину.
-I need my room. — Мне нужна моя комната.
-You use your hand. — Ты используешь свою руку.
-He makes a thing. — Он делает вещь.
-She finds her group. — Она находит свою группу.
-We come this week. — Мы приходим на этой неделе.
-I do not know the number. — Я не знаю номер.
-You do not see the question. — Ты не видишь вопрос.
-He does not have work. — У него нет работы.
-She does not want this thing. — Она не хочет эту вещь.
-It does not work at night. — Это не работает ночью.
-We do not need money. — Нам не нужны деньги.
-They do not go to that place. — Они не ходят в то место.
-I do not like this city. — Мне не нравится этот город.
-You do not take the water. — Ты не берешь воду.
-He does not tell his name. — Он не говорит свое имя.
-She does not find her mother. — Она не находит свою маму.
-It does not look good. — Это не выглядит хорошо.
-We do not use this room. — Мы не используем эту комнату.
-They do not come today. — Они не приходят сегодня.
-I do not think about it. — Я не думаю об этом. 
-Do I have time? — У меня есть время?
-Do you know this woman? — Ты знаешь эту женщину?
-Does he see the child? — Он видит ребенка?
-Does she want water? — Она хочет воды?
-Does it work? — Это работает?
-Do we need this thing? — Нам нужна эта вещь?
-Do they have a house? — У них есть дом?
-What do you see? — Что ты видишь?
-Where does he go? — Куда он идет?
-When do they come? — Когда они приходят?
-Why does she need money? — Почему ей нужны деньги?
-Who do you know in this city? — Кого ты знаешь в этом городе?
-How do you find the place? — Как ты находишь место?
-What does he want? — Что он хочет?
-When do we use this? — Когда мы используем это?
-I see you everyday. — Я вижу тебя каждый день.
-She knows him very well. — Она знает его очень хорошо.
-We help her with work. — Мы помогаем ей с работой.
-They need it for the house. — Это нужно им для дома.
-My mother loves us. — Моя мама любит нас.
-The teacher asks them questions. — Учитель задает им вопросы.
-This thing interests me. — Эта вещь интересует меня.
-He gives you the money. — Он дает тебе деньги.
-I call him every week. — Я звоню ему каждую неделю.
-She waits for her at school. — Она ждет ее в школе.
-We use it every night. — Мы используем это каждую ночь.
-They invite us to their city. — Они приглашают нас в свой город.
-The child follows them. — Ребенок следует за ними.
-He understands me. — Он понимает меня. 
-I don't know you. — Я не знаю тебя.
-She doesn't see him today. — Она не видит его сегодня.
-We don't need it. — Это нам не нужно.
-They don't help us. — Они не помогают нам.
-He doesn't tell them about the problem. — Он не рассказывает им о проблеме.
-My mother doesn't understand me. — Моя мама не понимает меня.
-You don't call her. — Ты не звонишь ей.
-The student doesn't hear us. — Студент не слышит нас.
-She doesn't wait for you. — Она не ждет тебя.
-We don't invite him. — Мы не приглашаем его.
-They don't know her. — Они не знают ее.
-He doesn't help me. — Он не помогает мне.
-You don't need us. — Мы тебе не нужны. 
-Do you know me? — Ты знаешь меня?
-Does she see him? — Она видит его?
-Do they need us? — Мы им нужны?
-Does he help you? — Он помогает тебе?
-Do you understand me? — Ты понимаешь меня?
-What does he tell you? — Что он рассказывает тебе?
-When do they call us? — Когда они звонят нам?
-Why does she need it? — Почему это нужно ей?
-Where do you see them? — Где ты видишь их?
-Who helps her? — Кто помогает ей?
-How do you know him? — Как ты знаешь его?
-What do they want from me? — Что они хотят от меня?
-When does he visit you? — Когда он навещает тебя?
-Why do you need them? — Почему они тебе нужны?
-Where does she wait for us? — Где она ждет нас?
-Do you hear me? — Ты слышишь меня?
-Do they understand him? — Они понимают его?
-Does she love you? — Она любит тебя?
-Do you believe them? — Ты веришь им?
-This is my family. — Это моя семья.
-That is your house. — То твой дом.
-These are good people. — Это хорошие люди.
-Those are students. — Те студенты.
-This is a big city. — Это большой город.
-That is a small room. — То маленькая комната.
-
-These are my hands. — Это мои руки.
-Those are their children. — Те их дети.
-This is clean water. — Это чистая вода.
-That is an interesting question. — То интересный вопрос.
-This thing is on the table. — Эта вещь на столе.
-That woman is my mother. — Та женщина — моя мама.
-These groups are in the school. — Эти группы в школе.
-Those things are in that place. — Те вещи в том месте.
-This money is for you. — Эти деньги для тебя. 
-This is not my mother. — Это не моя мама.
-That is not your time. — То не твое время.
-These are not my things. — Это не мои вещи.
-Those are not students. — Те не студенты.
-This is not a problem. — Это не проблема.
-That is not good work. — То не хорошая работа.
-These are not our rooms. — Это не наши комнаты.
-Those are not my friends. — Те не мои друзья.
-This is not your number. — Это не твой номер.
-That is not the right place. — То не правильное место.
-This thing is not for you. — Эта вещь не для тебя.
-That man is not a teacher. — Тот мужчина не учитель.
-These people are not from my country. — Эти люди не из моей страны.
-Those questions are not difficult. — Те вопросы не сложные.
-This water is not cold. — Эта вода не холодная. 
-Is this your school? — Это твоя школа?
-Is that your child? — То твой ребенок?
-Are these your friends? — Это твои друзья?
-Are those students? — Те студенты?
-What is this? — Что это?
-What is that? — Что то?
-Who is that man? — Кто тот мужчина?
-Who is this woman? — Кто эта женщина?
-Where is this place? — Где это место?
-Why is that a problem? — Почему то проблема?
-Is this your house? — Это твой дом?
-Is that your family? — То твоя семья?
-Are these your things? — Это твои вещи?
-Are those their children? — Те их дети?
-What are these things? — Что это за вещи?
-What are those? — Что те?
-Where are these people from? — Откуда эти люди?
-Why are these questions difficult? — Почему эти вопросы сложные?
-Is this water clean? — Эта вода чистая?
-Is that your work? — То твоя работа?
-This spoon is new. – Эта ложка новая.
-The spoon isn't here. – Ложки нет здесь.
-Is it a big spoon? – Это большая ложка?
-They are metal spoons. – Они (эти) металлические ложки.
-I'm not using this spoon. – Я не использую эту ложку.
-That is my fork. – То (вон там) моя вилка.
-These forks aren't clean. – Эти вилки не чистые.
-Are they sharp forks? – Они (эти) острые вилки?
-I am looking for a fork. – Я ищу вилку.
-Is the fork on the table? – Вилка на столе?
-These are small plates. – Это маленькие тарелки.
-The plate isn't hot. – Тарелка не горячая.
-Is this your plate? – Это твоя тарелка?
-It is a blue plate. – Это синяя тарелка.
-We are not washing the plates now. – Мы не моем тарелки сейчас.
-That is a big mirror. – То (вон то) большое зеркало.
-The mirror isn't on the wall. – Зеркала нет на стене.
-Is the mirror broken? – Зеркало разбито?
-I am looking in the mirror. – Я смотрюсь в зеркало.
-These are not my mirrors. – Это не мои зеркала.
-What is this? This is a pen. — Что это? — Это ручка.
-What is this? It is a pen. — Что это? — Это ручка.
-What is this? This is a phone. — Что это? — Это телефон.
-What is this? It is a phone. — Что это? — Это телефон.
-What is this? This is a chair. — Что это? — Это стул.
-What is this? It is a chair. — Что это? — Это стул.
-What is this? This is a clock. — Что это? — Это часы.
-What is this? It is a clock. — Что это? — Это часы.
-What is this? This is an apple. — Что это? — Это яблоко.
-What is this? It is an apple. — Что это? — Это яблоко.
-What is this? This is a cat. — Что это? — Это кот.
-What is this? It is a cat. — Что это? — Это кот.
-What is this? This is a ball. — Что это? — Это мяч.
-What is this? It is a ball. — Что это? — Это мяч.
-What is this? This is a cup. — Что это? — Это чашка.
-What is this? It is a cup. — Что это? — Это чашка.
-What is this? This is a shoe. — Что это? — Это туфля.
-What is this? It is a shoe. — Что это? — Это туфля.
-What is this? This is a bird. — Что это? — Это птица.
-What is this? It is a bird. — Что это? — Это птица.
-What are these? These are pens. — Что это? — Это ручки.
-What are these? They are pens. — Что это? — Это ручки.
-What are these? These are apples. — Что это? — Это яблоки.
-What are these? They are apples. — Что это? — Это яблоки.
-What are these? These are chairs. — Что это? — Это стулья.
-What are these? They are chairs. — Что это? — Это стулья.
-What are these? These are books. — Что это? — Это книги.
-What are these? They are books. — Что это? — Это книги.
-What are these? These are children. — Что это? — Это дети.
-What are these? They are children. — Что это? — Это дети.
-What are these? These are cats. — Что это? — Это коты.
-What are these? They are cats. — Что это? — Это коты.
-What are these? These are balls. — Что это? — Это мячи.
-What are these? They are balls. — Что это? — Это мячи.
-What are these? These are cups. — Что это? — Это чашки.
-What are these? They are cups. — Что это? — Это чашки.
-What are these? These are shoes. — Что это? — Это туфли.
-What are these? They are shoes. — Что это? — Это туфли.
-What are these? These are birds. — Что это? — Это птицы.
-What are these? They are birds. — Что это? — Это птицы.
-What is that? That is a table. — Что то? — То стол.
-What is that? It is a table. — Что то? — То стол.
-What is that? That is a dog. — Что то? — То собака.
-What is that? It is a dog. — Что то? — То собака.
-What is that? That is a house. — Что то? — То дом.
-What is that? It is a house. — Что то? — То дом.
-What is that? That is the sun. — Что то? — То солнце.
-What is that? It is the sun. — Что то? — То солнце.
-What is that? That is a bus. — Что то? — То автобус.
-What is that? It is a bus. — Что то? — То автобус.
-What is that? That is a cow. — Что то? — То корова.
-What is that? It is a cow. — Что то? — То корова.
-What is that? That is a tree. — Что то? — То дерево.
-What is that? It is a tree. — Что то? — То дерево.
-What is that? That is a boat. — Что то? — То лодка.
-What is that? It is a boat. — Что то? — То лодка.
-What is that? That is a bird. — Что то? — То птица.
-What is that? It is a bird. — Что то? — То птица.
-What are those? Those are dogs. — Что это там? — Это собаки.
-What are those? They are dogs. — Что это там? — Это собаки.
-What are those? Those are cars. — Что это там? — Это машины.
-What are those? They are cars. — Что это там? — Это машины.
-What are those? Those are birds. — Что это там? — Это птицы.
-What are those? They are birds. — Что это там? — Это птицы.
-What are those? Those are flowers. — Что это там? — Это цветы.
-What are those? They are flowers. — Что это там? — Это цветы.
-What are those? Those are stars. — Что это там? — Это звёзды.
-What are those? They are stars. — Что это там? — Это звёзды.
-What are those? Those are buses. — Что это там? — Это автобусы.
-What are those? They are buses. — Что это там? — Это автобусы.
-What are those? Those are cows. — Что это там? — Это коровы.
-What are those? They are cows. — Что это там? — Это коровы.
-What are those? Those are trees. — Что это там? — Это деревья.
-What are those? They are trees. — Что это там? — Это деревья.
-What are those? Those are boats. — Что это там? — Это лодки.
-What are those? They are boats. — Что это там? — Это лодки.
-What are those? Those are birds. — Что это там? — Это птицы.
-What are those? They are birds. — Что это там? — Это птицы.
-
-```
-</details>
+ 
 
 
 <script>
@@ -927,7 +677,7 @@ const exercises_easy_listen_and_write_oblique_case = [
 
     // Him — его, ему, им, о нём
     ["I know him.", "Я знаю его."],
-    ["She sees him everyday.", "Она видит его каждый день."],
+    ["She sees him every day.", "Она видит его каждый день."],
     ["Give him a cup of tea.", "Дай ему чашку чая."],
     ["Show him the photo.", "Покажи ему фотографию."],
     ["Look at him.", "Посмотри на него."],
@@ -1023,7 +773,7 @@ const exercises_easy_listen_and_write_oblique_case_2 = [
     ["She knows us.", "Она знает нас."],
 
     // Think — думать
-    ["I think about you everyday.", "Я думаю о тебе каждый день."],
+    ["I think about you every day.", "Я думаю о тебе каждый день."],
     ["What do you think of him?", "Что ты думаешь о нём?"],
     ["She often thinks about them.", "Она часто думает о них."],
 
@@ -1039,7 +789,7 @@ const exercises_easy_listen_and_write_oblique_case_2 = [
 
     // Use — использовать
     ["You can use it.", "Ты можешь использовать это."],
-    ["I use it everyday.", "Я использую это каждый день."],
+    ["I use it every day.", "Я использую это каждый день."],
     ["She uses them at work.", "Она использует их на работе."],
 
     // Need — нуждаться
@@ -1069,7 +819,7 @@ const exercises_easy_listen_and_write_oblique_case_2 = [
 
     // Call — звонить
     ["Call me tonight.", "Позвони мне сегодня вечером."],
-    ["I call her everyday.", "Я звоню ей каждый день."],
+    ["I call her every day.", "Я звоню ей каждый день."],
     ["We called them yesterday.", "Мы позвонили им вчера."],
 
     // Bring — приносить
@@ -1144,7 +894,7 @@ const exercises_easy_listen_and_write_oblique_case_2 = [
 
     // Speak to — разговаривать с
     ["Can I speak to you?", "Могу я поговорить с тобой?"],
-    ["She speaks to him everyday.", "Она разговаривает с ним каждый день."],
+    ["She speaks to him every day.", "Она разговаривает с ним каждый день."],
     ["He spoke to us.", "Он поговорил с нами."],
 
     // Sit with — сидеть с
@@ -1247,11 +997,10 @@ const exercises_easy_listen_and_write_demonstrative_pronouns  = [
     ["Who are these people?", "Кто эти люди?"],
 ];
 
-/*
-const exercises_easy_listen_and_write_all = [...exercises_easy_listen_and_write_nominative_case, ...exercises_easy_listen_and_write_oblique_case, ...exercises_easy_listen_and_write_demonstrative_pronouns];
-*/
-
+ 
 const exercises_easy_listen_and_write_all = [
+   
+    // Указательные местоимения — вводные примеры
     ["This is my brother.", "Это мой брат."],
     ["That isn't my coat.", "Это не моё пальто."],
     ["Are these your keys?", "Это твои ключи?"],
@@ -1260,62 +1009,69 @@ const exercises_easy_listen_and_write_all = [
     ["Give me those pens.", "Дай мне те ручки."],
     ["I can't see those birds.", "Я не вижу тех птиц."],
     ["Who are these people?", "Кто эти люди?"],
+
+    // Present Simple — утверждения
     ["I have a family.", "У меня есть семья."],
     ["You have time.", "У тебя есть время."],
     ["He has a house.", "У него есть дом."],
-    ["She has a mother.", "У нее есть мама."],
+    ["She has a sister.", "У неё есть сестра."],
     ["It is a big city.", "Это большой город."],
     ["We have a problem.", "У нас есть проблема."],
     ["They have money.", "У них есть деньги."],
     ["I see a child.", "Я вижу ребенка."],
     ["You know this man.", "Ты знаешь этого мужчину."],
     ["He goes to school.", "Он ходит в школу."],
-    ["She takes the water.", "Она берет воду."],
-    ["It works everyday.", "Это работает каждый день."],
+    ["She takes a bottle of water.", "Она берёт бутылку воды."],
+    ["It works every day.", "Это работает каждый день."],
     ["We think about life.", "Мы думаем о жизни."],
     ["They want a new car.", "Они хотят новую машину."],
-    ["I need my room.", "Мне нужна моя комната."],
-    ["You use your hand.", "Ты используешь свою руку."],
-    ["He makes a thing.", "Он делает вещь."],
+    ["I need a room.", "Мне нужна комната."],
+    ["You write with your right hand.", "Ты пишешь правой рукой."],
+    ["He makes toys.", "Он делает игрушки."],
     ["She finds her group.", "Она находит свою группу."],
-    ["We come this week.", "Мы приходим на этой неделе."],
+    ["We are coming this week.", "Мы приедем на этой неделе."],
+
+    // Present Simple — отрицания
     ["I do not know the number.", "Я не знаю номер."],
-    ["You do not see the question.", "Ты не видишь вопрос."],
-    ["He does not have work.", "У него нет работы."],
-    ["She does not want this thing.", "Она не хочет эту вещь."],
+    ["He does not have a job.", "У него нет работы."],
+    ["She does not want this bag.", "Она не хочет эту сумку."],
     ["It does not work at night.", "Это не работает ночью."],
     ["We do not need money.", "Нам не нужны деньги."],
     ["They do not go to that place.", "Они не ходят в то место."],
     ["I do not like this city.", "Мне не нравится этот город."],
-    ["You do not take the water.", "Ты не берешь воду."],
-    ["He does not tell his name.", "Он не говорит свое имя."],
-    ["She does not find her mother.", "Она не находит свою маму."],
+    ["You do not drink enough water.", "Ты пьёшь недостаточно воды."],
+    ["He does not tell us his name.", "Он не говорит нам своё имя."],
+    ["She cannot find her mother.", "Она не может найти свою маму."],
     ["It does not look good.", "Это не выглядит хорошо."],
     ["We do not use this room.", "Мы не используем эту комнату."],
-    ["They do not come today.", "Они не приходят сегодня."],
+    ["They are not coming today.", "Они сегодня не придут."],
     ["I do not think about it.", "Я не думаю об этом."],
+
+    // Present Simple — вопросы
     ["Do I have time?", "У меня есть время?"],
     ["Do you know this woman?", "Ты знаешь эту женщину?"],
     ["Does he see the child?", "Он видит ребенка?"],
     ["Does she want water?", "Она хочет воды?"],
     ["Does it work?", "Это работает?"],
-    ["Do we need this thing?", "Нам нужна эта вещь?"],
+    ["Do we need this box?", "Нам нужна эта коробка?"],
     ["Do they have a house?", "У них есть дом?"],
     ["What do you see?", "Что ты видишь?"],
     ["Where does he go?", "Куда он идет?"],
     ["When do they come?", "Когда они приходят?"],
     ["Why does she need money?", "Почему ей нужны деньги?"],
     ["Who do you know in this city?", "Кого ты знаешь в этом городе?"],
-    ["How do you find the place?", "Как ты находишь место?"],
+    ["How do you find your way home?", "Как ты находишь дорогу домой?"],
     ["What does he want?", "Что он хочет?"],
     ["When do we use this?", "Когда мы используем это?"],
-    ["I see you everyday.", "Я вижу тебя каждый день."],
+
+    // Object pronouns — утверждения
+    ["I see you every day.", "Я вижу тебя каждый день."],
     ["She knows him very well.", "Она знает его очень хорошо."],
-    ["We help her with work.", "Мы помогаем ей с работой."],
-    ["They need it for the house.", "Это нужно им для дома."],
+    ["We help her with her work.", "Мы помогаем ей с работой."],
+    ["They need it for their house.", "Это нужно им для их дома."],
     ["My mother loves us.", "Моя мама любит нас."],
     ["The teacher asks them questions.", "Учитель задает им вопросы."],
-    ["This thing interests me.", "Эта вещь интересует меня."],
+    ["This book interests me.", "Эта книга меня интересует."],
     ["He gives you the money.", "Он дает тебе деньги."],
     ["I call him every week.", "Я звоню ему каждую неделю."],
     ["She waits for her at school.", "Она ждет ее в школе."],
@@ -1323,8 +1079,10 @@ const exercises_easy_listen_and_write_all = [
     ["They invite us to their city.", "Они приглашают нас в свой город."],
     ["The child follows them.", "Ребенок следует за ними."],
     ["He understands me.", "Он понимает меня."],
+
+    // Object pronouns — отрицания
     ["I don't know you.", "Я не знаю тебя."],
-    ["She doesn't see him today.", "Она не видит его сегодня."],
+    ["She doesn't see him every day.", "Она видит его не каждый день."],
     ["We don't need it.", "Это нам не нужно."],
     ["They don't help us.", "Они не помогают нам."],
     ["He doesn't tell them about the problem.", "Он не рассказывает им о проблеме."],
@@ -1336,6 +1094,8 @@ const exercises_easy_listen_and_write_all = [
     ["They don't know her.", "Они не знают ее."],
     ["He doesn't help me.", "Он не помогает мне."],
     ["You don't need us.", "Мы тебе не нужны."],
+
+    // Object pronouns — вопросы
     ["Do you know me?", "Ты знаешь меня?"],
     ["Does she see him?", "Она видит его?"],
     ["Do they need us?", "Мы им нужны?"],
@@ -1346,7 +1106,7 @@ const exercises_easy_listen_and_write_all = [
     ["Why does she need it?", "Почему это нужно ей?"],
     ["Where do you see them?", "Где ты видишь их?"],
     ["Who helps her?", "Кто помогает ей?"],
-    ["How do you know him?", "Как ты знаешь его?"],
+    ["How do you know him?", "Откуда ты его знаешь?"],
     ["What do they want from me?", "Что они хотят от меня?"],
     ["When does he visit you?", "Когда он навещает тебя?"],
     ["Why do you need them?", "Почему они тебе нужны?"],
@@ -1355,64 +1115,72 @@ const exercises_easy_listen_and_write_all = [
     ["Do they understand him?", "Они понимают его?"],
     ["Does she love you?", "Она любит тебя?"],
     ["Do you believe them?", "Ты веришь им?"],
+
+    // Demonstratives — утверждения
     ["This is my family.", "Это моя семья."],
-    ["That is your house.", "То твой дом."],
+    ["That is your house.", "Вон твой дом."],
     ["These are good people.", "Это хорошие люди."],
-    ["Those are students.", "Те студенты."],
+    ["Those are students.", "Вон там студенты."],
     ["This is a big city.", "Это большой город."],
-    ["That is a small room.", "То маленькая комната."],
+    ["That is a small room.", "Вон там маленькая комната."],
     ["These are my hands.", "Это мои руки."],
-    ["Those are their children.", "Те их дети."],
+    ["Those are their children.", "Вон там их дети."],
     ["This is clean water.", "Это чистая вода."],
-    ["That is an interesting question.", "То интересный вопрос."],
+    ["That is an interesting question.", "Это интересный вопрос."],
     ["This thing is on the table.", "Эта вещь на столе."],
     ["That woman is my mother.", "Та женщина — моя мама."],
-    ["These groups are in the school.", "Эти группы в школе."],
-    ["Those things are in that place.", "Те вещи в том месте."],
+    ["These children are at school.", "Эти дети в школе."],
+    ["Those books are on that table.", "Те книги на том столе."],
     ["This money is for you.", "Эти деньги для тебя."],
+
+    // Demonstratives — отрицания
     ["This is not my mother.", "Это не моя мама."],
-    ["That is not your time.", "То не твое время."],
+    ["That is not your bag.", "Вон та сумка не твоя."],
     ["These are not my things.", "Это не мои вещи."],
-    ["Those are not students.", "Те не студенты."],
+    ["Those are not students.", "Вон те люди не студенты."],
     ["This is not a problem.", "Это не проблема."],
-    ["That is not good work.", "То не хорошая работа."],
+    ["That is not a good idea.", "Это неудачная идея."],
     ["These are not our rooms.", "Это не наши комнаты."],
-    ["Those are not my friends.", "Те не мои друзья."],
+    ["Those are not my friends.", "Вон те люди не мои друзья."],
     ["This is not your number.", "Это не твой номер."],
-    ["That is not the right place.", "То не правильное место."],
+    ["That is not the right place.", "Это не то место."],
     ["This thing is not for you.", "Эта вещь не для тебя."],
     ["That man is not a teacher.", "Тот мужчина не учитель."],
     ["These people are not from my country.", "Эти люди не из моей страны."],
     ["Those questions are not difficult.", "Те вопросы не сложные."],
     ["This water is not cold.", "Эта вода не холодная."],
+
+    // Demonstratives — вопросы
     ["Is this your school?", "Это твоя школа?"],
-    ["Is that your child?", "То твой ребенок?"],
+    ["Is that your child?", "Вон тот ребёнок твой?"],
     ["Are these your friends?", "Это твои друзья?"],
-    ["Are those students?", "Те студенты?"],
+    ["Are those students?", "Вон те люди — студенты?"],
     ["What is this?", "Что это?"],
-    ["What is that?", "Что то?"],
+    ["What is that?", "Что это там?"],
     ["Who is that man?", "Кто тот мужчина?"],
     ["Who is this woman?", "Кто эта женщина?"],
     ["Where is this place?", "Где это место?"],
-    ["Why is that a problem?", "Почему то проблема?"],
+    ["Why is that a problem?", "Почему это проблема?"],
     ["Is this your house?", "Это твой дом?"],
-    ["Is that your family?", "То твоя семья?"],
+    ["Is that your family?", "Вон там твоя семья?"],
     ["Are these your things?", "Это твои вещи?"],
-    ["Are those their children?", "Те их дети?"],
+    ["Are those their children?", "Вон те дети — их дети?"],
     ["What are these things?", "Что это за вещи?"],
-    ["What are those?", "Что те?"],
+    ["What are those?", "Что это там?"],
     ["Where are these people from?", "Откуда эти люди?"],
     ["Why are these questions difficult?", "Почему эти вопросы сложные?"],
     ["Is this water clean?", "Эта вода чистая?"],
-    ["Is that your work?", "То твоя работа?"],
+    ["Is that your work?", "Это твоя работа?"],
+
+    // Предметы — смешанная практика
     ["This spoon is new.", "Эта ложка новая."],
-    ["The spoon isn't here.", "Ложки нет здесь."],
+    ["The spoon isn't here.", "Ложки здесь нет."],
     ["Is it a big spoon?", "Это большая ложка?"],
-    ["They are metal spoons.", "Они (эти) металлические ложки."],
+    ["They are metal spoons.", "Это металлические ложки."],
     ["I'm not using this spoon.", "Я не использую эту ложку."],
-    ["That is my fork.", "То (вон там) моя вилка."],
-    ["These forks aren't clean.", "Эти вилки не чистые."],
-    ["Are they sharp forks?", "Они (эти) острые вилки?"],
+    ["That is my fork.", "Вон моя вилка."],
+    ["These forks aren't clean.", "Эти вилки грязные."],
+    ["Are they sharp forks?", "Это острые вилки?"],
     ["I am looking for a fork.", "Я ищу вилку."],
     ["Is the fork on the table?", "Вилка на столе?"],
     ["These are small plates.", "Это маленькие тарелки."],
@@ -1420,11 +1188,13 @@ const exercises_easy_listen_and_write_all = [
     ["Is this your plate?", "Это твоя тарелка?"],
     ["It is a blue plate.", "Это синяя тарелка."],
     ["We are not washing the plates now.", "Мы не моем тарелки сейчас."],
-    ["That is a big mirror.", "То (вон то) большое зеркало."],
+    ["That is a big mirror.", "Вон там большое зеркало."],
     ["The mirror isn't on the wall.", "Зеркала нет на стене."],
     ["Is the mirror broken?", "Зеркало разбито?"],
     ["I am looking in the mirror.", "Я смотрюсь в зеркало."],
     ["These are not my mirrors.", "Это не мои зеркала."],
+
+    // What is this? — ответы
     ["What is this? This is a pen.", "Что это? — Это ручка."],
     ["What is this? It is a pen.", "Что это? — Это ручка."],
     ["What is this? This is a phone.", "Что это? — Это телефон."],
@@ -1445,6 +1215,8 @@ const exercises_easy_listen_and_write_all = [
     ["What is this? It is a shoe.", "Что это? — Это туфля."],
     ["What is this? This is a bird.", "Что это? — Это птица."],
     ["What is this? It is a bird.", "Что это? — Это птица."],
+
+    // What are these? — ответы
     ["What are these? These are pens.", "Что это? — Это ручки."],
     ["What are these? They are pens.", "Что это? — Это ручки."],
     ["What are these? These are apples.", "Что это? — Это яблоки."],
@@ -1465,24 +1237,28 @@ const exercises_easy_listen_and_write_all = [
     ["What are these? They are shoes.", "Что это? — Это туфли."],
     ["What are these? These are birds.", "Что это? — Это птицы."],
     ["What are these? They are birds.", "Что это? — Это птицы."],
-    ["What is that? That is a table.", "Что то? — То стол."],
-    ["What is that? It is a table.", "Что то? — То стол."],
-    ["What is that? That is a dog.", "Что то? — То собака."],
-    ["What is that? It is a dog.", "Что то? — То собака."],
-    ["What is that? That is a house.", "Что то? — То дом."],
-    ["What is that? It is a house.", "Что то? — То дом."],
-    ["What is that? That is the sun.", "Что то? — То солнце."],
-    ["What is that? It is the sun.", "Что то? — То солнце."],
-    ["What is that? That is a bus.", "Что то? — То автобус."],
-    ["What is that? It is a bus.", "Что то? — То автобус."],
-    ["What is that? That is a cow.", "Что то? — То корова."],
-    ["What is that? It is a cow.", "Что то? — То корова."],
-    ["What is that? That is a tree.", "Что то? — То дерево."],
-    ["What is that? It is a tree.", "Что то? — То дерево."],
-    ["What is that? That is a boat.", "Что то? — То лодка."],
-    ["What is that? It is a boat.", "Что то? — То лодка."],
-    ["What is that? That is a bird.", "Что то? — То птица."],
-    ["What is that? It is a bird.", "Что то? — То птица."],
+
+    // What is that? — ответы
+    ["What is that? That is a table.", "Что это там? — Это стол."],
+    ["What is that? It is a table.", "Что это там? — Это стол."],
+    ["What is that? That is a dog.", "Что это там? — Это собака."],
+    ["What is that? It is a dog.", "Что это там? — Это собака."],
+    ["What is that? That is a house.", "Что это там? — Это дом."],
+    ["What is that? It is a house.", "Что это там? — Это дом."],
+    ["What is that? That is the sun.", "Что это там? — Это солнце."],
+    ["What is that? It is the sun.", "Что это там? — Это солнце."],
+    ["What is that? That is a bus.", "Что это там? — Это автобус."],
+    ["What is that? It is a bus.", "Что это там? — Это автобус."],
+    ["What is that? That is a cow.", "Что это там? — Это корова."],
+    ["What is that? It is a cow.", "Что это там? — Это корова."],
+    ["What is that? That is a tree.", "Что это там? — Это дерево."],
+    ["What is that? It is a tree.", "Что это там? — Это дерево."],
+    ["What is that? That is a boat.", "Что это там? — Это лодка."],
+    ["What is that? It is a boat.", "Что это там? — Это лодка."],
+    ["What is that? That is a bird.", "Что это там? — Это птица."],
+    ["What is that? It is a bird.", "Что это там? — Это птица."],
+
+    // What are those? — ответы
     ["What are those? Those are dogs.", "Что это там? — Это собаки."],
     ["What are those? They are dogs.", "Что это там? — Это собаки."],
     ["What are those? Those are cars.", "Что это там? — Это машины."],
@@ -1501,8 +1277,58 @@ const exercises_easy_listen_and_write_all = [
     ["What are those? They are trees.", "Что это там? — Это деревья."],
     ["What are those? Those are boats.", "Что это там? — Это лодки."],
     ["What are those? They are boats.", "Что это там? — Это лодки."],
-    ["What are those? Those are birds.", "Что это там? — Это птицы."],
-    ["What are those? They are birds.", "Что это там? — Это птицы."],
+
+    // This — Yes/No questions
+    ["Is this your book? Yes, it is.", "Это твоя книга? — Да."],
+    ["Is this your phone? No, it isn't.", "Это твой телефон? — Нет."],
+    ["Is this an apple? Yes, it is.", "Это яблоко? — Да."],
+    ["Is this a cat? No, it isn't.", "Это кот? — Нет."],
+
+    // That — Yes/No questions
+    ["Is that your house? Yes, it is.", "Вон тот дом твой? — Да."],
+    ["Is that your car? No, it isn't.", "Вон та машина твоя? — Нет."],
+    ["Is that a bird? Yes, it is.", "Это там птица? — Да."],
+    ["Is that a bus? No, it isn't.", "Это там автобус? — Нет."],
+
+    // These — Yes/No questions
+    ["Are these your keys? Yes, they are.", "Это твои ключи? — Да."],
+    ["Are these your books? No, they aren't.", "Это твои книги? — Нет."],
+    ["Are these apples? Yes, they are.", "Это яблоки? — Да."],
+    ["Are these oranges? No, they aren't.", "Это апельсины? — Нет."],
+
+    // Those — Yes/No questions
+    ["Are those your friends? Yes, they are.", "Вон те люди — твои друзья? — Да."],
+    ["Are those your bags? No, they aren't.", "Вон те сумки твои? — Нет."],
+    ["Are those birds? Yes, they are.", "Это там птицы? — Да."],
+    ["Are those cats? No, they aren't.", "Это там коты? — Нет."],
+
+    // Who — вопросы о людях
+    ["Who is this? This is my sister.", "Кто это? — Это моя сестра."],
+    ["Who is that? That is my father.", "Кто это там? — Это мой отец."],
+    ["Who are these people? They are my friends.", "Кто эти люди? — Это мои друзья."],
+    ["Who are those people? They are our teachers.", "Кто те люди? — Это наши учителя."],
+
+    // Demonstratives with ordinary verbs
+    ["Do you like this book?", "Тебе нравится эта книга?"],
+    ["Do you know that man?", "Ты знаешь того мужчину?"],
+    ["Do you want these apples?", "Ты хочешь эти яблоки?"],
+    ["Do you see those birds?", "Ты видишь тех птиц?"],
+    ["I don't like this shirt.", "Мне не нравится эта рубашка."],
+    ["I don't know that woman.", "Я не знаю ту женщину."],
+    ["She doesn't need these books.", "Ей не нужны эти книги."],
+    ["He doesn't want those shoes.", "Он не хочет те туфли."],
+
+    // This / That — сравнение
+    ["This is my book, and that is your book.", "Это моя книга, а вон та — твоя."],
+    ["This apple is red, and that apple is green.", "Это яблоко красное, а то — зелёное."],
+    ["This room is big, but that room is small.", "Эта комната большая, а та маленькая."],
+    ["I like this bag, but I don't like that bag.", "Мне нравится эта сумка, но не нравится та."],
+
+    // These / Those — сравнение
+    ["These are my keys, and those are your keys.", "Это мои ключи, а вон те — твои."],
+    ["These apples are red, and those apples are green.", "Эти яблоки красные, а те — зелёные."],
+    ["These chairs are new, but those chairs are old.", "Эти стулья новые, а те старые."],
+    ["I want these shoes, not those shoes.", "Я хочу эти туфли, а не те."],
 ];
 
 const exercises_practice3_nominative_case = [
