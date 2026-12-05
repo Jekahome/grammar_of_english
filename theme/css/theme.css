@@ -202,3 +202,10 @@ body {
     text-align: center;
     white-space: nowrap;
 }
+
+.word-puzzle {
+    color: #888;
+    font-style: italic;
+    margin-left: 8px;
+    line-height: 1.8;
+}

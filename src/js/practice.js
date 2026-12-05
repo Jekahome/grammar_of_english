@@ -13,6 +13,7 @@ class Practice {
     recognition_timer = null;
     #completed = new Set();
     #statisticsCallback = null;
+    #show_word_puzzle = false;
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[], editor_symbol}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -81,8 +82,17 @@ class Practice {
         this.#answer = this.textNormalize(origin);
 
         let control = `
+            <label>
+                <input type="checkbox"
+                    class="word-puzzle-checkbox"
+                    ${this.#show_word_puzzle ? 'checked' : ''}>
+                Word puzzle
+            </label><br><br>
             <span class="icon play-btn-${this.#el_exercise_control.id}">⏯️ listen </span></br></br>
             <span class="icon help-btn-${this.#el_exercise_control.id}">🔎 help</span> (${example[1]})
+            <span class="word-puzzle"
+                ${this.#show_word_puzzle ? '' : 'hidden'}>
+            </span>
             <span class="text-span" id="clue-easy-${this.#el_exercise_control.id}-${this.#index_listen_and_write}">${origin}</span></br></br>
             <span class="icon next-btn-${this.#el_exercise_control.id}">⏭️ next </span></br></br>
             <span class="icon mic-btn-${this.#el_exercise_control.id}">🎙️ say </span></br><br>
@@ -91,6 +101,20 @@ class Practice {
 
         this.#el_exercise_control.innerHTML = `<p>${control}</p>`;
 
+
+        const puzzleCheckbox = this.#el_exercise_control.querySelector(
+            '.word-puzzle-checkbox'
+        );
+        const wordPuzzle = this.#el_exercise_control.querySelector(
+            '.word-puzzle'
+        );
+        wordPuzzle.textContent = this.shuffleWords(origin);
+        puzzleCheckbox.addEventListener('change', (e) => {
+            this.#show_word_puzzle = e.target.checked;
+            wordPuzzle.hidden = !this.#show_word_puzzle;
+        });
+
+  
         // Record only receives the generated audio element.
         const audio = this.#el_exercise_control.querySelector(`#recorded-audio-${this.#el_exercise_control.id}`);
         this.#record = new Record(audio);
@@ -209,5 +233,22 @@ class Practice {
                 ? Math.floor(completed / total * 100)
                 : 0
         };
+    }
+
+    shuffleWords(sentence) {
+        const words = sentence
+            .toLowerCase()
+            .replace(/[.,!?;:…()"]/g, '')
+            .trim()
+            .split(/\s+/)
+            .filter(Boolean);
+
+        // Fisher-Yates shuffle
+        for (let i = words.length - 1; i > 0; i--) {
+            const j = Math.floor(Math.random() * (i + 1));
+            [words[i], words[j]] = [words[j], words[i]];
+        }
+
+        return words.join(' / ');
     }
 }
