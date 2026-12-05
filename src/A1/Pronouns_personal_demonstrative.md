@@ -607,8 +607,10 @@ Examples:
 * `her` (who helps her)
 
 
+---
 
- 
+<h2>Practice statistics</h2>
+<div id="practice_statistics"></div>
 
 
 <script>
@@ -1569,6 +1571,18 @@ document.addEventListener('DOMContentLoaded', async () => {
                 data: getRandomMix(exercises_practice3_demonstrative_pronouns),
                 user_rules_callback: validateDemonstrativePronouns
             });
+        }
+        {
+          const statistics = new PracticeStatistics(
+              document.getElementById('practice_statistics'),
+              [
+                  ["Nominative case", g_practice_nominative_case],
+                  ["Oblique case", g_practice_oblique_case],
+                  ["Oblique case with modal verbs", g_practice_oblique_case_2],
+                  ["Demonstrative pronouns", g_practice_demonstrative_pronouns],
+                  ["All pronouns", g_practice_all]
+              ]
+          );
         }
     } catch (error) {
         console.error("Error build:", error);

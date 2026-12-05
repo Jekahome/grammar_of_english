@@ -16,6 +16,7 @@ class PracticeWords {
     #menu_level = "A1";
     #menu_parts_of_speech = "nouns";
     to_en = true;
+    #show_help = true;
  
     constructor({el_listen_and_write, el_exercise_control, el_menu_words, el_pixel, editor_symbol, to_en=true}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -27,7 +28,8 @@ class PracticeWords {
         this.load_exercises();
         this.#editor_voice = new EditorVoice({callback: (result, id) => this.recognition(result, id)});
         this.#editor_symbol = editor_symbol;
-        this.#editor_symbol.createListenAndWrite(el_listen_and_write);      
+        this.#editor_symbol.createListenAndWrite(this.#el_listen_and_write);    
+        this.updateProgress();  
         this.recognition_timer = null;
         this.createMenuWords();
     }
@@ -55,17 +57,19 @@ class PracticeWords {
     }
 
     genExercisesListenAndWrite(){
-        this.#index_listen_and_write += 1; 
-        if (this.#index_listen_and_write == this.#exercises_listen_and_write.length){
-            this.#index_listen_and_write = 0;
+        const nextIndex = this.getNextExerciseIndex();
+        if (nextIndex === -1) {
+            return;
         }
+        this.#index_listen_and_write = nextIndex;
+
         let example = this.#exercises_listen_and_write[this.#index_listen_and_write];
         let example2 = this.#exercises_listen_and_write[Math.floor(Math.random() * this.#exercises_listen_and_write.length)];
-        if (example == example2){
+        while (example == example2){
             example2 = this.#exercises_listen_and_write[Math.floor(Math.random() * this.#exercises_listen_and_write.length)];
         }
         let example3 = this.#exercises_listen_and_write[Math.floor(Math.random() * this.#exercises_listen_and_write.length)];
-        if (example2 == example3 || example == example3){
+        while (example2 == example3 || example == example3){
             example3 = this.#exercises_listen_and_write[Math.floor(Math.random() * this.#exercises_listen_and_write.length)];
         }
 
@@ -149,7 +153,7 @@ class PracticeWords {
                     word_help = example[3];
                     break;
                 case "verbs":
-                    say_for_ru = example[7];
+                    say_for_ru = example[8];
                     const verb_variants1 = example.slice(0, 5).filter(val => val !== "");
                     answer_ru = example[Math.floor(Math.random() * verb_variants1.length)];
                     origin = `${answer_ru}  (<i>${example[8]}</i>)`;
@@ -231,7 +235,10 @@ class PracticeWords {
 
         let control = `
             <span class="icon play-btn-${this.#el_exercise_control.id}">⏯️ listen </span></br></br>
-            <span class="icon help-btn-${this.#el_exercise_control.id}">🔎 </span> <b>${word_help}</b>: <i>${sentence_help}</i>
+            <span class="icon help-btn-${this.#el_exercise_control.id}">🔎 </span>
+            <span class="word-help" ${this.to_en && !this.#show_help ? 'hidden' : ''}>
+                <b>${word_help}</b>${sentence_help ? `: <i>${sentence_help}</i>` : ''}
+            </span>
             <span class="text-span" id="clue-easy-${this.#el_exercise_control.id}-${this.#index_listen_and_write}">${origin}</span></br></br>
             
             <span> choose the correct answer:</br>
@@ -264,8 +271,8 @@ class PracticeWords {
             this.micOn(e.target);
         });
 
-        const quiz = document.getElementById(`quiz_${this.to_en}`);
 
+        const quiz = document.getElementById(`quiz_${this.to_en}`);
         quiz.addEventListener('click', (e) => {
             if (e.target.name !== `answer_${this.to_en}`) return;
 
@@ -283,6 +290,7 @@ class PracticeWords {
             }
 
             this.buildResults();
+            this.updateProgress();
         });
     }
 
@@ -295,7 +303,11 @@ class PracticeWords {
     }
 
     nextSentence(){
-        this.#editor_symbol.clearEditor(); 
+        if (this.isCompleted()) {
+            return;
+        }
+
+        this.#editor_symbol.clearEditor();
         this.genExercisesListenAndWrite();
     }
 
@@ -305,14 +317,23 @@ class PracticeWords {
 
     load_exercises(){
         const level_words = words_get_level(this.#menu_level);
-        if (this.#menu_parts_of_speech == "pronouns"){
+
+        if (this.#menu_parts_of_speech == "pronouns") {
             this.#exercises_listen_and_write = getRandomMix(words_pronouns, false);
-        }else{
-            this.#exercises_listen_and_write = getRandomMix(level_words[`${this.#menu_parts_of_speech}`], false);
+        } else {
+            this.#exercises_listen_and_write = getRandomMix(
+                level_words[`${this.#menu_parts_of_speech}`], false
+            );
         }
+
         this.#results = Array(this.#exercises_listen_and_write.length).fill(0);
         this.#index_listen_and_write = -1;
+
         this.buildResults();
+
+        if (this.#editor_symbol) {
+            this.updateProgress();
+        }
     }
 
     createMenuWords(){
@@ -333,6 +354,13 @@ class PracticeWords {
             <option value="prepositions">prepositions</option>
             <option value="pronouns">pronouns</option>
         </select>
+        ${this.to_en ? `
+            <label>
+                <input type="checkbox" id="show_help_${this.to_en}"
+                    ${this.#show_help ? 'checked' : ''}>
+                Show word and example
+            </label>
+        ` : ''}
         <hr><br>
         `);
 
@@ -354,6 +382,24 @@ class PracticeWords {
             this.nextSentence();
             
         });
+
+        if (this.to_en) {
+            const checkbox = this.#el_menu_words.querySelector(
+                `#show_help_${this.to_en}`
+            );
+
+            checkbox.addEventListener('change', (e) => {
+                this.#show_help = e.target.checked;
+
+                const help = this.#el_exercise_control.querySelector(
+                    '.word-help'
+                );
+
+                if (help) {
+                    help.hidden = !this.#show_help;
+                }
+            });
+        }
     }
 
     buildResults(){
@@ -413,6 +459,39 @@ class PracticeWords {
             html += `<tr>${cells}</tr>`;
         }
         this.#el_pixel.innerHTML = html;
+    }
+
+    isCompleted() {
+        return this.#results.every(score => score > 0);
+    }
+
+    getNextExerciseIndex() {
+        const total = this.#exercises_listen_and_write.length;
+
+        if (total === 0 || this.isCompleted()) {
+            return -1;
+        }
+
+        let index = this.#index_listen_and_write;
+
+        for (let i = 0; i < total; i++) {
+            index = (index + 1) % total;
+
+            if (this.#results[index] <= 0) {
+                return index;
+            }
+        }
+
+        return -1;
+    }
+
+    updateProgress() {
+        const completed = this.#results.filter(score => score > 0).length;
+
+        this.#editor_symbol.setProgress(
+            completed,
+            this.#exercises_listen_and_write.length
+        );
     }
 }
 

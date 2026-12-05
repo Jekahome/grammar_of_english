@@ -12,6 +12,7 @@ class Practice {
     #answer = '';
     recognition_timer = null;
     #completed = new Set();
+    #statisticsCallback = null;
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[], editor_symbol}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -20,7 +21,7 @@ class Practice {
         this.#editor_voice = new EditorVoice({callback: (result, id) => this.recognition(result, id)});
 
         this.#editor_symbol = editor_symbol;
-        this.#editor_symbol.createListenAndWrite(el_listen_and_write);
+        this.#editor_symbol.createListenAndWrite(this.#el_listen_and_write);
 
         this.#editor_symbol.attachCallback((result) => {
             this.checkProgress(result);
@@ -164,6 +165,7 @@ class Practice {
             this.#completed.size,
             this.#exercises_listen_and_write.length
         );
+        this.#statisticsCallback?.();
     }
 
     isCompleted() {
@@ -190,5 +192,22 @@ class Practice {
         }
 
         return -1;
+    }
+
+    attachStatistics(callback) {
+        this.#statisticsCallback = callback;
+    }
+
+    getStatistics() {
+        const total = this.#exercises_listen_and_write.length;
+        const completed = this.#completed.size;
+
+        return {
+            total,
+            completed,
+            percent: total > 0
+                ? Math.floor(completed / total * 100)
+                : 0
+        };
     }
 }
