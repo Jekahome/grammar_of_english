@@ -86,7 +86,7 @@ class Practice {
                 <input type="checkbox"
                     class="word-puzzle-checkbox"
                     ${this.#show_word_puzzle ? 'checked' : ''}>
-                Word puzzle
+                Use puzzle
             </label><br><br>
             <span class="icon play-btn-${this.#el_exercise_control.id}">⏯️ listen </span></br></br>
             <span class="icon help-btn-${this.#el_exercise_control.id}">🔎 help</span> (${example[1]})

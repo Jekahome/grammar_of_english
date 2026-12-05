@@ -51,6 +51,8 @@
 
 Таким образом, `borne` и `born` — это две формы V3 одного глагола, но с разным употреблением.
 
+---
+
 <br>
 <h2>Exercise: listen and write: Past Simple ↔ Present Simple</h2>
 <div id="control_general_irregular_verbs_short"></div>

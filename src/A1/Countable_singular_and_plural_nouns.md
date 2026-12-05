@@ -266,6 +266,12 @@
 * That's an interesting piece of information. – Это интересный факт.
 * Here is the latest news. – Вот последние новости.
 
+
+<h2>Exercise: listen and write</h2>
+<div id="control"></div>
+<div id="listen_and_write"></div>
+
+
 <details>
 <summary>Примеры:</summary>
 
@@ -464,9 +470,7 @@ I bought a new iron. — Я купил новый утюг.
 ```
 </details>
 
-<h2>Exercise: listen and write</h2>
-<div id="control"></div>
-<div id="listen_and_write"></div>
+
 
 <script>
 
