@@ -609,7 +609,7 @@ Connected speech: Распознать в речи сочетание слов:
 
 ---
 
-<h2>Practice statistics</h2>
+<h2>Your progress</h2>
 <div id="practice_statistics"></div>
 
 

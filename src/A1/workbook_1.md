@@ -1,5 +1,5 @@
 # Workbook 1
-*Смысл Workbook: научиться создавать предложения с начальной грамматикой, пользуясь минимальным набором подходящих слов.*
+*Цель Workbook — научиться создавать предложения с изученной ранее грамматикой, пользуясь минимальным набором подходящих слов.*
  
 > Грамматика:
 > * Глагол "to be" в форме инфинитива настоящего времени (Present Infinitive)
@@ -43,7 +43,10 @@
 > [!TIP]
 > Pronoun + verb + to be + (adjective / prepositional phrase / noun / adverb)
 >
-> *I        + want + to be + happy*
+> * *I + want + to be + happy*
+> * *He + wants + to be + at home*
+> * *She + wants + to be + a teacher*
+> * *I + need + to be + there*
 
 > [!EXAMPLE]
 > * I want to be happy (adjective) - Я хочу быть счастливым.
@@ -183,75 +186,130 @@
 
 ---
 
+<h2>Your progress</h2>
+<div id="practice_statistics"></div>
+
+
 <script>
 
 function validateSection1(input) {
   // Pronoun + verb + to be + (adjective / prepositional phrase / noun / adverb)
     if (!window.nlp) return;
+
     const doc = nlp(input);
     let result = [];
 
-    const pattern = '#Pronoun #Verb to be (#Adjective|#Noun|#Adverb|#Preposition #Noun|#Preposition #Pronoun)';
-    const check = doc.match(pattern).found;
-    if (!pattern) {
+    const prefix = "#Pronoun (don't|doesn't|do not|does not)? #Verb to be";
+
+    const patterns = [
+        `${prefix} #Adjective`,
+        `${prefix} #Determiner? #Noun`,
+        `${prefix} #Adverb`,
+        `${prefix} #Preposition #Determiner? #Noun`,
+        `${prefix} #Preposition #Pronoun`,
+        `${prefix} #Ordinal`,
+        `${prefix} (first|last)`
+    ];
+
+    const check = patterns.some(pattern => doc.match(pattern).found);
+
+    if (!check) {
         result.push({
-          err: true,
-          msg: "The sentence is not grammatical"
+            err: true,
+            msg: "The sentence is not grammatical"
         });
     }
+
     return result;
 }
 
 function validateSection2(input) {
   // Pronoun + verb + object pronoun + to be + (adjective / prepositional phrase / noun / adverb)
     if (!window.nlp) return;
+
     const doc = nlp(input);
     let result = [];
 
-    const pattern = '#Pronoun #Verb (#Object|#Pronoun) to be (#Adjective|#Adverb|#Noun|#Preposition .)';
-    const check = doc.match(pattern).found;
- 
+    const prefix = "#Pronoun (don't|doesn't|do not|does not)? #Verb";
+
+    const patterns = [
+        `${prefix} (me|you|him|her|it|us|them) to be #Adjective`,
+        `${prefix} (me|you|him|her|it|us|them) to be #Determiner? #Noun`,
+        `${prefix} (me|you|him|her|it|us|them) to be #Adverb`,
+        `${prefix} (me|you|him|her|it|us|them) to be #Preposition #Determiner? #Noun`,
+        `${prefix} (me|you|him|her|it|us|them) to be #Preposition #Pronoun`
+    ];
+
+    const check = patterns.some(pattern => doc.match(pattern).found);
+
     if (!check) {
         result.push({
-          err: true,
-          msg: "The sentence is not grammatical"
+            err: true,
+            msg: "The sentence is not grammatical"
         });
     }
+
     return result;
 }
 function validateSection3(input) {
   // This/That/These/Those + is/are + (adjective / prepositional phrase / noun / adverb)
     if (!window.nlp) return;
+
     const doc = nlp(input);
     let result = [];
 
-    const pattern = '#Demonstrative #Copula (#Adjective|#Noun|#Adverb|#Preposition .)';
-    const check = doc.match(pattern).found;
- 
+    const patterns = [
+        '(this|that|these|those) (is|are) #Adjective',
+        '(this|that|these|those) (is|are) #Determiner? #Noun',
+        '(this|that|these|those) (is|are) #Adverb',
+        '(this|that|these|those) (is|are) #Preposition #Determiner? #Noun',
+        '(this|that|these|those) (is|are) #Preposition #Pronoun'
+    ];
+
+    const check = patterns.some(pattern => doc.match(pattern).found);
+
     if (!check) {
         result.push({
-          err: true,
-          msg: "The sentence is not grammatical"
+            err: true,
+            msg: "The sentence is not grammatical"
         });
     }
+
     return result;
 }
 function validateSection4(input) {
   // This/That/These/Those + is/are + to be + (adjective / prepositional phrase / noun / adverb)
   // This/That/These/Those + is/are + noun + to be + (adjective / prepositional phrase / adverb)
     if (!window.nlp) return;
+
     const doc = nlp(input);
     let result = [];
 
-    const pattern = '#Demonstrative #Copula #Noun? to be (#Adjective|#Adverb|#Noun|#Preposition .)';
-    const check = doc.match(pattern).found;
- 
+    const patterns = [
+        // Without a noun before "to be"
+        '(this|that|these|those) (is|are) to be #Adjective',
+        '(this|that|these|those) (is|are) to be #Determiner? #Noun',
+        '(this|that|these|those) (is|are) to be #Adverb',
+        '(this|that|these|those) (is|are) to be #Preposition #Determiner? #Noun',
+        '(this|that|these|those) (is|are) to be #Preposition #Pronoun',
+
+        // With a noun before "to be"
+        '(this|that|these|those) (is|are) #Determiner? #Noun to be #Adjective',
+        '(this|that|these|those) (is|are) #Determiner? #Noun to be #Determiner? #Noun',
+        '(this|that|these|those) (is|are) #Determiner? #Noun to be #Adverb',
+        '(this|that|these|those) (is|are) #Determiner? #Noun to be #Preposition #Determiner? #Noun',
+        '(this|that|these|those) (is|are) #Determiner? #Noun to be #Preposition #Pronoun'
+    ];
+
+    const check = patterns.some(pattern => doc.match(pattern).found);
+
     if (!check) {
         result.push({
-          err: true,
-          msg: "The sentence is not grammatical"
+            err: true,
+            msg: "The sentence is not grammatical"
         });
     }
+
     return result;
 }
 
@@ -408,6 +466,8 @@ const exercises_medium_making_a_sentence_4 = [
 
 let g_practice2_1 = null;
 let g_practice2_2 = null;
+let g_practice2_3 = null;
+let g_practice2_4 = null;
 let editor_voice = null;
 document.addEventListener('DOMContentLoaded', async () => {
   try {
@@ -430,14 +490,14 @@ document.addEventListener('DOMContentLoaded', async () => {
       const input = document.getElementById('make_input_3');
       const result = document.getElementById('make_result_3');
       const data = getRandomMix(exercises_medium_making_a_sentence_3);
-      const practice2 = new Practice2({el_control: control, el_input: input, el_result: result, parts_of_sentences: data, user_rules_callback: validateSection3});
+      g_practice2_3 = new Practice2({el_control: control, el_input: input, el_result: result, parts_of_sentences: data, user_rules_callback: validateSection3});
     }
     {
       const control = document.getElementById('make_control_4');
       const input = document.getElementById('make_input_4');
       const result = document.getElementById('make_result_4');
       const data = getRandomMix(exercises_medium_making_a_sentence_4);
-      const practice2 = new Practice2({el_control: control, el_input: input, el_result: result, parts_of_sentences: data, user_rules_callback: validateSection4});
+      g_practice2_4 = new Practice2({el_control: control, el_input: input, el_result: result, parts_of_sentences: data, user_rules_callback: validateSection4});
     }
 
     editor_voice = new EditorVoice({});
@@ -448,6 +508,18 @@ document.addEventListener('DOMContentLoaded', async () => {
             editor_voice.speak(word);
         });
     });
+
+
+    const statistics = new PracticeStatistics(
+        document.getElementById('practice_statistics'),
+        [
+            ["Section 1", g_practice2_1],
+            ["Section 2", g_practice2_2],
+            ["Section 3", g_practice2_3],
+            ["Section 4", g_practice2_4]
+        ]
+    );
+
   } catch (error) {
     console.error("Error build:", error);
   }

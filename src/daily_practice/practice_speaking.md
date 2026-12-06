@@ -320,7 +320,22 @@
 | **family**    | Have you got any brothers or sisters?<br>Do you have any brothers or sisters? | I have one brother.<br>I've got two sisters.<br>I have a brother and a sister.<br>I have two children.<br>I have three kids.<br>I'm an only child.                                                                                                                      |
 | **languages** | What languages do you speak?                                                  | I speak English.<br>I speak English and Spanish.<br>I can speak Spanish.<br>My native language is Russian.<br>My first language is English.<br>I'm learning French.                                                                                                     |
 
+```
+How are you?
 
+Fine, thank you And you?
+I'm fine, thanks
+Just great
+Not bad
+
+How's it going?
+
+Good. How's it going with you?
+
+What's up?
+
+Not mutch
+```
 
 <script>
 let g_practice = null;
