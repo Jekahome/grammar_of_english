@@ -290,177 +290,7 @@ That young man is wearing brown trousers.
 > * слова с окончанием *-mb* (*comb, tomb, thumb, bomb, lamb*) произносится без звука "b"
 >    * *comb* - произносится как "kowm"
 
-
-<details>
-<summary><b>Английский Язык Сразу: (искажения произношения)</b></summary>
-
-[Английский Язык Сразу](https://www.youtube.com/watch?v=gR_lKGH7BxA)
-
-```
-Eng Декодирование разговорного (тут 70 основных шаблонов слитной речи) 
-Все основные сокращения, нужные чтобы научится слышать и распознавать настоящую английскую речь (фильмы, клипы, ток-шоу, разговоры людей)  
  
-
-1
-Whatcha gonna do?
-What are you going to do?
-
-2
-I’ve gotta go.
-I’ve got to go.
-
-3
-Dontcha know?
-Don’t you know?
-
-4
-I wanna go home.
-I want to go home.
-
-5
-Tell ’em to wait.
-Tell them to wait.
-
-6
-How ya doing?
-How are you doing?
-
-7
-Gotcha! Just a coupla minutes.
-Got you! Just a couple of minutes.
-
-8
-Whatcha doing?
-What are you doing?
-
-9
-Do I hafta?
-Do I have to?
-
-10
-D’ya wanna come?
-Do you want to come?
-
-11
-Didja see that? Didja get it?
-Did you see that? Did you get it?
-
-
-12
-Where’dja go? You coulda told me.
-Where did you go? You could have told me.
-
-13
-How’dja know? How’dja do that?
-How did you know? How did you do that?
-
-14
-Whadja say? Whadja do?
-What did you say? What did you do?
-
-15
-D’ya know? Couldja help me?
-Do you know? Could you help me?
-
-16
-Wouldja mind? I don’t wanna do it.
-Would you mind? I don’t want to do it.
-
-17
-Wanna come? It’s going to be okay.
-Want to come? It’s gonna be okay.
-
-18
-I hafta go. I’m supposedta be there.
-I have to go. I’m supposed to be there.
-
-19
-Don’tcha wanna come? Gimme a second.
-Don’t you want to come? Give me a second.
-
-20
-Lookit that! Why’dja do that?
-Look at that! Why did you do that?
-
-21
-Couldja say that again?
-Could you say that again?
-
-22
-Wouldja like some coffee?
-Would you like some coffee?
-
-23
-Cantcha see? You’ve gotta see this.
-Can’t you see? You’ve got to see this.
-
-24
-Gimme a hand. I’m outta here.
-Give me a hand. I’m out of here.
-
-25
-Where ya going? I dunno.
-Where are you going? I don’t know.
-
-26
-Tell ’im to call. He hasta work.
-Tell him to call. He has to work.
-
-27
-Lemme see. I usedta live here.
-Let me see. I used to live here.
-
-28
-Gimme a minute. Ask ’er about it.
-Give me a minute. Ask her about it.
-
-29
-Didja eat yet? I’ll getcha one.
-Did you eat yet? I’ll get you one.
-
-30
-What’s yer name? You musta forgotten.
-What’s your name? You must have forgotten.
-
-
-31
-I dunno whatcha mean. It’s kinda hard.
-I don’t know what you mean. It’s kind of hard.
-
-32
-See ya later. Talk to ya soon.
-See you later. Talk to you soon.
-
-33
-How d’ya feel? I need a cuppa coffee.
-How do you feel? I need a cup of coffee.
-
-34
-Lemme know. I’ll meetcha there.
-Let me know. I’ll meet you there.
-
-35
-I shoulda called. I shoulda toldja.
-I should have called. I should have told you.
-
-36
-Lemme try. That’s a lotta money.
-Let me try. That’s a lot of money.
-
-37
-When didja get here? Where’s yer phone?
-When did you get here? Where’s your phone?
-
-38
-Who’dja talk to? I betcha he knows.
-Who did you talk to? I bet you he knows.
-
-39
-I woulda gone. Whaddaya mean?
-I would have gone. What do you mean?
-```
-
-</details>
 
 <br>
 <details>
@@ -810,13 +640,13 @@ Future in the Past
 <details>
 <summary>Задачи</summary>
 
-* отдельная практика по искажениям языка `going to -> gonna` 
+* отдельная практика по Connected speech `going to -> gonna` 
   * и отдельная практика по lexical chunks это частотные шаблоны из которых носители строят предложения т.е. готовые кусочки к которым подставляется что-то из контекста но шаблон обший остается, так не надо думать над каждым словом с упором на грамматику. Возможно в простых примерах по грамматике уже есть среди них частотные lexical chunks
 
 * [ ] **1** Workbook
   * создать активную практику. После listen, нужна активная практика - говорить, повторяя за диктором. Начать можно в первых уроках с активного формирования в мыслях предложений и написания перевода, на английских элементарных примерах по данной грамматике и произносить в слух за диктором, в следующих уроках уже учитывать пройденную грамматику. **В конце концов, эта активная практика должна привести к закрытию тем для уровня A1... т.е. шаг за шагом мы должны свободно рассуждать на заданные темы (семья, хобби ...)**
   * Workbook 2
-  * Workbook 3 учитывая пойденные времена по примеру книги "Кратчайший путь к устной речи на английском языке Литвинов П.П." стр. 88/151 (факт, процесс, результат) * время (настоящее, прошлое, будущее)
+  * Workbook 3 учитывая пойденные времена по примеру книги "Кратчайший путь к устной речи на английском языке Литвинов П.П." стр. 88/151 (факт, процесс, результат) * время (настоящее, прошлое, будущее) Из одного предложения создать 16
 
     ```
     I prepare for the exam. - Я готовлюсь к экзамену.
@@ -841,42 +671,33 @@ Future in the Past
   * ....
 
 
-* [ ] **2.** Темы уровня 
+* [ ] **2.** Topics (Темы уровня)
   * задействовать [темы](A1/List_of_topics_for_speaking_and_writing_practice.html) для разговора после овладения A1. Добавить практику для их отработки.
   * LLM создаст текст, а TTS озвучит и whisper создаст субтитры
   * нет практики задавать вопросы
 
 * [ ] **3** listen
-  * формат аудио opus не воспроизводится в мобильном браузере ios (нужно mp3)
-  * править текст субтитров
+  * для сложных тем можно применить практику поиска ошибки в звучании. Ошибка в примере создается специально, для того чтобы пользователь более тчательно вслушивался в примеры и вычленял части.  
   * найти на youtube [1](https://www.youtube.com/results?search_query=Adaptive+Level+0+AudioBooks), [2](https://www.youtube.com/playlist?list=PLsABmu-DQz-6WxP9pGjR9-SsiFJpwMRpE), [3](https://www.youtube.com/@englishconversation4703/videos) адаптивные аудио
   * для закрепления восприятия на слух 
-    * Quiz задать вопрос (голосом) на знание сюжета прослушанного контента. 
+    * Quiz задать вопрос (голосом) на знание сюжета прослушанного контента, обсуждение. 
     * перефразировать услышанное. (тоже LLM)
-    * желательно сразу писать за диктором т.е. письмо под диктовку
   * где найти видео (мультики, сказки для детей) по субтитрам что бы понять к какому уровню его применять для практики?
       * https://www.eslfast.com/
       * https://www.esl-lab.com/basic-english/
       * https://2sub-tv.space/
       * https://www.youtube.com/watch?v=MeSRtUNuIo0&list=PLzVm1SmjPKc_OnC56MbILOmdXvGV_3kE9&index=1
   * нужно ли показывать используемую грамматику в прослушиваемой книге?
-  * добавить возможность вводить ответ голосом (т.е. суфлер, повторять за диктором)?
+
 
 * [ ] **4.** ежедневный собеседник (напоминатор)
   * создать скрипт бот, сервер на локальной машине, переодически навязывается с вопросами и напоминаниями сделать работу (записать планы на день, как прошел день, отрабатывает нужную тему), проговаривает набор слов определенной темы (погода, еда, дом, хобби...)
 
-
-* [ ] Читать на русском и переводить голосом на английский (зачем?)
-
-* [ ] Нет применения! слов из набора примеров для Урока audio/A1/lesson_17.md. (Для выравнивания статистики использования слов) 
  
 * [ ] Слова
-  * [ ] на каждое английское слово в A2-C2 создать мини историю, где это слово используется часто, идеально - оно или его смысл, и есть тема истории! Тогда легче запомнится за счет контекста.
+  * [ ] Нет применения! слов из набора примеров для Урока audio/A1/lesson_17.md. (Для выравнивания статистики использования слов) 
   * [ ] учить глаголы можно через круг слова, когда у слова есть другие часто используемые вместе с ним в предложении слова. 
-  * [ ] можно ли создать субтитры и озвучить любой интересный фильм для A1 только словами уровня?.
   * [ ] книга "Кратчайший путь к устной речи на английском языке Литвинов П.П. стр. 77" Озвучить слова и научиться их переводить прослушивая их
-    * [ ] первые 77 страниц дается базовая грамматика
-  * [ ] предложения лучше группировать по теме и подобию, а не в разброс. (I have a lot of …  I have a lot of … I have a lot of …)
 
 
 * [ ] Найти место **использования** языка т.е. где идет практика применения
