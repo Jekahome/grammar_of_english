@@ -1082,7 +1082,7 @@ ffmpeg -f concat -safe 0 -i list.txt -c copy output.mp3
 ```
 $ ffmpeg -f pulse -i default -ac 2 -ar 44100 output.flac
 
-$ ffmpeg -f pulse -i default -ac 2 -ar 48000 -c:a libopus -b:a 160k -vbr on output.opus
+$ ffmpeg -f pulse -i alsa_output.pci-0000_05_00.6.analog-stereo.monitor -ac 2 -ar 48000 -c:a libopus -b:a 160k -vbr on output.opus
 
 # все доступные источники звука (запустите прослушивание, чтобы найти источник для захвата звука. Пометка RUNNING и есть наш источник)
 $ pactl list short sources

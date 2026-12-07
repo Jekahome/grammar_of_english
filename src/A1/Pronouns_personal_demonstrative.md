@@ -1504,7 +1504,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_nominative_case = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_nominative_case'), 
                 el_exercise_control: document.getElementById('control_nominative_case'), 
-                exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_nominative_case),
+                exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_nominative_case, false),
                 editor_symbol: editor_symbol
             });
             g_practice_nominative_case.genExercisesListenAndWrite(); 
@@ -1514,7 +1514,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_oblique_case = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_oblique_case'), 
                 el_exercise_control: document.getElementById('control_oblique_case'), 
-                exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_oblique_case),
+                exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_oblique_case, false),
                 editor_symbol: editor_symbol
             });
             g_practice_oblique_case.genExercisesListenAndWrite();    
@@ -1538,7 +1538,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_demonstrative_pronouns = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_demonstrative_pronouns'), 
                 el_exercise_control: document.getElementById('control_demonstrative_pronouns'), 
-                exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_demonstrative_pronouns),
+                exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_demonstrative_pronouns, false),
                 editor_symbol: editor_symbol
             });
             g_practice_demonstrative_pronouns.genExercisesListenAndWrite();    
@@ -1558,7 +1558,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 el_picture: document.getElementById('practice3_picture_nominative_case'),
                 el_control: document.getElementById('practice3_control_nominative_case'), 
                 el_result: document.getElementById('practice3_result_nominative_case'), 
-                data: getRandomMix(exercises_practice3_nominative_case),
+                data: getRandomMix(exercises_practice3_nominative_case, false),
                 user_rules_callback: validateObliqueCase
             });
         }
@@ -1568,7 +1568,7 @@ document.addEventListener('DOMContentLoaded', async () => {
                 el_picture: document.getElementById('practice3_picture_demonstrative_pronouns'),
                 el_control: document.getElementById('practice3_control_demonstrative_pronouns'), 
                 el_result: document.getElementById('practice3_result_demonstrative_pronouns'), 
-                data: getRandomMix(exercises_practice3_demonstrative_pronouns),
+                data: getRandomMix(exercises_practice3_demonstrative_pronouns, false),
                 user_rules_callback: validateDemonstrativePronouns
             });
         }
