@@ -43,16 +43,16 @@
 > [!TIP]
 > Pronoun + verb + to be + (adjective / prepositional phrase / noun / adverb)
 >
-> * *I + want + to be + happy*
+> * *I **+** want **+** to be **+** happy*
 > * *He + wants + to be + at home*
 > * *She + wants + to be + a teacher*
 > * *I + need + to be + there*
 
 > [!EXAMPLE]
-> * I want to be happy (adjective) - Я хочу быть счастливым.
-> * He wants to be at home (prepositional phrase) - Он хочет быть дома.
-> * She wants to be a student (noun) - Она хочет стать студенткой.
-> * We want to be here (adverb) - Мы хотим быть здесь.
+> * I want to be happy (adjective) — Я хочу быть счастливым.
+> * He wants to be at home (prepositional phrase) — Он хочет быть дома.
+> * She wants to be a student (noun) — Она хочет стать студенткой.
+> * We want to be here (adverb) — Мы хотим быть здесь.
 
 <h2>Exercise: Making a sentence</h2>
 <div id="make_control_1"></div>
@@ -77,8 +77,8 @@
 > *I      + want + them           + to be  + happy.*
 
 > [!EXAMPLE]
-> * I want them to be happy. — Я хочу, чтобы они были счастливы.
-> * They want me to be happy. — Они хотят, чтобы я был счастлив.
+> * I want them to be happy (adjective) — Я хочу, чтобы они были счастливы.
+> * They want me to be happy (adjective) — Они хотят, чтобы я был счастлив.
 > * He wants me to be at home (prepositional phrase) — Он хочет, чтобы я был дома.
 > * She wants them to be students (noun) — Она хочет, чтобы они были студентами. 
 > * We want him to be here (adverb) — Мы хотим, чтобы он был здесь.
@@ -197,6 +197,8 @@ function validateSection1(input) {
     if (!window.nlp) return;
 
     const doc = nlp(input);
+    doc.contractions().expand();
+
     let result = [];
 
     const prefix = "#Pronoun (don't|doesn't|do not|does not)? #Verb to be";
@@ -228,6 +230,8 @@ function validateSection2(input) {
     if (!window.nlp) return;
 
     const doc = nlp(input);
+    doc.contractions().expand();
+
     let result = [];
 
     const prefix = "#Pronoun (don't|doesn't|do not|does not)? #Verb";
@@ -256,6 +260,8 @@ function validateSection3(input) {
     if (!window.nlp) return;
 
     const doc = nlp(input);
+    doc.contractions().expand();
+
     let result = [];
 
     const patterns = [
@@ -283,6 +289,8 @@ function validateSection4(input) {
     if (!window.nlp) return;
 
     const doc = nlp(input);
+    doc.contractions().expand();
+
     let result = [];
 
     const patterns = [
