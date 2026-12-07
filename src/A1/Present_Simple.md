@@ -1,7 +1,7 @@
 # The Present Simple Tense
 **Настоящее простое время**
 
-Про факт, регулярное действие или периодически повторяющиеся события.
+Про факт, регулярное действие или периодически повторяющиеся события, состояния, предпочтения, знания, чувства и другие обстоятельства.
 
 Слова-маркеры:
 
@@ -23,26 +23,240 @@ To be:
 * He/She/It - is
 * We/You/They - are
 
-Существует четыре формы глагола:
+### Когда используется Present Simple
+
+
+1. Habits and routines — привычки и регулярные действия
+
+- I get up at seven every morning. — Я встаю в семь каждое утро.
+- She drinks coffee every day. — Она пьёт кофе каждый день.
+- He walks to work. — Он ходит на работу пешком.
+- We go shopping on Saturdays. — Мы ходим за покупками по субботам.
+- They usually have dinner at home. — Они обычно ужинают дома.
+
+2. Facts and general truths — факты и общеизвестные истины
+
+- The Earth goes around the Sun. — Земля вращается вокруг Солнца.
+- Birds have wings. — У птиц есть крылья.
+- Water freezes at zero degrees Celsius. — Вода замерзает при нуле градусов Цельсия.
+- Cats eat meat. — Кошки едят мясо.
+- The sun rises in the east. — Солнце восходит на востоке.
+
+3. Permanent or long-term situations — постоянные или длительные обстоятельства
+
+- I live in Spain. — Я живу в Испании.
+- She works in a bank. — Она работает в банке.
+- He speaks three languages. — Он говорит на трёх языках.
+- They study English. — Они изучают английский.
+- My parents live near the sea. — Мои родители живут рядом с морем.
+
+4. Feelings, preferences and opinions — чувства, предпочтения и мнения
+
+- I like chocolate. — Я люблю шоколад.
+- She loves animals. — Она любит животных.
+- He hates cold weather. — Он ненавидит холодную погоду.
+- We prefer tea. — Мы предпочитаем чай.
+- I think you are right. — Я думаю, что ты прав.
+
+5. States — состояния
+
+- I know the answer. — Я знаю ответ.
+- I understand you. — Я понимаю тебя.
+- She needs help. — Ей нужна помощь.
+- He has a car. — У него есть машина.
+- I want some water. — Я хочу воды.
+- I remember your name. — Я помню твоё имя.
+
+6. Timetables and schedules — расписания и графики
+
+- The train leaves at nine. — Поезд отправляется в девять.
+- The shop opens at eight. — Магазин открывается в восемь.
+- The film starts at seven. — Фильм начинается в семь.
+- Our lesson finishes at twelve. — Наш урок заканчивается в двенадцать.
+- The bus arrives at six tomorrow morning. — Автобус прибывает завтра утром в шесть.
+
+
+
+### Формы глагола
+
+В английском языке у большинства смысловых глаголов выделяют пять основных грамматических форм.
+
+Для Present Simple используются первые две формы: `V1` и `Third Person Singular`.
+
+| Form                      | Regular verb | Irregular verb |
+| ------------------------- | ------------ | -------------- |
+| Base Form (V1)            | work         | go             |
+| Third Person Singular     | works        | goes           |
+| Past Simple (V2)          | worked       | went           |
+| Past Participle (V3)      | worked       | gone           |
+| Present Participle (-ing) | working      | going          |
+
+
+ 
 
 * **Base Form (Базовая форма) / Infinitive without 'to'**
 * Present Participle  — это когда ing-овое окончание
 * Past Simple Form (V2) — это когда окончание +ed
 * Past Participle (V3) — это когда окончание +ed
 
-| Base Form (V1) | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
-| :------------- | :----------------------------------- | :--------------- | :------------------- | :----------------------------- |
-| **be** (**am**/**are**)    | **is** (для he/she/it)                   | was/were         | been                 | being |
-| **do**             | **does**                                 | did              | done                 | doing |
-| **go**             | **goes**                                 | went             | gone                 | going |
-| **can**            | **can**                                  | could            | (been able to)       | (being able to) |
-| **get**            | **gets**                                 | got              | got/gotten           | getting |
-| **make**           | **makes**                                | made             | made                 | making |
-| **have**           | **has**                                  | had              | had                  | having |
+| Base Form (V1)           | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
+| :-------------           | :------------------------  | :--------------- | :------------------- | :----------------------------- |
+| **be** (**am**/**are**)  | **is** (для he/she/it)     | was/were         | been                 | being |
+| **do**                   | **does**                   | did              | done                 | doing |
+| **go**                   | **goes**                   | went             | gone                 | going |
+| **can**                  | **can**                    | could            | -                    | -     |
+| **get**                  | **gets**                   | got              | got/gotten           | getting |
+| **make**                 | **makes**                  | made             | made                 | making |
+| **have**                 | **has**                    | had              | had                  | having |
 ...
 
 
-## Утверждение
+### Образование окончаний -s, -es, -ies
+
+Окончание `-s` добавляется к большинству глаголов:
+ 
+| V1    | Third Person Singular |
+| ----- | --------------------- |
+| work  | works                 |
+| read  | reads                 |
+| sleep | sleeps                |
+
+
+Окончание `-es` обычно добавляется к глаголам, заканчивающимся на `-s`, `-ss`, `-sh`, `-ch`, `-x`, `-z`:
+
+| V1    | Third Person Singular |
+| ----- | --------------------- |
+| pass  | passes                |
+| kiss  | kisses                |
+| wash  | washes                |
+| brush | brushes               |
+
+Окончание `-y`. Если перед `-y` стоит согласная, заменяем `-y` на `-ies`. Если гласная — просто добавляем `-s`:
+
+| Consonant + y   | Vowel + y      |
+| --------------- | -------------- |
+| study → studies | play → plays   |
+| try → tries     | stay → stays   |
+| fly → flies     | buy → buys     |
+| cry → cries     | enjoy → enjoys |
+| carry → carries | pay → pays     |
+
+
+Особые формы:
+
+| V1   | Third Person Singular |
+| ---- | --------------------- |
+| have | has                   |
+| do   | does                  |
+| go   | goes                  |
+| be   | is                    |
+
+
+Произношение окончаний:
+
+| Звук | Примеры                         |
+| ---- | ------------------------------- |
+| /s/  | works, likes, stops, sits       |
+| /z/  | reads, plays, lives, runs       |
+| /ɪz/ | watches, washes, teaches, fixes |
+
+Но:
+- does — /dʌz/
+- says — /sez/
+- has — /hæz/
+
+
+
+### 3rd Person Singular
+
+Третье лицо — это не только местоимения `he`, `she`, `it`.
+
+- My brother **works**.
+- Anna **studies**.
+- The dog **sleeps**.
+- This machine **makes** coffee.
+- My phone **works** well.
+- The children **play**.
+- My parents **live** here.
+
+<h2>Exercise: listen and write (Third person singular)</h2>
+<div id="control_third_person_singular"></div>
+<div id="listen_and_write_third_person_singular"></div>
+
+### Три грамматические модели Present Simple
+
+
+**Model 1 — Ordinary verbs**. Используем вспомогательные глаголы do / does.
+
+**+** She works.
+
+**−** She doesn't work.
+
+**?** Does she work?
+
+
+
+**Model 2 — To be**. Не используем do / does.
+
+**+** She is happy.
+
+**−** She isn't happy.
+
+**?** Is she happy?
+
+
+
+**Model 3 — Modal verb can**. Не используем do / does. Не добавляем -s.
+
+**+** She can swim.
+
+**−** She can't swim.
+
+**?** Can she swim?
+
+
+
+Общая сравнительная таблица:
+
+| Statement      | Negative                | Question             |
+| -------------- | ----------------------- | -------------------- |
+| She works.     | She doesn't work.       | Does she work?       |
+| She has a car. | She doesn't have a car. | Does she have a car? |
+| She does yoga. | She doesn't do yoga.    | Does she do yoga?    |
+| She is tired.  | She isn't tired.        | Is she tired?        |
+| She can swim.  | She can't swim.         | Can she swim?        |
+
+
+### Глагол have
+
+
+В современном английском необходимо освоить две распространённые модели.
+
+| Have                    | Have got              |
+| ----------------------- | --------------------- |
+| I have a car.           | I've got a car.       |
+| She has a car.          | She's got a car.      |
+| Do you have a car?      | Have you got a car?   |
+| Does she have a car?    | Has she got a car?    |
+| I don't have a car.     | I haven't got a car.  |
+| She doesn't have a car. | She hasn't got a car. |
+
+
+`Have got` используется преимущественно для обозначения обладания, отношений, характеристик и некоторых состояний.
+
+При этом конструкции, обозначающие действия, используют обычный `have`:
+
+- I have breakfast at eight.
+- Do you have breakfast at home?
+- She doesn't have lunch at work.
+- He has a shower every morning.
+
+
+
+
+
+
+## Statement (утверждение)
 Актив:
 
 > [!TIP]
@@ -81,15 +295,17 @@ To be:
 Пассив:
 
 > [!TIP]
-> **I am + V3 (+ed)**
->
-> **He**/**She**/**It is + V3 (+ed)**
->
-> **You**/**We**/**They are + V3 (+ed)**
+> **Subject + am/is/are + V3**
+  
+- English is spoken in many countries.
+- This bread is made here.
+- The rooms are cleaned every day.
+- The shop is closed every Sunday.
+- These cars are made in Germany.
+- The flowers are watered every morning.
 
-* *The house is built — Дом построен.*
 
-## Вопрос
+## Question (вопрос)
 
 Актив:
 
@@ -144,15 +360,15 @@ To be:
 Пассив:
 
 > [!TIP]
-> **I am + V3 (+ed)**
->
-> **He**/**She**/**It is + V3** (+ed)
->
-> **You**/**We**/**They are + V3** (+ed)
+> **Am/Is/Are + Subject + V3?**
 
 * *Is the house sold? — Этот дом продан?*
 
-## Отрицание
+<h2>Exercise: listen and write (Yes/No questions)</h2>
+<div id="control_questions"></div>
+<div id="listen_and_write_questions"></div>
+
+## Negative (отрицание)
 
 Актив:
 
@@ -194,13 +410,14 @@ To be:
 Пассив:
 
 > [!TIP]
-> **I am not (amn't/ain't) + V3 (+ed)**
->
-> **He**/**She**/**It is not(isn't) + V3** (+ed)
->
-> **You**/**We**/**They are not(aren't) + V3** (+ed)
-
+> **Subject + am/is/are + not + V3**
+  
 * *The flowers are not watered - Цветы не поливают.*
+
+
+<h2>Exercise: listen and write (Negative sentences)</h2>
+<div id="control_negative_sentences"></div>
+<div id="listen_and_write_negative_sentences"></div>
 
 ## Наречия частоты в Present Simple
 Наречия частоты используются для того, чтобы показать, как часто происходит действие. В Present Simple эти наречия особенно важны для описания привычек, регулярных или повторяющихся действий.
@@ -213,31 +430,29 @@ To be:
 | Usually   | обычно    | 90%     |
 | Often     | часто     | 70%     |
 | Sometimes | иногда    | 50%     |
+| Occasionally | время от времени | 30% |
 | Rarely    | редко     | 20%     |
 | Seldom    | редко     | 10%     |
+| Hardly ever     | почти никогда   | 5%      |
 | Never     | никогда   | 0%      |
 
 #### Порядок слов с наречиями частоты:
 Наречия частоты ставятся перед основным глаголом, но после глагола "to be".
 
-Примеры:
-
-* *I **always** drink coffee in the morning.*
-* *He is **never** late.*
-
-Примеры с наречиями частоты:
-* *She **always** brushes her teeth before bed.*
-* *We **usually** go to the park on Sundays.*
-* *He **often** visits his grandparents.*
-* *They **sometimes** watch movies together.*
-* *She **rarely** eats out.*
-* *I **never** smoke.*
+| Statement           | Question                | Negative                   |
+| ------------------- | ----------------------- | -------------------------- |
+| He **often** cooks.     | Does he **often** cook?     | He doesn't **often** cook.     |
+| She **usually** drives. | Does she **usually** drive? | She doesn't *usually* drive. |
+| You are **often** late. | Are you **often** late?     | You aren't **often** late.     |
+| He is **always** busy.  | Is he **always** busy?      | He isn't **always** busy.      |
 
 **Можно ли ставить наречие частоты в начале или конце предложения?**
 
-Да, такие наречия, как sometimes и usually, могут стоять в начале предложения для усиления.
-
-Пример: ***Sometimes** I go for a walk in the evening. — Иногда я гуляю по вечерам.* (Но обычно это характерно для разговорного стиля.)
+Да, такие наречия, как sometimes и usually, могут стоять в начале предложения для усиления:
+* ***Sometimes** I go for a walk in the evening. — Иногда я гуляю по вечерам.* (Но обычно это характерно для разговорного стиля.)
+* *Sometimes I walk to work.*
+* *Usually I have breakfast at home.*
+* *I go for a walk sometimes.*
 
 **Частотные фразы (например, once a week, twice a month):**
 
@@ -245,412 +460,582 @@ To be:
 Пример: *I go to the gym **twice a week**. — Я хожу в спортзал дважды в неделю.*
 
 
-<details>
-<summary>Примеры:</summary>
+Never уже содержит отрицательное значение, поэтому дополнительно в `not` не нуждается:
+* *I never smoke.*
+* *She never cooks.*
+* *He is never late.*
 
-```
-I have a blue color. — У меня есть синий цвет.
-Do you have a wife? — У тебя есть жена?
-He does not have a son. — У него нет сына.
+<h2>Exercise: listen and write (Adverbs of frequency)</h2>
+<div id="control_adverbs_of_frequency"></div>
+<div id="listen_and_write_adverbs_of_frequency"></div>
 
-I do my work. — Я делаю свою работу.
-Do you do this test? — Ты делаешь этот тест?
-She does not do the test. — Она не делает тест.
+## Stative Verbs — глаголы состояния
 
-I say your name. — Я говорю твое имя.
-Do you say "hello"? — Ты говоришь "привет"?
-He does not say that. — Он не говорит этого.
+Некоторые глаголы описывают не действие, а состояние, знание, чувство, отношение или обладание. В таких значениях они обычно употребляются в Simple, а не Continuous, даже если речь идёт о настоящем моменте.
 
-We go to town. — Мы едем в город.
-Do you go to the park? — Вы ходите в парк?
-She does not go to the hospital. — Она не ходит в больницу.
 
-I get a letter. — Я получаю письмо.
-Do you get good marks? — Ты получаешь хорошие оценки?
-He does not get the paper. — Он не получает газету.
+| Category               | Verbs                               |
+| ---------------------- | ----------------------------------- |
+| Знания и мышление      | know, understand, remember, believe |
+| Чувства и предпочтения | like, love, hate, prefer            |
+| Желания и потребности  | want, need, wish                    |
+| Обладание              | have, own, belong                   |
+| Восприятие             | see, hear, smell, taste             |
+| Мнение                 | think, agree, mean                  |
 
-They make a movie. — Они снимают фильм.
-Do you make a picture? — Ты рисуешь картину?
-She does not make a test. — Она не делает тест.
+Примеры:
 
-I know this doctor. — Я знаю этого врача.
-Do you know my brother? — Ты знаешь моего брата?
-He does not know the player. — Он не знает этого игрока.
+| Incorrect                | Correct            |
+| ------------------------ | ------------------ |
+| I am knowing the answer. | I know the answer. |
+| She is wanting coffee.   | She wants coffee.  |
+| I am understanding you.  | I understand you.  |
+| He is having a car.      | He has a car.      |
+| I am liking this book.   | I like this book.  |
+| I am needing help.       | I need help.       |
 
-We think about summer. — Мы думаем о лете.
-Do you think about your daughter? — Ты думаешь о своей дочери?
-She does not think about the film. — Она не думает о фильме.
+При этом некоторые глаголы могут обозначать и состояние, и действие в зависимости от значения:
 
-I see a tree. — Я вижу дерево.
-Do you see the window? — Ты видишь окно?
-He does not see the board. — Он не видит доску.
+| Present Simple         | Present Continuous            |
+| ---------------------- | ----------------------------- |
+| I have a car.          | I'm having breakfast.         |
+| I think you are right. | I'm thinking about my future. |
+| I see a bird.          | I'm seeing my doctor today.   |
+| The soup tastes good.  | I'm tasting the soup.         |
 
-You take a phone. — Ты берешь телефон.
-Do you take the paper? — Вы берете газету?
-She does not take the letter. — Она не берет письмо.
+--- 
 
-They come home. — Они приходят домой.
-Do you come to the hospital? — Вы приходите в больницу?
-He does not come to the park. — Он не приходит в парк.
 
-I find my phone. — Я нахожу свой телефон.
-Do you find the road? — Ты находишь дорогу?
-She does not find the test. — Она не находит тест.
 
-We give a present. — Мы дарим подарок.
-Do you give her a letter? — Ты даешь ей письмо?
-He does not give money. — Он не дает деньги.
+<h2>Exercise: listen and write (Daily routines)</h2>
+<div id="control_daily_routines"></div>
+<div id="listen_and_write_daily_routines"></div>
 
-I tell a story. — Я рассказываю историю.
-Do you tell him about the test? — Ты рассказываешь ему о тесте?
-She does not tell stories. — Она не рассказывает истории.
-
-They feel the summer. — Они чувствуют лето.
-Do you feel the sun? — Ты чувствуешь солнце?
-He does not feel well. — Он плохо себя чувствует.
-
-We leave the town. — Мы уезжаем из города.
-Do you leave the park? — Вы уходите из парка?
-She does not leave the hospital. — Она не уходит из больницы.
-
-I put the book on the board. — Я кладу книгу на доску.
-Do you put the plant on the floor? — Ты ставишь растение на пол?
-He does not put the picture on the wall. — Он не вешает картину на стену.
-
-The film begins at 5 o'clock. — Фильм начинается в 5 часов.
-Does the summer begin in June? — Лето начинается в июне?
-The test does not begin now. — Тест не начинается сейчас.
-
-You show me your photo. — Ты показываешь мне свое фото.
-Do you show him the picture? — Ты показываешь ему картину?
-She does not show her hair. — Она не показывает свои волосы.
-
-I hear a baby. — Я слышу ребенка.
-Do you hear the player? — Ты слышишь игрока?
-He does not hear the phone. — Он не слышит телефон.
  
-I have a red bag. — У меня есть красная сумка.
-Do you have a daughter? — У тебя есть дочь?
-He does not have a husband. — У него нет мужа.
 
-I do my project. — Я делаю свой проект.
-Do you do sports? — Ты занимаешься спортом?
-She does not do the dishes. — Она не моет посуду.
+<h2>Exercise: listen and write (States and preferences)</h2>
+<div id="control_states_and_preferences"></div>
+<div id="listen_and_write_states_and_preferences"></div>
 
-I say the answer. — Я говорю ответ.
-Do you say "thank you"? — Ты говоришь "спасибо"?
-He does not say my name. — Он не говорит мое имя.
+<h2>Exercise: listen and write (Facts and situations)</h2>
+<div id="control_facts_and_situations"></div>
+<div id="listen_and_write_facts_and_situations"></div>
 
-We go to the road. — Мы идем к дороге.
-Do you go to the cinema? — Вы ходите в кино?
-She does not go to work. — Она не ходит на работу.
 
-I get a present. — Я получаю подарок.
-Do you get good marks? — Ты получаешь хорошие оценки?
-He does not get the message. — Он не получает сообщение.
+<h2>Exercise: listen and write (Timetables)</h2>
+<div id="control_timetables"></div>
+<div id="listen_and_write_timetables"></div>
 
-They make a cake. — Они делают торт.
-Do you make a sandwich? — Ты делаешь бутерброд?
-She does not make a mistake. — Она не делает ошибку.
 
-I know this town. — Я знаю этот город.
-Do you know the way? — Ты знаешь дорогу?
-He does not know the answer. — Он не знает ответ.
+<h2>Exercise: listen and write (Dialogues)</h2>
+<div id="control_dialogues"></div>
+<div id="listen_and_write_dialogues"></div>
 
-We think about the future. — Мы думаем о будущем.
-Do you think about your work? — Ты думаешь о своей работе?
-She does not think about it. — Она не думает об этом.
 
-I see a bird. — Я вижу птицу.
-Do you see the house? — Ты видишь дом?
-He does not see the car. — Он не видит машину.
+<h2>Exercise: listen and write (All)</h2>
+<div id="control_all"></div>
+<div id="listen_and_write_all"></div>
 
-You take a pen. — Ты берешь ручку.
-Do you take the bus? — Ты едешь на автобусе?
-She does not take sugar. — Она не берет сахар.
 
-They come to the party. — Они приходят на вечеринку.
-Do you come from London? — Ты из Лондона?
-He does not come to school. — Он не приходит в школу.
+---
 
-I find my keys. — Я нахожу свои ключи.
-Do you find the time? — Ты находишь время?
-She does not find her book. — Она не находит свою книгу.
-
-We give help. — Мы оказываем помощь.
-Do you give help? — Ты помогаешь?
-He does not give presents. — Он не дарит подарки.
-
-I tell a joke. — Я рассказываю шутку.
-Do you tell stories? — Ты рассказываешь истории?
-She does not tell secrets. — Она не выдает секреты.
-
-They feel happy. — Они чувствуют себя счастливыми.
-Do you feel cold? — Тебе холодно?
-He does not feel sad. — Он не чувствует грусть.
-
-We leave the house. — Мы уходим из дома.
-Do you leave work early? — Ты уходишь с работы рано?
-She does not leave her room. — Она не выходит из своей комнаты.
-
-I put the cup on the table. — Я ставлю чашку на стол.
-Do you put milk in your tea? — Ты кладешь молоко в чай?
-He does not put his clothes away. — Он не убирает свою одежду.
-
-The lesson begins at nine. — Урок начинается в девять.
-Does the game begin now? — Игра начинается сейчас?
-The film does not begin late. — Фильм не начинается поздно.
-
-You show your passport. — Ты показываешь свой паспорт.
-Do you show him the way? — Ты показываешь ему дорогу?
-She does not show her feelings. — Она не показывает свои чувства.
-
-I hear music. — Я слышу музыку.
-Do you hear the birds? — Ты слышишь птиц?
-He does not hear the question. — Он не слышит вопрос.
-
-I fall down often. – Я часто падаю.
-The ball falls fast. – Мяч падает быстро.
-My friend does not fall here. – Мой друг не падает здесь.
-```
-</details>
-
-<h2>Exercise: listen and write</h2>
-<div id="control"></div>
-<div id="listen_and_write"></div>
+<h2>Your progress</h2>
+<div id="practice_statistics"></div> 
 
 <script>
 
-const exercises_easy_listen_and_write = [
-    ["I have a blue color.", "У меня есть синий цвет."],
-    ["Do you have a wife?", "У тебя есть жена?"],
-    ["He does not have a son.", "У него нет сына."],
-    ["I do my work.", "Я делаю свою работу."],
-    ["Do you do this test?", "Ты делаешь этот тест?"],
-    ["She does not do the test.", "Она не делает тест."],
-    ["I say your name.", "Я говорю твое имя."],
-    ["Do you say \"hello\"?", "Ты говоришь \"привет\"?"],
-    ["He does not say that.", "Он не говорит этого."],
-    ["We go to town.", "Мы едем в город."],
-    ["Do you go to the park?", "Вы ходите в парк?"],
-    ["She does not go to the hospital.", "Она не ходит в больницу."],
-    ["I get a letter.", "Я получаю письмо."],
-    ["Do you get good marks?", "Ты получаешь хорошие оценки?"],
-    ["He does not get the paper.", "Он не получает газету."],
-    ["They make a movie.", "Они снимают фильм."],
-    ["Do you make a picture?", "Ты рисуешь картину?"],
-    ["She does not make a test.", "Она не делает тест."],
-    ["I know this doctor.", "Я знаю этого врача."],
-    ["Do you know my brother?", "Ты знаешь моего брата?"],
-    ["He does not know the player.", "Он не знает этого игрока."],
-    ["We think about summer.", "Мы думаем о лете."],
-    ["Do you think about your daughter?", "Ты думаешь о своей дочери?"],
-    ["She does not think about the film.", "Она не думает о фильме."],
-    ["I see a tree.", "Я вижу дерево."],
-    ["Do you see the window?", "Ты видишь окно?"],
-    ["He does not see the board.", "Он не видит доску."],
-    ["You take a phone.", "Ты берешь телефон."],
-    ["Do you take the paper?", "Вы берете газету?"],
-    ["She does not take the letter.", "Она не берет письмо."],
-    ["They come home.", "Они приходят домой."],
-    ["Do you come to the hospital?", "Вы приходите в больницу?"],
-    ["He does not come to the park.", "Он не приходит в парк."],
-    ["I find my phone.", "Я нахожу свой телефон."],
-    ["Do you find the road?", "Ты находишь дорогу?"],
-    ["She does not find the test.", "Она не находит тест."],
-    ["We give a present.", "Мы дарим подарок."],
-    ["Do you give her a letter?", "Ты даешь ей письмо?"],
-    ["He does not give money.", "Он не дает деньги."],
-    ["I tell a story.", "Я рассказываю историю."],
-    ["Do you tell him about the test?", "Ты рассказываешь ему о тесте?"],
-    ["She does not tell stories.", "Она не рассказывает истории."],
-    ["They feel the summer.", "Они чувствуют лето."],
-    ["Do you feel the sun?", "Ты чувствуешь солнце?"],
-    ["He does not feel well.", "Он плохо себя чувствует."],
-    ["We leave the town.", "Мы уезжаем из города."],
-    ["Do you leave the park?", "Вы уходите из парка?"],
-    ["She does not leave the hospital.", "Она не уходит из больницы."],
-    ["I put the book on the board.", "Я кладу книгу на доску."],
-    ["Do you put the plant on the floor?", "Ты ставишь растение на пол?"],
-    ["He does not put the picture on the wall.", "Он не вешает картину на стену."],
-    ["The film begins at 5 o'clock.", "Фильм начинается в 5 часов."],
-    ["Does the summer begin in June?", "Лето начинается в июне?"],
-    ["The test does not begin now.", "Тест не начинается сейчас."],
-    ["You show me your photo.", "Ты показываешь мне свое фото."],
-    ["Do you show him the picture?", "Ты показываешь ему картину?"],
-    ["She does not show her hair.", "Она не показывает свои волосы."],
-    ["I hear a baby.", "Я слышу ребенка."],
-    ["Do you hear the player?", "Ты слышишь игрока?"],
-    ["He does not hear the phone.", "Он не слышит телефон."],
-    ["I have a red bag.", "У меня есть красная сумка."],
-    ["Do you have a daughter?", "У тебя есть дочь?"],
-    ["He does not have a husband.", "У него нет мужа."],
-    ["I do my project.", "Я делаю свой проект."],
-    ["Do you do sports?", "Ты занимаешься спортом?"],
-    ["She does not do the dishes.", "Она не моет посуду."],
-    ["I say the answer.", "Я говорю ответ."],
-    ["Do you say \"thank you\"?", "Ты говоришь \"спасибо\"?"],
-    ["He does not say my name.", "Он не говорит мое имя."],
-    ["We go to the road.", "Мы идем к дороге."],
-    ["Do you go to the cinema?", "Вы ходите в кино?"],
-    ["She does not go to work.", "Она не ходит на работу."],
-    ["I get a present.", "Я получаю подарок."],
-    ["Do you get good marks?", "Ты получаешь хорошие оценки?"],
-    ["He does not get the message.", "Он не получает сообщение."],
-    ["They make a cake.", "Они делают торт."],
-    ["Do you make a sandwich?", "Ты делаешь бутерброд?"],
-    ["She does not make a mistake.", "Она не делает ошибку."],
-    ["I know this town.", "Я знаю этот город."],
-    ["Do you know the way?", "Ты знаешь дорогу?"],
-    ["He does not know the answer.", "Он не знает ответ."],
-    ["We think about the future.", "Мы думаем о будущем."],
-    ["Do you think about your work?", "Ты думаешь о своей работе?"],
-    ["She does not think about it.", "Она не думает об этом."],
-    ["I see a bird.", "Я вижу птицу."],
-    ["Do you see the house?", "Ты видишь дом?"],
-    ["He does not see the car.", "Он не видит машину."],
-    ["You take a pen.", "Ты берешь ручку."],
-    ["Do you take the bus?", "Ты едешь на автобусе?"],
-    ["She does not take sugar.", "Она не берет сахар."],
-    ["They come to the party.", "Они приходят на вечеринку."],
-    ["Do you come from London?", "Ты из Лондона?"],
-    ["He does not come to school.", "Он не приходит в школу."],
-    ["I find my keys.", "Я нахожу свои ключи."],
-    ["Do you find the time?", "Ты находишь время?"],
-    ["She does not find her book.", "Она не находит свою книгу."],
-    ["We give help.", "Мы оказываем помощь."],
-    ["Do you give help?", "Ты помогаешь?"],
-    ["He does not give presents.", "Он не дарит подарки."],
-    ["I tell a joke.", "Я рассказываю шутку."],
-    ["Do you tell stories?", "Ты рассказываешь истории?"],
-    ["She does not tell secrets.", "Она не выдает секреты."],
-    ["They feel happy.", "Они чувствуют себя счастливыми."],
-    ["Do you feel cold?", "Тебе холодно?"],
-    ["He does not feel sad.", "Он не чувствует грусть."],
-    ["We leave the house.", "Мы уходим из дома."],
-    ["Do you leave work early?", "Ты уходишь с работы рано?"],
-    ["She does not leave her room.", "Она не выходит из своей комнаты."],
-    ["I put the cup on the table.", "Я ставлю чашку на стол."],
-    ["Do you put milk in your tea?", "Ты кладешь молоко в чай?"],
-    ["He does not put his clothes away.", "Он не убирает свою одежду."],
-    ["The lesson begins at nine.", "Урок начинается в девять."],
-    ["Does the game begin now?", "Игра начинается сейчас?"],
-    ["The film does not begin late.", "Фильм не начинается поздно."],
-    ["You show your passport.", "Ты показываешь свой паспорт."],
-    ["Do you show him the way?", "Ты показываешь ему дорогу?"],
-    ["She does not show her feelings.", "Она не показывает свои чувства."],
-    ["I hear music.", "Я слышу музыку."],
-    ["Do you hear the birds?", "Ты слышишь птиц?"],
-    ["He does not hear the question.", "Он не слышит вопрос."],
-    ["I fall down often.", "Я часто падаю."],
-    ["The ball falls fast.", "Мяч падает быстро."],
-    ["My friend does not fall here.", "Мой друг не падает здесь."],
-    ["I run to the station every morning.", "Я бегу на станцию каждое утро."],
-    ["Do you run in the park?", "Ты бегаешь в парке?"],
-    ["He does not run in the evening.", "Он не бегает вечером."],
-    ["I write the answer on the page.", "Я пишу ответ на странице."],
-    ["Do you write notes in April?", "Ты пишешь заметки в апреле?"],
-    ["She does not write songs.", "Она не пишет песни."],
-    ["We sit on the chair.", "Мы сидим на стуле."],
-    ["Do you sit on the bed?", "Ты сидишь на кровати?"],
-    ["He does not sit in the museum.", "Он не сидит в музее."],
-    ["I meet my sister at the bank.", "Я встречаю свою сестру в банке."],
-    ["Do you meet friends in November?", "Ты встречаешь друзей в ноябре?"],
-    ["She does not meet her teacher.", "Она не встречает своего учителя."],
-    ["He pays dollars in the store.", "Он платит доллары в магазине."],
-    ["Do you pay for the sport?", "Ты платишь за спорт?"],
-    ["She does not pay for the cup.", "Она не платит за чашку."],
-    ["We learn English language.", "Мы учим английский язык."],
-    ["Do you learn new words?", "Ты учишь новые слова?"],
-    ["He does not learn the song.", "Он не учит песню."],
-    ["I understand the example.", "Я понимаю пример."],
-    ["Do you understand the question?", "Ты понимаешь вопрос?"],
-    ["She does not understand the note.", "Она не понимает заметку."],
-    ["He speaks this language.", "Он говорит на этом языке."],
-    ["Do you speak about animals?", "Ты говоришь о животных?"],
-    ["She does not speak on the radio.", "Она не говорит по радио."],
-    ["I read the page.", "Я читаю страницу."],
-    ["Do you read books in the evening?", "Ты читаешь книги вечером?"],
-    ["He does not read the note.", "Он не читает записку."],
-    ["She buys a glass in the store.", "Она покупает стакан в магазине."],
-    ["Do you buy fish in April?", "Ты покупаешь рыбу в апреле?"],
-    ["He does not buy a ball.", "Он не покупает мяч."],
-    ["I send the letter to the bank.", "Я отправляю письмо в банк."],
-    ["Do you send notes to your sister?", "Ты отправляешь заметки своей сестре?"],
-    ["She does not send the box.", "Она не отправляет коробку."],
-    ["He drives to the station.", "Он едет на машине на станцию."],
-    ["Do you drive to the museum?", "Ты едешь в музей?"],
-    ["She does not drive in November.", "Она не водит машину в ноябре."],
-    ["She wears a sport t-shirt.", "Она носит спортивную футболку."],
-    ["Do you wear glasses?", "Ты носишь очки?"],
-    ["He does not wear a hat in April.", "Он не носит шляпу в апреле."],
-    ["We eat fish in the evening.", "Мы едим рыбу вечером."],
-    ["Do you eat animals?", "Ты ешь животных?"],
-    ["She does not eat from this glass.", "Она не ест из этого стакана."],
-    ["He teaches English language.", "Он преподает английский язык."],
-    ["Do you teach your dog?", "Ты учишь свою собаку?"],
-    ["She does not teach sport.", "Она не преподает спорт."],
-    ["I catch the ball.", "Я ловлю мяч."],
-    ["Do you catch fish in the river?", "Ты ловишь рыбу в реке?"],
-    ["He does not catch the animal.", "Он не ловит животное."],
-    ["She draws the sun.", "Она рисует солнце."],
-    ["Do you draw on the page?", "Ты рисуешь на странице?"],
-    ["He does not draw chairs.", "Он не рисует стулья."],
-    ["We choose the answer.", "Мы выбираем ответ."],
-    ["Do you choose the song?", "Ты выбираешь песню?"],
-    ["She does not choose the subject.", "Она не выбирает предмет."],
-    ["They fight in the sport.", "Они дерутся в спорте."],
-    ["Do you fight with your sister?", "Ты дерешься со своей сестрой?"],
-    ["He does not fight with the dog.", "Он не дерется с собакой."],
-    ["I forget the words.", "Я забываю слова."],
-    ["Do you forget the examples?", "Ты забываешь примеры?"],
-    ["She does not forget the song.", "Она не забывает песню."],
-    ["He flies to another bank.", "Он летает в другой банк."],
-    ["Do you fly in November?", "Ты летаешь в ноябре?"],
-    ["She does not fly to the river.", "Она не летает к реке."],
-    ["She sings a song on the radio.", "Она поет песню по радио."],
-    ["Do you sing in the evening?", "Ты поешь вечером?"],
-    ["He does not sing about animals.", "Он не поет о животных."],
-    ["We sleep in the bed.", "Мы спим в кровати."],
-    ["Do you sleep at the station?", "Ты спишь на станции?"],
-    ["She does not sleep in the chair.", "Она не спит в кресле."],
-    ["He drinks from the glass.", "Он пьет из стакана."],
-    ["Do you drink in the museum?", "Ты пьешь в музее?"],
-    ["She does not drink from the cup.", "Она не пьет из чашки."],
-    ["I ride a bike to the river.", "Я еду на велосипеде к реке."],
-    ["Do you ride in the sport?", "Ты катаешься в спорте?"],
-    ["He does not ride in April.", "Он не катается в апреле."],
-    ["She wakes at the station.", "Она просыпается на станции."],
-    ["Do you wake in the evening?", "Ты просыпаешься вечером?"],
-    ["He does not wake his sister.", "Он не будит свою сестру."],
-    ["We swim in the river.", "Мы плаваем в реке."],
-    ["Do you swim in November?", "Ты плаваешь в ноябре?"],
-    ["She does not swim with the dog.", "Она не плавает с собакой."]
+  
+const exercises_present_simple_routines = [
+    ["I wake up at seven every morning.", "Я просыпаюсь в семь каждое утро."],
+    ["I get up as soon as I wake up.", "Я встаю, как только просыпаюсь."],
+    ["I make my bed before breakfast.", "Я заправляю кровать перед завтраком."],
+    ["I brush my teeth twice a day.", "Я чищу зубы два раза в день."],
+    ["I take a shower in the morning.", "Я принимаю душ утром."],
+    ["I put milk in my coffee.", "Я добавляю молоко в кофе."],
+    ["I eat eggs for breakfast.", "Я ем яйца на завтрак."],
+    ["I leave home at eight.", "Я выхожу из дома в восемь."],
+    ["I take the bus to work.", "Я езжу на работу на автобусе."],
+    ["I read the news on the bus.", "Я читаю новости в автобусе."],
+    ["We start work at nine.", "Мы начинаем работать в девять."],
+    ["We have lunch together.", "Мы обедаем вместе."],
+    ["I meet my friends after work.", "Я встречаюсь с друзьями после работы."],
+    ["I buy food on my way home.", "Я покупаю продукты по дороге домой."],
+    ["I come home at six.", "Я прихожу домой в шесть."],
+    ["We cook dinner together.", "Мы готовим ужин вместе."],
+    ["I do the dishes after dinner.", "Я мою посуду после ужина."],
+    ["I watch TV in the evening.", "Я смотрю телевизор вечером."],
+    ["I write in my diary before bed.", "Я пишу в дневнике перед сном."],
+    ["I go to bed at eleven.", "Я ложусь спать в одиннадцать."],
+    ["I sleep eight hours a night.", "Я сплю восемь часов за ночь."],
+    ["We clean the house on Saturdays.", "Мы убираем дом по субботам."],
+    ["We go shopping at the weekend.", "Мы ходим за покупками на выходных."],
+    ["I run in the park before work.", "Я бегаю в парке перед работой."],
+    ["I swim after work on Fridays.", "Я плаваю после работы по пятницам."],
+    ["I ride my bike to school.", "Я езжу в школу на велосипеде."],
+    ["I study English after dinner.", "Я изучаю английский после ужина."],
+    ["I learn five new words a day.", "Я учу пять новых слов в день."],
+    ["I write new words in my notebook.", "Я записываю новые слова в тетрадь."],
+    ["We play football on Sundays.", "Мы играем в футбол по воскресеньям."],
+    ["I call my parents every evening.", "Я звоню родителям каждый вечер."],
+    ["We spend Sunday at home.", "Мы проводим воскресенье дома."]
 ];
 
-let g_practice = null;
-   
+const exercises_present_simple_third_person = [
+    ["My brother works in a shop.", "Мой брат работает в магазине."],
+    ["My sister lives near the sea.", "Моя сестра живёт рядом с морем."],
+    ["Anna gets up at six.", "Анна встаёт в шесть."],
+    ["She makes coffee for her husband.", "Она готовит кофе для своего мужа."],
+    ["He drinks tea with milk.", "Он пьёт чай с молоком."],
+    ["My father reads a book before bed.", "Мой отец читает книгу перед сном."],
+    ["My mother cooks dinner every evening.", "Моя мама готовит ужин каждый вечер."],
+    ["Tom takes his daughter to school.", "Том отводит дочь в школу."],
+    ["His daughter goes to school by bus.", "Его дочь ездит в школу на автобусе."],
+    ["She does her homework after school.", "Она делает домашнее задание после школы."],
+    ["My son has lunch at school.", "Мой сын обедает в школе."],
+    ["He washes his hands before lunch.", "Он моет руки перед обедом."],
+    ["She brushes her hair every morning.", "Она расчёсывает волосы каждое утро."],
+    ["My grandmother watches TV after dinner.", "Моя бабушка смотрит телевизор после ужина."],
+    ["My uncle teaches English.", "Мой дядя преподаёт английский."],
+    ["He fixes bikes in his free time.", "Он ремонтирует велосипеды в свободное время."],
+    ["She passes the shop on her way to work.", "Она проходит мимо магазина по дороге на работу."],
+    ["My brother studies at university.", "Мой брат учится в университете."],
+    ["He tries to speak English every day.", "Он старается говорить по-английски каждый день."],
+    ["She carries a small bag to work.", "Она носит на работу маленькую сумку."],
+    ["The baby cries at night.", "Ребёнок плачет по ночам."],
+    ["My aunt flies to London once a month.", "Моя тётя летает в Лондон раз в месяц."],
+    ["He plays tennis with his friends.", "Он играет в теннис с друзьями."],
+    ["She stays at home on Mondays.", "Она остаётся дома по понедельникам."],
+    ["He buys bread on his way home.", "Он покупает хлеб по дороге домой."],
+    ["She pays by card.", "Она платит картой."],
+    ["My sister enjoys her job.", "Моей сестре нравится её работа."],
+    ["He says hello to everyone.", "Он здоровается со всеми."],
+    ["She sends me a message every morning.", "Она отправляет мне сообщение каждое утро."],
+    ["My dad drives to work.", "Мой папа ездит на работу на машине."],
+    ["She wears glasses when she reads.", "Она носит очки, когда читает."],
+    ["He draws pictures of animals.", "Он рисует животных."],
+    ["My son catches the ball with both hands.", "Мой сын ловит мяч обеими руками."],
+    ["She chooses her clothes the night before.", "Она выбирает одежду накануне вечером."],
+    ["He forgets his keys all the time.", "Он постоянно забывает ключи."],
+    ["She sings in the shower.", "Она поёт в душе."],
+    ["My dog sleeps on the sofa.", "Моя собака спит на диване."],
+    ["My cat sits by the window.", "Моя кошка сидит у окна."],
+    ["The bus stops near my house.", "Автобус останавливается рядом с моим домом."],
+    ["My brother and sister work together.", "Мои брат и сестра работают вместе."],
+    ["Our children play in the garden.", "Наши дети играют в саду."]
+];
+
+const exercises_present_simple_negative = [
+    ["I don't drink coffee after dinner.", "Я не пью кофе после ужина."],
+    ["We don't eat meat.", "Мы не едим мясо."],
+    ["They don't live near us.", "Они не живут рядом с нами."],
+    ["I don't work on Sundays.", "Я не работаю по воскресеньям."],
+    ["I don't take sugar in my tea.", "Я не добавляю сахар в чай."],
+    ["We don't buy food online.", "Мы не покупаем продукты через интернет."],
+    ["I don't wear glasses.", "Я не ношу очки."],
+    ["They don't speak Spanish.", "Они не говорят по-испански."],
+    ["I don't watch TV before bed.", "Я не смотрю телевизор перед сном."],
+    ["We don't go out on weekdays.", "Мы не ходим никуда развлекаться по будням."],
+    ["I don't have a car.", "У меня нет машины."],
+    ["We don't do our homework at school.", "Мы не делаем домашнее задание в школе."],
+    ["I don't pay in cash.", "Я не плачу наличными."],
+    ["I don't understand this word.", "Я не понимаю это слово."],
+    ["I don't know his phone number.", "Я не знаю его номер телефона."],
+    ["She doesn't have a brother.", "У неё нет брата."],
+    ["He doesn't do the dishes.", "Он не моет посуду."],
+    ["My sister doesn't go to the gym.", "Моя сестра не ходит в спортзал."],
+    ["He doesn't drive at night.", "Он не водит машину ночью."],
+    ["She doesn't like cold weather.", "Она не любит холодную погоду."],
+    ["My son doesn't eat fish.", "Мой сын не ест рыбу."],
+    ["He doesn't get up early on Saturdays.", "Он не встаёт рано по субботам."],
+    ["She doesn't watch the news.", "Она не смотрит новости."],
+    ["My father doesn't use a computer at work.", "Мой отец не пользуется компьютером на работе."],
+    ["He doesn't play computer games.", "Он не играет в компьютерные игры."],
+    ["She doesn't study on Fridays.", "Она не занимается учёбой по пятницам."],
+    ["He doesn't make coffee at home.", "Он не готовит кофе дома."],
+    ["My brother doesn't read much.", "Мой брат мало читает."],
+    ["She doesn't tell anyone her secrets.", "Она никому не рассказывает свои секреты."],
+    ["He doesn't put his clothes away.", "Он не убирает свою одежду на место."],
+    ["Our dog doesn't sleep outside.", "Наша собака не спит на улице."],
+    ["This phone doesn't work.", "Этот телефон не работает."]
+];
+ 
+const exercises_present_simple_yes_no_questions = [
+    ["Do you live alone?", "Ты живёшь один?"],
+    ["Do you work from home?", "Ты работаешь из дома?"],
+    ["Do you have any brothers or sisters?", "У тебя есть братья или сёстры?"],
+    ["Do you have children?", "У тебя есть дети?"],
+    ["Do you speak English at work?", "Ты говоришь по-английски на работе?"],
+    ["Do you drink coffee in the morning?", "Ты пьёшь кофе утром?"],
+    ["Do you cook every day?", "Ты готовишь каждый день?"],
+    ["Do you take the bus to school?", "Ты ездишь в школу на автобусе?"],
+    ["Do you read before bed?", "Ты читаешь перед сном?"],
+    ["Do you do your homework at home?", "Ты делаешь домашнее задание дома?"],
+    ["Do you listen to music in the car?", "Ты слушаешь музыку в машине?"],
+    ["Do you know this song?", "Ты знаешь эту песню?"],
+    ["Do you understand me?", "Ты понимаешь меня?"],
+    ["Do you need any help?", "Тебе нужна помощь?"],
+    ["Do you feel better today?", "Ты чувствуешь себя лучше сегодня?"],
+    ["Do you see the house across the street?", "Ты видишь дом через дорогу?"],
+    ["Do you hear that noise?", "Ты слышишь этот шум?"],
+    ["Do your parents live near you?", "Твои родители живут рядом с тобой?"],
+    ["Do your friends play tennis?", "Твои друзья играют в теннис?"],
+    ["Does your mother work?", "Твоя мама работает?"],
+    ["Does your brother have a car?", "У твоего брата есть машина?"],
+    ["Does she do the shopping on Saturdays?", "Она ходит за покупками по субботам?"],
+    ["Does he go to bed early?", "Он рано ложится спать?"],
+    ["Does your sister study English?", "Твоя сестра изучает английский?"],
+    ["Does he wear glasses?", "Он носит очки?"],
+    ["Does she teach children?", "Она учит детей?"],
+    ["Does your son play football?", "Твой сын играет в футбол?"],
+    ["Does she ride a bike to work?", "Она ездит на работу на велосипеде?"],
+    ["Does he know your name?", "Он знает твоё имя?"],
+    ["Does this bus go to the station?", "Этот автобус идёт до вокзала?"],
+    ["Does this shop sell bread?", "В этом магазине продают хлеб?"],
+    ["Does this machine make coffee?", "Этот аппарат готовит кофе?"]
+];
+
+const exercises_present_simple_frequency = [
+    ["I always take my phone with me.", "Я всегда беру телефон с собой."],
+    ["She always says thank you.", "Она всегда говорит спасибо."],
+    ["We usually have dinner at home.", "Мы обычно ужинаем дома."],
+    ["He usually gets home before seven.", "Он обычно приходит домой до семи."],
+    ["I often forget people's names.", "Я часто забываю имена людей."],
+    ["My brother often loses his keys.", "Мой брат часто теряет ключи."],
+    ["I usually find my keys in my bag.", "Я обычно нахожу ключи в сумке."],
+    ["She often gives me good advice.", "Она часто даёт мне хорошие советы."],
+    ["We sometimes eat out.", "Мы иногда едим вне дома."],
+    ["Sometimes I walk to work.", "Иногда я хожу на работу пешком."],
+    ["He sometimes shows me his photos.", "Он иногда показывает мне свои фотографии."],
+    ["I rarely go to bed late.", "Я редко ложусь спать поздно."],
+    ["She rarely buys new clothes.", "Она редко покупает новую одежду."],
+    ["I hardly ever eat fast food.", "Я почти никогда не ем фастфуд."],
+    ["We never smoke.", "Мы никогда не курим."],
+    ["He never leaves his phone at home.", "Он никогда не оставляет телефон дома."],
+    ["My sister never drinks alcohol.", "Моя сестра никогда не пьёт алкоголь."],
+    ["I am usually tired after work.", "Я обычно чувствую себя уставшим после работы."],
+    ["He is never late for school.", "Он никогда не опаздывает в школу."],
+    ["They are often busy in the morning.", "Они часто заняты утром."],
+    ["I don't usually eat breakfast.", "Я обычно не завтракаю."],
+    ["She doesn't often go to the cinema.", "Она нечасто ходит в кино."],
+    ["Do you often work at night?", "Ты часто работаешь по ночам?"],
+    ["Does he usually walk to school?", "Он обычно ходит в школу пешком?"],
+    ["Are you often tired in the evening?", "Ты часто устаёшь вечером?"],
+    ["We visit our grandparents once a month.", "Мы навещаем бабушку и дедушку раз в месяц."],
+    ["She goes to the gym three times a week.", "Она ходит в спортзал три раза в неделю."],
+    ["I see my doctor twice a year.", "Я посещаю врача два раза в год."],
+    ["They travel abroad once a year.", "Они ездят за границу раз в год."],
+    ["My brother and I fight from time to time.", "Мы с братом время от времени ссоримся."]
+];
+
+const exercises_present_simple_states_preferences = [
+    ["I like this song.", "Мне нравится эта песня."],
+    ["My daughter loves animals.", "Моя дочь любит животных."],
+    ["He hates getting up early.", "Он ненавидит рано вставать."],
+    ["I prefer tea to coffee.", "Я предпочитаю чай кофе."],
+    ["We want a bigger flat.", "Мы хотим квартиру побольше."],
+    ["She needs a new phone.", "Ей нужен новый телефон."],
+    ["I need some time to think.", "Мне нужно немного времени, чтобы подумать."],
+    ["He wants to learn English.", "Он хочет выучить английский."],
+    ["I know the answer.", "Я знаю ответ."],
+    ["She knows my family.", "Она знает мою семью."],
+    ["I remember your face.", "Я помню твоё лицо."],
+    ["He remembers my birthday.", "Он помнит мой день рождения."],
+    ["I believe you.", "Я верю тебе."],
+    ["I think you are right.", "Я думаю, что ты прав."],
+    ["She thinks the film is funny.", "Она считает фильм смешным."],
+    ["I agree with you.", "Я согласен с тобой."],
+    ["I don't remember his name.", "Я не помню его имени."],
+    ["She doesn't believe me.", "Она мне не верит."],
+    ["I see a bird outside.", "Я вижу птицу на улице."],
+    ["I hear music next door.", "Я слышу музыку у соседей."],
+    ["This soup tastes good.", "Этот суп вкусный."],
+    ["The flowers smell nice.", "Цветы приятно пахнут."],
+    ["I feel cold.", "Мне холодно."],
+    ["She feels happy at home.", "Она чувствует себя счастливой дома."],
+    ["He doesn't feel well today.", "Он сегодня плохо себя чувствует."],
+    ["I have a headache.", "У меня болит голова."],
+    ["My parents have a small house.", "У моих родителей есть небольшой дом."],
+    ["This bag belongs to my sister.", "Эта сумка принадлежит моей сестре."],
+    ["I don't mind the noise.", "Мне не мешает шум."],
+    ["She looks tired today.", "Она сегодня выглядит уставшей."]
+];
+ 
+const exercises_present_simple_facts_and_situations = [
+    ["I live in a small town.", "Я живу в небольшом городе."],
+    ["We live on the second floor.", "Мы живём на втором этаже."],
+    ["My wife works in a hospital.", "Моя жена работает в больнице."],
+    ["My husband works in a bank.", "Мой муж работает в банке."],
+    ["I work with children.", "Я работаю с детьми."],
+    ["My parents live in another city.", "Мои родители живут в другом городе."],
+    ["My friend comes from Italy.", "Мой друг из Италии."],
+    ["She speaks two languages.", "Она говорит на двух языках."],
+    ["We study at the same school.", "Мы учимся в одной школе."],
+    ["He works five days a week.", "Он работает пять дней в неделю."],
+    ["This company makes cars.", "Эта компания производит автомобили."],
+    ["This shop sells fresh fruit.", "В этом магазине продают свежие фрукты."],
+    ["The library has many books.", "В библиотеке много книг."],
+    ["The hotel has a swimming pool.", "В отеле есть бассейн."],
+    ["This room gets a lot of sun.", "В эту комнату попадает много солнечного света."],
+    ["Birds have wings.", "У птиц есть крылья."],
+    ["Fish live in water.", "Рыбы живут в воде."],
+    ["Plants need water to grow.", "Растениям нужна вода, чтобы расти."],
+    ["The sun rises in the east.", "Солнце восходит на востоке."],
+    ["The Earth goes around the Sun.", "Земля вращается вокруг Солнца."],
+    ["Snow falls in winter here.", "Здесь зимой выпадает снег."],
+    ["It gets cold at night.", "Ночью становится холодно."],
+    ["It rains a lot in autumn.", "Осенью часто идут дожди."],
+    ["Water freezes at zero degrees Celsius.", "Вода замерзает при нуле градусов Цельсия."]
+];
+
+const exercises_present_simple_timetables = [
+    ["The shop opens at nine.", "Магазин открывается в девять."],
+    ["The bank closes at five.", "Банк закрывается в пять."],
+    ["The train leaves at eight tomorrow morning.", "Поезд отправляется завтра утром в восемь."],
+    ["The bus arrives at half past six.", "Автобус прибывает в половине седьмого."],
+    ["Our English lesson starts at ten.", "Наш урок английского начинается в десять."],
+    ["School finishes at three.", "Занятия в школе заканчиваются в три."],
+    ["The film begins at seven tonight.", "Фильм начинается сегодня вечером в семь."],
+    ["The plane lands at noon tomorrow.", "Самолёт приземляется завтра в полдень."],
+    ["The next bus comes in ten minutes.", "Следующий автобус приходит через десять минут."],
+    ["The museum doesn't open on Mondays.", "Музей не открывается по понедельникам."],
+    ["The train doesn't stop here.", "Поезд здесь не останавливается."],
+    ["Does the shop close at six?", "Магазин закрывается в шесть?"],
+    ["Does the film start at eight?", "Фильм начинается в восемь?"],
+    ["Does the bus leave at nine?", "Автобус отправляется в девять?"]
+];
+
+const exercises_present_simple_mixed_dialogues = [
+    ["Do you work here? Yes, I do.", "Ты здесь работаешь? Да."],
+    ["Does Anna live here? No, she doesn't.", "Анна здесь живёт? Нет."],
+    ["Do your children like school? Yes, they do.", "Твоим детям нравится школа? Да."],
+    ["Does your brother drive? Yes, he does.", "Твой брат водит машину? Да."],
+    ["Do you drink tea? No, I don't. I drink coffee.", "Ты пьёшь чай? Нет. Я пью кофе."],
+    ["Does she work on Sundays? No, she doesn't. She works on Saturdays.", "Она работает по воскресеньям? Нет. Она работает по субботам."],
+    ["I live near work, but my sister lives far away.", "Я живу рядом с работой, а моя сестра живёт далеко."],
+    ["I get up at seven, but my husband gets up at six.", "Я встаю в семь, а мой муж встаёт в шесть."],
+    ["I like dogs, but my daughter likes cats.", "Я люблю собак, а моя дочь любит кошек."],
+    ["We eat meat, but our son doesn't eat meat.", "Мы едим мясо, а наш сын не ест мясо."],
+    ["My wife drives to work, but I take the bus.", "Моя жена ездит на работу на машине, а я езжу на автобусе."],
+    ["I do the shopping, and my brother does the cooking.", "Я хожу за покупками, а мой брат готовит."],
+    ["He has a bike, but he doesn't have a car.", "У него есть велосипед, но нет машины."],
+    ["She speaks English, but she doesn't speak French.", "Она говорит по-английски, но не говорит по-французски."],
+    ["I work in a shop. I sell clothes.", "Я работаю в магазине. Я продаю одежду."],
+    ["My sister is a teacher. She teaches English.", "Моя сестра — учительница. Она преподаёт английский."],
+    ["My son loves football. He plays every weekend.", "Мой сын любит футбол. Он играет каждые выходные."],
+    ["We have a dog. It sleeps in the kitchen.", "У нас есть собака. Она спит на кухне."],
+    ["I don't cook much. My husband usually cooks dinner.", "Я мало готовлю. Обычно ужин готовит мой муж."],
+    ["We live near the park. We go there every Sunday.", "Мы живём рядом с парком. Мы ходим туда каждое воскресенье."]
+];
+  
+const exercises_present_simple_all = [
+    ...exercises_present_simple_routines,
+    ...exercises_present_simple_third_person,
+    ...exercises_present_simple_negative,
+    ...exercises_present_simple_yes_no_questions,
+    ...exercises_present_simple_frequency,
+    ...exercises_present_simple_states_preferences,
+    ...exercises_present_simple_facts_and_situations,
+    ...exercises_present_simple_timetables,
+    ...exercises_present_simple_mixed_dialogues
+];
+
+
+
+let g_practice_all = null;
+let g_practice_dialogues = null;
+let g_practice_timetables = null;
+let g_practice_facts_and_situations = null;
+let g_practice_states_and_preferences = null;
+let g_practice_adverbs_of_frequency = null;
+let g_practice_questions = null;
+let g_practice_negative_sentences = null;
+let g_practice_third_person_singular = null;
+let g_practice_daily_routines = null;
+
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
  
-        let editor_symbol = new EditorSymbol({callback: checkAnswer});
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerAll});
 
-        g_practice = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write'), 
-            el_exercise_control: document.getElementById('control'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write),   
-            editor_symbol: editor_symbol
-        });
-        g_practice.genExercisesListenAndWrite();
+            g_practice_all = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_all'), 
+                el_exercise_control: document.getElementById('control_all'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_all),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_all.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDialogues});
+
+            g_practice_dialogues = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_dialogues'), 
+                el_exercise_control: document.getElementById('control_dialogues'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_mixed_dialogues, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_dialogues.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerTimetables});
+
+            g_practice_timetables = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_timetables'), 
+                el_exercise_control: document.getElementById('control_timetables'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_timetables, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_timetables.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerFactsAndSituations});
+
+            g_practice_facts_and_situations = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_facts_and_situations'), 
+                el_exercise_control: document.getElementById('control_facts_and_situations'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_facts_and_situations, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_facts_and_situations.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerStatesAndPreferences});
+
+            g_practice_states_and_preferences = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_states_and_preferences'), 
+                el_exercise_control: document.getElementById('control_states_and_preferences'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_states_preferences, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_states_and_preferences.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerAdverbsOfFrequency});
+
+            g_practice_adverbs_of_frequency = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_adverbs_of_frequency'), 
+                el_exercise_control: document.getElementById('control_adverbs_of_frequency'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_frequency, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_adverbs_of_frequency.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerQuestions});
+
+            g_practice_questions = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_questions'), 
+                el_exercise_control: document.getElementById('control_questions'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_yes_no_questions, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_questions.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerNegative});
+
+            g_practice_negative_sentences = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_negative_sentences'), 
+                el_exercise_control: document.getElementById('control_negative_sentences'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_negative, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_negative_sentences.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerThirdPersonSingular});
+
+            g_practice_third_person_singular = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_third_person_singular'), 
+                el_exercise_control: document.getElementById('control_third_person_singular'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_third_person, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_third_person_singular.genExercisesListenAndWrite();    
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDailyRoutines});
+
+            g_practice_daily_routines = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_daily_routines'), 
+                el_exercise_control: document.getElementById('control_daily_routines'), 
+                exercises_listen_and_write: getRandomMix(exercises_present_simple_routines, false),   
+                editor_symbol: editor_symbol
+            });
+            g_practice_daily_routines.genExercisesListenAndWrite();    
+        }
+
+
+
  
+
+        {
+          const statistics = new PracticeStatistics(
+              document.getElementById('practice_statistics'),
+              [
+                ["Daily routines", g_practice_daily_routines],
+                ["Third person singular", g_practice_third_person_singular],
+                ["Negative sentences", g_practice_negative_sentences],
+                ["Yes/No questions", g_practice_questions],
+                ["Adverbs of frequency", g_practice_adverbs_of_frequency],
+                ["States and preferences", g_practice_states_and_preferences],
+                ["Facts and situations", g_practice_facts_and_situations],
+                ["Timetables", g_practice_timetables],
+                ["Mixed practice", g_practice_dialogues]
+              ]
+          );
+        }  
+
     } catch (error) {
         console.error("Error build:", error);
     }
 });
  
-function checkAnswer(value){
+function checkAnswerAll(value){
     value = textNormalize(value);
-    return value==g_practice.getAnswer();
+    return value==g_practice_all.getAnswer();
 }
+function checkAnswerDialogues(value){
+    value = textNormalize(value);
+    return value==g_practice_dialogues.getAnswer();
+}
+function checkAnswerTimetables(value){
+    value = textNormalize(value);
+    return value==g_practice_timetables.getAnswer();
+}
+function checkAnswerFactsAndSituations(value){
+    value = textNormalize(value);
+    return value==g_practice_facts_and_situations.getAnswer();
+}
+function checkAnswerStatesAndPreferences(value){
+    value = textNormalize(value);
+    return value==g_practice_states_and_preferences.getAnswer();
+}
+function checkAnswerAdverbsOfFrequency(value){
+    value = textNormalize(value);
+    return value==g_practice_adverbs_of_frequency.getAnswer();
+}
+function checkAnswerQuestions(value){
+    value = textNormalize(value);
+    return value==g_practice_questions.getAnswer();
+}
+function checkAnswerNegative(value){
+    value = textNormalize(value);
+    return value==g_practice_negative_sentences.getAnswer();
+}
+function checkAnswerThirdPersonSingular(value){
+    value = textNormalize(value);
+    return value==g_practice_third_person_singular.getAnswer();
+}
+function checkAnswerDailyRoutines(value){
+    value = textNormalize(value);
+    return value==g_practice_daily_routines.getAnswer();
+}
+
+
+
+
+
 </script>    
