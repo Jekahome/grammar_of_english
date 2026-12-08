@@ -227,7 +227,7 @@ function showClue(id) {
     }, 5000);
 }
 
-// Перемегивать слова вв педложении
+// Перемешивать слова в педложении
 function shuffleSentence(sentence) {
     const cleanedSentence = sentence
         .replace(/[.,]/g, "")        // Убираем точки и запятые

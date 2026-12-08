@@ -44,7 +44,6 @@
   - [Nouns A1](A1/Nouns_A1.md)
   - [Topics (ознакомительная)](A1/List_of_topics_for_speaking_and_writing_practice.md)
   - [Check words](A1/Check_words.md)
-  - [Kit words A1](A1/Kit_A1.md)
   - [Oxford 3000 (first words for A1)](A1/Oxford_kit_A1.md)   
     - [The Oxford 3000 is the list of the 3000 most important words to learn in English, from A1 to B2 level](https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/American_Oxford_3000.pdf)
     - [A1 words oxford3000-5000](https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000) 
@@ -84,7 +83,6 @@
   - [Альтернативный вопрос (Alternative Question)](A2/Alternative_question.md) 
   - [Обшие сложно-составные и косвенные вопросы, вопросы для расширение информации]() 
   - [Coordinatin conjunctions](A2/Coordinating_conjunctions.md)
-  - [Kit words A2](A2/Kit_A2.md)
 
 - [B 1 (Intermediate)](B1/B1.md)
   - [Future Continuous – для действий, которые будут происходить в определённый момент в будущем.]() 
@@ -108,7 +106,6 @@
   - [Ellipsis and substitution (do so, so do I, neither do I)]()
   - [Phrasal verbs (расширенный список B1)]()
   - [Conjunctive Adverbs](B1/Conjunctive_adverbs.md)
-  - [Kit words B1](B1/Kit_B1.md)
 
 - [B 2 (Upper-Intermediate)](B2/B2.md)
   - [Past Perfect Continuous – для описания длительных действий, которые завершились до другого действия в прошлом.]()
@@ -129,7 +126,7 @@
   - [Уступительные союзы (however, although, despite, in spite of)]()
   - [Discourse markers (on the other hand, in fact, as a matter of fact, etc.)]()
   - [Nominalization and formal style (using nouns instead of verbs for academic writing)]()
-  - [Kit words B2](B2/Kit_B2.md)
+
      
 
 
