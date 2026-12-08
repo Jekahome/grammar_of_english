@@ -159,10 +159,11 @@ class EditorVoice {
 
         EditorVoice.recognizer.onerror = function (event) {
             // event SpeechRecognitionErrorEvent
-            console.error('onerror ',event.error);
             if (event.error == 'no-speech'){
                 EditorVoice.recognizer.stop();
                 EditorVoice.speechStart = false;
+            }else{
+                console.error('onerror ',event.error);
             }
         }.bind(this);
 

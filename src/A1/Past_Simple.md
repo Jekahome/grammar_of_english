@@ -1,6 +1,6 @@
 # The Past Simple Tense
 
-Завершенное прошедшее время и состояния, привычки и обстоятельства в прошлом.
+Прошедшее простое время (Past Simple) используется для описания действий, событий, состояний, привычек и обстоятельств в прошлом.
 
 ### Слова маркеры:
 
@@ -16,6 +16,8 @@
 | for         | for two hours, for three years                            |
 
 Разница `Ago` и `last`:
+* **ago** — указывает, сколько времени прошло с момента действия: two days ago.
+* **last** — указывает на предыдущий период времени: last week.
 
 | Example         | Перевод             |
 | --------------- | ------------------- |
@@ -29,8 +31,8 @@
 
 
 <h3>Exercise: listen and write (Time expressions)</h3>
-<div id="control_timetables"></div>
-<div id="listen_and_write_timetables"></div>
+<div id="control_time_expressions"></div>
+<div id="listen_and_write_time_expressions"></div>
 
 
 to be:
@@ -42,7 +44,7 @@ to do:
 
 * Do/Does - did
 
-### Когда используется Present Simple
+### Когда используется Past Simple
 
 
 1. Completed actions — завершённые действия в прошлом
@@ -83,9 +85,15 @@ to do:
 
 ### Грамматические формулы
 
-Past Simple — это время, где **неправильные глаголы** используются "на полную" как и в Present Perfect.
-* В Past Simple используется вторая форма (V2) неправильного глагола.
-* В Present Perfect используется третья форма (V3).
+Past Simple — это время, где в утвердительных предложениях **неправильные глаголы** используются "на полную" как и в Present Perfect.
+
+В утвердительных предложениях Past Simple используется вторая форма глагола (`V2`).
+
+* Regular Verbs — правильные глаголы образуют `V2` с помощью окончания `-ed` (work → worked).
+* Irregular Verbs — неправильные глаголы имеют особую форму `V2` (go → went, see → saw).
+
+В вопросах и отрицаниях после `did` используется базовая форма глагола (`V1`).
+
 
 | Statement             | Question                 | Negative                    |
 | --------------------- | ------------------------ | --------------------------- |
@@ -99,12 +107,12 @@ Past Simple — это время, где **неправильные глаго�
 
 <br>
 
-| Base Form (V1) | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
+| Base Form (V1) | 3rd Person Singular (Present Simple) | **Past Simple (V2)** | Past Participle (V3) | Present Participle (-ing form) |
 | :------------- | :----------------------------------- | :--------------- | :------------------- | :----------------------------- |
 | be (am/are)    | is (для he/she/it)                   | **was**/**were** | been                 | being |
 | do             | does                                 | **did**          | done                 | doing |
 | go             | goes                                 | **went**         | gone                 | going |
-| can            | can                                  | **could**        | (been able to)       | (being able to) |
+| can            | can                                  | **could**        | -                    | -     |
 | get            | gets                                 | **got**          | got/gotten           | getting |
 | make           | makes                                | **made**         | made                 | making |
 | have           | has                                  | **had**          | had                  | having |
@@ -163,7 +171,7 @@ Past Simple — это время, где **неправильные глаго�
 | hurry → hurried | pray → prayed       |
 
 
-Удвоение последней согласной. У односложных глаголов, заканчивающихся на одну гласную и одну согласную.
+Удвоение последней согласной. Если односложный глагол заканчивается на одну гласную букву и одну согласную букву, последняя согласная обычно удваивается перед добавлением `-ed`.
 
 | V1   | V2      |
 | ---- | ------- |
@@ -240,16 +248,17 @@ Past Simple — это время, где **неправильные глаго�
 
 (`V2` `+ed,ied,d` for example: `study => studied, play => played`)
 
-* *I was at home yesterday.* — Я был дома вчера.
-* *He did his work perfectly.* — Он сделал свою работу отлично.
-* *They went to the park last Sunday.* — Они ходили в парк в прошлое воскресенье.
-* *She could play the piano when she was five.* — Она умела играть на пианино, когда ей было пять.
-* *We got a lot of presents for Christmas.* — Мы получили много подарков на Рождество.
-* *I made a delicious dinner yesterday.* — Я приготовил вкусный ужин вчера.
-* *He had a red car when he lived in Moscow.* — У него была красная машина, когда он жил в Москве.
-* *She closed the window - Она закрыла окно.* (V1=close/closes, V2=closed)
-* *I saw him yesterday - Я видел его вчера.* (V1=see/sees, V2=saw) irregular verb
-* *I was hungry - Я был голоден.* (V1=to be->am,is,are, V2=was/were) irregular verb
+* *I was at home yesterday. — Я был дома вчера.*
+* *She could swim. — Она умела плавать.*
+* *He did his work perfectly. — Он сделал свою работу отлично.*
+* *They went to the park last Sunday. — Они ходили в парк в прошлое воскресенье.*
+* *She could play the piano when she was five. — Она умела играть на пианино, когда ей было пять.*
+* *We got a lot of presents for Christmas. — Мы получили много подарков на Рождество.*
+* *I made a delicious dinner yesterday. — Я приготовил вкусный ужин вчера.*
+* *He had a red car when he lived in Moscow. — У него была красная машина, когда он жил в Москве.*
+* *She closed the window - Она закрыла окно.* (V1=close, V2=closed)
+* *I saw him yesterday - Я видел его вчера.* (V1=see, V2=saw) irregular verb
+* *I was hungry - Я был голоден.* (V1=be V2=was/were) irregular verb
 * *But two years ago he was a puppy. - Но два года назад он был щенком.*
 * *But several days ago we were eggs. - Но несколько дней назад мы были яйцами.*
 * *He was at the park in the evening. - Он был в парке вечером.*
@@ -259,7 +268,13 @@ Past Simple — это время, где **неправильные глаго�
 * *Yesterday I met Jane. - Вчера я встретился с Джейн.* (V1=meet V2=met) irregular verb
 * *I put them on the table but they aren't there now. - Я положил их на стол, но сейчас их там нет.* (V1=put V2=put)
 
-(Глагол read [ri:d] во второй форме пишется так же но читает по другому [red])
+Глагол read имеет одинаковое написание в V1 и V2, но различное произношение:
+
+* V1: read /riːd/
+* V2: read /red/
+
+* I read books every day. — Я читаю книги каждый день.
+* I read a book yesterday. — Я вчера прочитал книгу.
 
 Пассив:
 
@@ -271,7 +286,7 @@ Past Simple — это время, где **неправильные глаго�
 * *The letter was sent on Monday. — Письмо отправили в понедельник.*
 * *The rooms were cleaned yesterday. — Комнаты убрали вчера.*
 * *I was told - Мне сказали.*
-* *We were informed - Мы были проинформированны.*
+* *We were informed - Нас проинформировали.*
 
 
 <h3>Exercise: listen and write (Regular verbs)</h3>
@@ -290,23 +305,25 @@ Past Simple — это время, где **неправильные глаго�
 > [!TIP]
 > **Did + Subject + V1?**
 
-В Past Simple вспомогательный глагол did выражает прошедшее время, поэтому смысловой глагол возвращается в базовую форму V1 независимо от лица и числа подлежащего.
+В Past Simple вспомогательный глагол did выражает прошедшее время, поэтому смысловой глагол возвращается в базовую форму V1 независимо от лица и числа подлежащего. Однако, это правило относится к обычным смысловым глаголам. Was/were и could образуют вопросы и отрицания без did.
 
-* *Were you at the cinema yesterday?* — Ты был в кино вчера?
-* *Did she do her homework?* — Она сделала домашнюю работу?
-* *Did they go to London last year?* — Они ездили в Лондон в прошлом году?
-* *Could you swim when you were a child?* — Ты умел плавать, когда был ребенком?
-* *Did he get my letter?* — Он получил мое письмо?
-* *Did we make a mistake?* — Мы сделали ошибку?
-* *Did you have a dog when you were little?* — У тебя была собака, когда ты был маленьким?
-* *Did she play with us yesterday? No, she didn't.*  — Она играла с нами вчера?
-* *Did I play? Yes, you did.*  — Я играл?
-* *Did you eat my cheese yesterday? No, I did not eat it!*  — Ты ел вчера мой сыр? Нет, я не ел его!
+* *Were you at the cinema yesterday? — Ты был в кино вчера?*
+* *Was she tired? — Она устала?*
+* *Did she do her homework? — Она сделала домашнюю работу?*
+* *Did they go to London last year? — Они ездили в Лондон в прошлом году?*
+* *Could you swim when you were a child? — Ты умел плавать, когда был ребенком?*
+* *Could she swim? — Она умела плавать?*
+* *Did he get my letter? — Он получил мое письмо?*
+* *Did we make a mistake? — Мы допустили ошибку?*
+* *Did you have a dog when you were little? — У тебя была собака, когда ты был маленьким?*
+* *Did she play with us yesterday? No, she didn't. — Она играла с нами вчера?*
+* *Did I play? Yes, you did. — Я играл?*
+* *Did you eat my cheese yesterday? No, I did not eat it! — Ты ел вчера мой сыр? Нет, я не ел его!*
 
 Состояние (был, не был):
-* *Were you at the party yesterday? Yes, I was.*  — Ты был вчера на вечеринке?
-* *Was I at school yesterday? No, you weren't.*  — Я вчера был в школе? Нет, меня там не было.
-* *Were you late yesterday? No, I wasn't.*  — Ты опоздал вчера? Нет, не опоздал.
+* *Were you at the party yesterday? Yes, I was. — Ты был вчера на вечеринке?*
+* *Was I at school yesterday? No, you weren't.  — Я вчера был в школе? Нет, меня там не было.*
+* *Were you late yesterday? No, I wasn't. — Ты опоздал вчера? Нет, не опоздал.*
 
 Пассив:
 
@@ -327,22 +344,24 @@ Past Simple — это время, где **неправильные глаго�
 > [!TIP]
 > **Subject + did not + V1**
 
-В Past Simple вспомогательный глагол did выражает прошедшее время, поэтому смысловой глагол возвращается в базовую форму V1 независимо от лица и числа подлежащего.
+В Past Simple вспомогательный глагол did выражает прошедшее время, поэтому смысловой глагол возвращается в базовую форму V1 независимо от лица и числа подлежащего. Однако, это правило относится к обычным смысловым глаголам. Was/were и could образуют вопросы и отрицания без did.
 
-* *I was not (wasn't) at school on Monday.* — Меня не было в школе в понедельник.
-* *He did not (didn't) do his morning exercises.* — Он не сделал утреннюю зарядку.
-* *They did not (didn't) go to the concert.* — Они не пошли на концерт.
-* *She could not (couldn't) solve this problem.* — Она не смогла решить эту задачу.
-* *We did not (didn't) get enough information.* — Мы не получили достаточно информации.
-* *I did not (didn't) make any noise.* — Я не шумел.
-* *He did not (didn't) have time for this.* — У него не было времени на это.
-* *I did not play - Я не играл.*
-* *I did not get up early yesterday. - Вчера я встал не рано.*
+* *I was not (wasn't) at school on Monday. — Меня не было в школе в понедельник.*
+* *She wasn't tired. — Она не устала.* 
+* *He did not (didn't) do his morning exercises. — Он не сделал утреннюю зарядку.*
+* *They did not (didn't) go to the concert. — Они не пошли на концерт.*
+* *She couldn't swim. — Она не умела плавать.*
+* *She could not (couldn't) solve this problem. — Она не смогла решить эту задачу.*
+* *We did not (didn't) get enough information. — Мы не получили достаточно информации.*
+* *I did not (didn't) make any noise. — Я не шумел.*
+* *He did not (didn't) have time for this. — У него не было времени на это.*
+* *I did not play — Я не играл.*
+* *I did not get up early yesterday. — Вчера я встал не рано.*
 
 Состояние (был, не был):
 
-* *I wasn't at school yesterday. - Я не был вчера в школе.*
-* *It was not windy on Sunday. - В воскресенье не было ветра.*
+* *I wasn't at school yesterday. — Я не был вчера в школе.*
+* *It was not windy on Sunday. — В воскресенье не было ветра.*
 
 Пассив:
 
@@ -350,7 +369,7 @@ Past Simple — это время, где **неправильные глаго�
 > **Subject + wasn't/weren't + V3** 
  
 * *The email wasn't sent. — Электронное письмо не отправили.*
-* *The door was not locked - Дверь не была заперта.*
+* *The door was not locked — Дверь не была заперта.*
 
 <h3>Exercise: listen and write (Negative sentences)</h3>
 <div id="control_negative_sentences"></div>
@@ -492,6 +511,7 @@ const exercises_past_simple_regular_verbs = [
     ["We planned our holiday together.", "Мы вместе спланировали отпуск."],
     ["I dropped my phone on the floor.", "Я уронил телефон на пол."],
     ["She shopped for clothes on Saturday.", "В субботу она ходила по магазинам за одеждой."],
+    // no consonant doubling
     ["He fixed my bike yesterday.", "Вчера он починил мой велосипед."],
     ["We booked a room for two nights.", "Мы забронировали номер на две ночи."],
     ["I missed the last bus.", "Я опоздал на последний автобус."]
@@ -555,7 +575,7 @@ const exercises_past_simple_negative = [
     ["She didn't watch TV last night.", "Вчера вечером она не смотрела телевизор."],
     ["We didn't cook dinner at home.", "Мы не готовили ужин дома."],
     ["He didn't finish his homework.", "Он не закончил домашнее задание."],
-    ["They didn't visit us last weekend.", "Они не навещали нас в прошлые выходные."],
+    ["They didn't visit us last weekend.", "Они не навестили нас в прошлые выходные."],
     ["I didn't open your letter.", "Я не открывал твоё письмо."],
     ["She didn't call me back.", "Она мне не перезвонила."],
     ["We didn't stay at that hotel.", "Мы не останавливались в том отеле."],
@@ -672,7 +692,7 @@ const exercises_past_simple_states_and_situations = [
     ["I liked my old school.", "Мне нравилась моя старая школа."],
     ["She loved her first job.", "Она любила свою первую работу."],
     ["My brother hated the cold when he was little.", "Мой брат терпеть не мог холод, когда был маленьким."],
-    ["I thought the film was funny.", "Я считал, что фильм был смешным."],
+    ["I thought the film was funny.", "Я подумал, что фильм смешной."],
     ["We believed his story.", "Мы поверили его рассказу."],
     ["I remembered your address.", "Я помнил твой адрес."],
     ["She understood the problem.", "Она понимала проблему."],
@@ -709,7 +729,7 @@ const exercises_past_simple_past_habits = [
     ["We didn't watch much TV when we were children.", "В детстве мы мало смотрели телевизор."],
     ["I didn't wear glasses at school.", "В школе я не носил очки."],
     ["Did you play outside every day as a child?", "В детстве ты каждый день играл на улице?"],
-    ["Did your family eat together every evening?", "Вы всей семьёй ужинали каждый вечер?"],
+    ["Did your family eat together every evening?", "Ваша семья каждый вечер ела вместе?"],
     ["I always took my dog for a walk before breakfast.", "Я всегда выгуливал собаку перед завтраком."],
     ["Last summer we went swimming every morning.", "Прошлым летом мы каждое утро ходили купаться."]
 ];
@@ -789,7 +809,7 @@ const exercises_past_simple_all = [
 ];
 
 let g_practice_all = null;
-let g_practice_timetables = null;
+let g_practice_time_expressions = null;
 let g_practice_regular_verbs = null;
 let g_practice_irregular_verbs = null;
 let g_practice_questions = null;
@@ -816,13 +836,13 @@ document.addEventListener('DOMContentLoaded', async () => {
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerTimetables});
 
-            g_practice_timetables = new Practice({
-                el_listen_and_write: document.getElementById('listen_and_write_timetables'), 
-                el_exercise_control: document.getElementById('control_timetables'), 
+            g_practice_time_expressions = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_time_expressions'), 
+                el_exercise_control: document.getElementById('control_time_expressions'), 
                 exercises_listen_and_write: getRandomMix(exercises_past_simple_time_expressions, false),
                 editor_symbol: editor_symbol
             });
-            g_practice_timetables.genExercisesListenAndWrite();    
+            g_practice_time_expressions.genExercisesListenAndWrite();    
         } 
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerRegularVerbs});
@@ -920,7 +940,7 @@ document.addEventListener('DOMContentLoaded', async () => {
           const statistics = new PracticeStatistics(
               document.getElementById('practice_statistics'),
               [
-                ["Time expressions", g_practice_timetables],
+                ["Time expressions", g_practice_time_expressions],
                 ["Regular verbs", g_practice_regular_verbs],
                 ["Irregular verbs", g_practice_irregular_verbs],
                 ["Questions", g_practice_questions],
@@ -944,7 +964,7 @@ function checkAnswerAll(value){
 }
 function checkAnswerTimetables(value){
     value = textNormalize(value);
-    return value==g_practice_timetables.getAnswer();
+    return value==g_practice_time_expressions.getAnswer();
 }
 function checkAnswerRegularVerbs(value){
     value = textNormalize(value);

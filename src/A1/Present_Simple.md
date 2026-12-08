@@ -3,7 +3,7 @@
 
 Про факт, регулярное действие или периодически повторяющиеся события, состояния, предпочтения, знания, чувства и другие обстоятельства.
 
-Слова-маркеры:
+Слова-маркеры помогают определить контекст употребления Present Simple, но не являются обязательными.
 
 * usually
 * every day/morning
@@ -94,10 +94,11 @@ To be:
 
  
 
-* **Base Form (Базовая форма) / Infinitive without 'to'**
-* Present Participle  — это когда ing-овое окончание
-* Past Simple Form (V2) — это когда окончание +ed
-* Past Participle (V3) — это когда окончание +ed
+* **Base Form (V1)** — базовая форма глагола, инфинитив без `to`.
+* Third Person Singular — форма третьего лица единственного числа в Present Simple.
+* Past Simple Form (V2) — форма прошедшего времени (worked, went, saw).
+* Past Participle (V3) — причастие прошедшего времени (worked, gone, seen).
+* Present Participle (-ing form) — форма глагола с окончанием `-ing` (working, going, seeing).
 
 | Base Form (V1)           | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
 | :-------------           | :------------------------  | :--------------- | :------------------- | :----------------------------- |
@@ -154,30 +155,44 @@ To be:
 
 Произношение окончаний:
 
-| Звук | Примеры                         |
-| ---- | ------------------------------- |
-| /s/  | works, likes, stops, sits       |
-| /z/  | reads, plays, lives, runs       |
-| /ɪz/ | watches, washes, teaches, fixes |
+| Звук | Правило                                                                                    | Примеры                                 |
+| ---- | ------------------------------------------------------------------------------------------ | --------------------------------------- |
+| /s/  | После глухих согласных /p/, /t/, /k/, /f/, /θ/                                             | stops, sits, works, laughs              |
+| /z/  | После гласных и остальных звонких согласных, кроме шипящих и свистящих из следующей строки | plays, reads, lives, runs               |
+| /ɪz/ | После /s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/                                                       | passes, washes, watches, changes, fixes |
+
 
 Но:
 - does — /dʌz/
 - says — /sez/
 - has — /hæz/
 
+Произношение окончания зависит от последнего звука глагола, а не от последней буквы.
+
+| Звук | После каких звуков | Примеры |
+| --- | --- | --- |
+| /s/ | /p/, /t/, /k/, /f/, /θ/ | stops, sits, works, laughs |
+| /z/ | Гласные и остальные звонкие согласные | plays, reads, lives, runs |
+| /ɪz/ | /s/, /z/, /ʃ/, /ʒ/, /tʃ/, /dʒ/ | passes, washes, watches, changes, fixes |
+
 
 
 ### 3rd Person Singular
 
-Третье лицо — это не только местоимения `he`, `she`, `it`.
+Третье лицо — это не только местоимения `he`, `she`, `it`, но и имена людей, названия животных, предметов и другие существительные **в единственном числе**.
 
-- My brother **works**.
-- Anna **studies**.
-- The dog **sleeps**.
-- This machine **makes** coffee.
-- My phone **works** well.
-- The children **play**.
-- My parents **live** here.
+| Singular | Plural |
+| --- | --- |
+| My brother works. | My brothers work. |
+| The child plays. | The children play. |
+| The dog sleeps. | The dogs sleep. |
+| My friend lives here. | My friends live here. |
+| This machine makes coffee. | These machines make coffee. |
+
+* Anna studies.
+* My phone works well.
+* My parents live here.
+* My brother and sister work together.
 
 <h2>Exercise: listen and write (Third person singular)</h2>
 <div id="control_third_person_singular"></div>
@@ -264,6 +279,7 @@ To be:
 >
 > **She**/**He**/**It + V1** (+s,+es,+ies)
 
+* *She drinks coffee in the morning. — Она пьёт кофе по утрам*  
 * *I am at home. — Я дома.*
 * *You are here. — Ты здесь. / Вы здесь.*
 * *He is a doctor. — Он врач.*
@@ -310,27 +326,30 @@ To be:
 Актив:
 
 > [!TIP]
-> **Do + I**/**we**/**you**/**they + V?**
+> **Do + I**/**we**/**you**/**they + V1?**
 >
-> **Does + he**/**she**/**it + V?**
+> **Does + he**/**she**/**it + V1?**
 
-(где - `V` это `V1`, но без окончания `-s`, т.е. `Does` забирает на себя весь смысл, поэтому глагол `play` для `he/she/it` остается `play`)
+(но `V1` без окончания `-s`)
 
-* *Am I late?* — Я опоздал(а)?
-* *Are you ready?* — Ты готов? / Вы готовы?
-* *Is he at work?* — Он на работе?
-* *Have you a car?* — У тебя есть машина? (Устаревший/формальный вариант)
-* *Has she a cat?* — У неё есть кот? (Устаревший/формальный вариант)
-* *Do you do exercises?* — Ты делаешь упражнения?
-* *Does she do the dishes?* — Она моет посуду?
-* *Do you go to the cinema often?* — Ты часто ходишь в кино?
-* *Does he go to work by bus?* — Он ездит на работу на автобусе?
-* *Do you get many emails?* — Ты получаешь много писем?
-* *Does it get cold in winter?* — Здесь становится холодно зимой?
-* *Do they make a lot of noise?* — Они сильно шумят?
-* *Does he make his bed?* — Он заправляет свою кровать?
-* *Can you help me?* — Ты можешь мне помочь?
-* *Can she drive?* — Она умеет водить машину?
+После вспомогательных глаголов `do` и `does` смысловой глагол всегда используется в базовой форме `V1`, без окончаний `-s`, `-es`, `-ies`.
+
+* *Do you have a car? — У вас есть машина?*
+* *Does she have a cat? — У неё есть кошка?*
+* *Does she drink coffee in the morning? — Она пьёт кофе по утрам?*
+* *Does she do the dishes? — Она моет посуду?*
+* *Am I late? — Я опоздал(а)?*
+* *Are you ready? — Ты готов? / Вы готовы?*
+* *Is he at work? — Он на работе?*
+* *Do you do exercises? — Ты делаешь упражнения?*
+* *Do you go to the cinema often? — Ты часто ходишь в кино?*
+* *Does he go to work by bus? — Он ездит на работу на автобусе?*
+* *Do you get many emails? — Ты получаешь много писем?*
+* *Does it get cold in winter? — Здесь становится холодно зимой?*
+* *Do they make a lot of noise? — Они сильно шумят?*
+* *Does he make his bed? — Он заправляет свою кровать?*
+* *Can you help me? — Ты можешь мне помочь?*
+* *Can she drive? — Она умеет водить машину?*
 * *Do you like pizza? Yes, I do. — Тебе нравится пицца? Да.*
 * *Does he like Spain? Yes, he does. — Ему нравится в Испании? Да.*
 * *Do you go to school? Yes, I do. — Ты ходишь в школу? Да.*
@@ -362,7 +381,9 @@ To be:
 > [!TIP]
 > **Am/Is/Are + Subject + V3?**
 
-* *Is the house sold? — Этот дом продан?*
+* *Is English spoken here? — Здесь говорят по-английски?*
+* *Is this bread made here? — Этот хлеб выпекают здесь?*
+* *Are the rooms cleaned every day? — Комнаты убирают каждый день?*
 
 <h2>Exercise: listen and write (Yes/No questions)</h2>
 <div id="control_questions"></div>
@@ -373,39 +394,39 @@ To be:
 Актив:
 
 > [!TIP]
-> **I**/**We**/**You**/**They + do not(don't) + V**
+> **I**/**We**/**You**/**They + do not(don't) + V1**
 >
-> **She**/**He**/**It + does not(doesn't) + V**
+> **She**/**He**/**It + does not(doesn't) + V1**
+ 
+После вспомогательных глаголов `do` и `does` смысловой глагол всегда используется в базовой форме `V1`, без окончаний `-s`, `-es`, `-ies`. 
 
-(`V` - т.е. does забирает у глагола для третьего лица (he/she/it) окончание `-s`)
-
-*   *I am not tired.* — Я не устал(а).
-*   *You are not (aren't) students.* — Вы не студенты.
-*   *She is not (isn't) happy.* — Она не счастлива.
-*   *I have not (haven't) a brother.* — У меня нет брата. (Устаревший/формальный вариант)
-*   *She has not (hasn't) a dog.* — У неё нет собаки. (Устаревший/формальный вариант)
-*   *We do not (don't) do much on Sundays.* — Мы мало чем занимаемся по воскресеньям.
-*   *It does not (doesn't) do anything.* — Он (оно) ничего не делает.
-*   *I do not (don't) go there.* — Я не хожу туда.
-*   *My cat does not (doesn't) go outside.* — Мой кот не выходит на улицу.
-*   *We do not (don't) get much snow.* — У нас не бывает много снега.
-*   *She does not (doesn't) get the joke.* — Она не понимает эту шутку.
-*   *I do not (don't) make mistakes.* — Я не делаю ошибок.
-*   *The machine does not (doesn't) make coffee.* — Этот аппарат не готовит кофе.
-*   *They cannot (can't) come.* — Они не могут прийти.
-*   *It cannot (can't) be true.* — Это не может быть правдой.
-* *They don't drink beer - Они не пьют пиво.*
-* *I do not get up early. - Я не встаю рано.*
-* *They do not drink tea. - Они не пьют чай.*
-* *He does not play football. - Он не играет в футбол.*
-* *She does not like fish. - Она не любит рыбу.*
-* *We don't work. - Мы не работаем.*
-* *My brother doesn't like eggs. - Мой брат не любит яиц.*
+* *I don't have a brother. — У меня нет брата.*
+* *She doesn't have a dog. — У неё нет собаки.*
+* *I am not tired. — Я не устал(а).*
+* *You are not (aren't) students. — Вы не студенты.*
+* *She is not (isn't) happy. — Она не счастлива.*
+* *We do not (don't) do much on Sundays. — Мы мало чем занимаемся по воскресеньям.*
+* *It does not (doesn't) do anything. — Он (оно) ничего не делает.*
+* *I do not (don't) go there. — Я не хожу туда.*
+* *My cat does not (doesn't) go outside. — Мой кот не выходит на улицу.*
+* *We do not (don't) get much snow. — У нас не бывает много снега.*
+* *She does not (doesn't) get the joke. — Она не понимает эту шутку.*
+* *I do not (don't) make mistakes. — Я не делаю ошибок.*
+* *The machine does not (doesn't) make coffee. — Этот аппарат не готовит кофе.*
+* *They cannot (can't) come. — Они не могут прийти.*
+* *It cannot (can't) be true. — Это не может быть правдой.*
+* *They don't drink beer — Они не пьют пиво.*
+* *I do not get up early. — Я не встаю рано.*
+* *They do not drink tea. — Они не пьют чай.*
+* *He does not play football. — Он не играет в футбол.*
+* *She does not like fish. — Она не любит рыбу.*
+* *We don't work. — Мы не работаем.*
+* *My brother doesn't like eggs. — Мой брат не любит яиц.*
 
 Так как вспомогательный глагол do/does не переводится, и нам нужен смысловой do - делать, то пишем их дважды:
 
-* *I do not do my homework on Sundays - Я не делаю домашнее задание по воскресеньям.*
-* *She does not do sports. - Она не занимается спортом.*
+* *I do not do my homework on Sundays — Я не делаю домашнее задание по воскресеньям.*
+* *She does not do sports. — Она не занимается спортом.*
 
 Пассив:
 
@@ -424,17 +445,17 @@ To be:
 
 Основные наречия частоты:
 
-| Наречие   | Перевод   | Частота |
-| :-------- | :-------- | :------ |
-| Always    | всегда    | 100%    |
-| Usually   | обычно    | 90%     |
-| Often     | часто     | 70%     |
-| Sometimes | иногда    | 50%     |
-| Occasionally | время от времени | 30% |
-| Rarely    | редко     | 20%     |
-| Seldom    | редко     | 10%     |
-| Hardly ever     | почти никогда   | 5%      |
-| Never     | никогда   | 0%      |
+| Наречие   | Перевод   |  
+| :-------- | :-------- | 
+| Always    | всегда    | 
+| Usually   | обычно    | 
+| Often     | часто     | 
+| Sometimes | иногда    | 
+| Occasionally | время от времени | 
+| Rarely    | редко     | 
+| Seldom    | редко     | 
+| Hardly ever     | почти никогда   | 
+| Never     | никогда   | 
 
 #### Порядок слов с наречиями частоты:
 Наречия частоты ставятся перед основным глаголом, но после глагола "to be".
@@ -449,7 +470,7 @@ To be:
 **Можно ли ставить наречие частоты в начале или конце предложения?**
 
 Да, такие наречия, как sometimes и usually, могут стоять в начале предложения для усиления:
-* ***Sometimes** I go for a walk in the evening. — Иногда я гуляю по вечерам.* (Но обычно это характерно для разговорного стиля.)
+* ***Sometimes** I go for a walk in the evening. — Иногда я гуляю по вечерам.*
 * *Sometimes I walk to work.*
 * *Usually I have breakfast at home.*
 * *I go for a walk sometimes.*
@@ -503,6 +524,11 @@ Never уже содержит отрицательное значение, по�
 | I see a bird.          | I'm seeing my doctor today.   |
 | The soup tastes good.  | I'm tasting the soup.         |
 
+
+<h2>Exercise: listen and write (States and preferences)</h2>
+<div id="control_states_and_preferences"></div>
+<div id="listen_and_write_states_and_preferences"></div>
+
 --- 
 
 
@@ -511,12 +537,7 @@ Never уже содержит отрицательное значение, по�
 <div id="control_daily_routines"></div>
 <div id="listen_and_write_daily_routines"></div>
 
- 
-
-<h2>Exercise: listen and write (States and preferences)</h2>
-<div id="control_states_and_preferences"></div>
-<div id="listen_and_write_states_and_preferences"></div>
-
+  
 <h2>Exercise: listen and write (Facts and situations)</h2>
 <div id="control_facts_and_situations"></div>
 <div id="listen_and_write_facts_and_situations"></div>
@@ -577,7 +598,7 @@ const exercises_present_simple_routines = [
     ["I write new words in my notebook.", "Я записываю новые слова в тетрадь."],
     ["We play football on Sundays.", "Мы играем в футбол по воскресеньям."],
     ["I call my parents every evening.", "Я звоню родителям каждый вечер."],
-    ["We spend Sunday at home.", "Мы проводим воскресенье дома."]
+    ["We spend Sundays at home.", "Мы проводим воскресенья дома."]
 ];
 
 const exercises_present_simple_third_person = [
@@ -701,7 +722,7 @@ const exercises_present_simple_frequency = [
     ["He usually gets home before seven.", "Он обычно приходит домой до семи."],
     ["I often forget people's names.", "Я часто забываю имена людей."],
     ["My brother often loses his keys.", "Мой брат часто теряет ключи."],
-    ["I usually find my keys in my bag.", "Я обычно нахожу ключи в сумке."],
+    ["I usually keep my keys in my bag.", "Обычно я держу ключи в сумке."],
     ["She often gives me good advice.", "Она часто даёт мне хорошие советы."],
     ["We sometimes eat out.", "Мы иногда едим вне дома."],
     ["Sometimes I walk to work.", "Иногда я хожу на работу пешком."],
@@ -712,7 +733,7 @@ const exercises_present_simple_frequency = [
     ["We never smoke.", "Мы никогда не курим."],
     ["He never leaves his phone at home.", "Он никогда не оставляет телефон дома."],
     ["My sister never drinks alcohol.", "Моя сестра никогда не пьёт алкоголь."],
-    ["I am usually tired after work.", "Я обычно чувствую себя уставшим после работы."],
+    ["I am usually tired after work.", "Я обычно устаю после работы."],
     ["He is never late for school.", "Он никогда не опаздывает в школу."],
     ["They are often busy in the morning.", "Они часто заняты утром."],
     ["I don't usually eat breakfast.", "Я обычно не завтракаю."],
@@ -814,7 +835,7 @@ const exercises_present_simple_mixed_dialogues = [
     ["I live near work, but my sister lives far away.", "Я живу рядом с работой, а моя сестра живёт далеко."],
     ["I get up at seven, but my husband gets up at six.", "Я встаю в семь, а мой муж встаёт в шесть."],
     ["I like dogs, but my daughter likes cats.", "Я люблю собак, а моя дочь любит кошек."],
-    ["We eat meat, but our son doesn't eat meat.", "Мы едим мясо, а наш сын не ест мясо."],
+    ["We eat meat, but our son doesn't.", "Мы едим мясо, а наш сын — нет."],
     ["My wife drives to work, but I take the bus.", "Моя жена ездит на работу на машине, а я езжу на автобусе."],
     ["I do the shopping, and my brother does the cooking.", "Я хожу за покупками, а мой брат готовит."],
     ["He has a bike, but he doesn't have a car.", "У него есть велосипед, но нет машины."],

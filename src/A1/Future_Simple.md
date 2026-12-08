@@ -1,8 +1,7 @@
 # The Future Simple Tense
-Действие в будущем, прогноз, обещание, предупреждение, угрозы.
+Будущее простое время (Future Simple) используется для описания будущих событий и обстоятельств, предсказаний, обещаний, спонтанных решений, предложений помощи, просьб и предупреждений.
  
 ### Когда используется Future Simple
-
 
 1. Predictions — Предположения о том, что произойдёт в будущем.
 
@@ -124,7 +123,7 @@
 
 Выбор между **will** и **going to** не определяется степенью уверенности в будущем событии.
 
-**to be going to** ... — для планов и намерений, дословно "я собираюсь"
+**to be going to + V1** ... — для планов и намерений, дословно "я собираюсь"
 Используется для выражения намерений и планов, которые уже были приняты до момента речи, а также для предсказаний, основанных на текущей ситуации или видимых доказательствах.
 
 * *I'm going to start a new job next month. — В следующем месяце я собираюсь приступить к новой работе.*
@@ -146,7 +145,7 @@
 | I'm probably going to go.   | Я, вероятно, собираюсь пойти. |
 | I'm definitely going to go. | Я точно собираюсь пойти.      |
 
-Основное различие заключается в характере намерения, решения или предсказания.
+Основное различие обычно, заключается в характере намерения, решения или предсказания.
 
 | Will                               | Going to                                      |
 | ---------------------------------- | --------------------------------------------- |
@@ -167,7 +166,7 @@
 
 ### Сокращения и произношение
 
-Will - никак не переводится в предложении, просто маркер будущего времени.
+Will - никак не переводится в предложении, просто маркер Future Simple.
 * `Will -> 'll` (*I will -> I'll, He will -> He'll, We will -> We'll, You will -> You'll*)
 * `Will not -> won't`
 
@@ -208,9 +207,198 @@ I want to wait.
 I won't wait.
 ```
 
+
+
+
+### Грамматические формулы
+
+Во времени Future Simple Tense глаголы в Base Form (V1) — глагол не изменяется (в отличие от Present Simple, где есть “-s” для he/she/it).
+
+| Base Form (V1) | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
+| :------------- | :----------------------------------- | :--------------- | :------------------- | :----------------------------- |
+| be (am/are)    | is (для he/she/it)                   | was/were         | been                 | being |
+| do             | does                                 | did              | done                 | doing |
+| go             | goes                                 | went             | gone                 | going |
+| can            | can                                  | could            | -                    | -     |
+| get            | gets                                 | got              | got/gotten           | getting |
+| make           | makes                                | made             | made                 | making |
+| have           | has                                  | had              | had                  | having |
+...
+
+После `will` глагол `to be` всегда используется в базовой форме `be`, а не `am / is / are`, независимо от лица и числа подлежащего.
+ 
+| Present Simple  | Past Simple      | **Future Simple**      |
+| --------------- | ---------------- | ------------------     |
+| I am busy.      | I was busy.      | I'll **be** busy.      |
+| She is at home. | She was at home. | She'll **be** at home. |
+| We are ready.   | We were ready.   | We'll **be** ready.    |
+| He isn't here.  | He wasn't here.  | He won't **be** here.  |
+| Are you free?   | Were you free?   | Will you **be** free?  |
+
+
+`Will` — модальный вспомогательный глагол, после которого смысловой глагол всегда используется в базовой форме `V1` без `to`.
+
+| Present Simple | Future Simple  |
+| -------------- | -------------- |
+| I work. — Я работаю. | I will work. — Я буду работать. |
+| She works.     | She will work. |
+| He goes.       | He will go.    |
+| She has.       | She will have. |
+| He does.       | He will do.    |
+| She is.        | She will be.   |
+
+### Типичные ошибки
+
+| Incorrect              | Correct                     |
+| ---------------------- | --------------------------- |
+| He will goes.          | He will go.                 |
+| She will has a car.    | She will have a car.        |
+| I will to work.        | I will work.                |
+| He will is here.       | He will be here.            |
+| Do you will come?      | Will you come?              |
+| She doesn't will work. | She won't work.             |
+| I will can help you.   | I will be able to help you. |
+
+Will нельзя непосредственно сочетать с другим модальным глаголом can.
+
+Для выражения способности или возможности в будущем используется конструкция `will be able to`.
+
+* I can swim. — Я умею плавать.
+* I'll be able to swim soon. — Скоро я смогу плавать.
+* I won't be able to come. — Я не смогу прийти.
+* Will you be able to help me? — Ты сможешь мне помочь?
+
+### Shall  
+
+Для современного разговорного английского A1 используем `will`. 
+
+Shall стоит рассмотреть отдельно в двух распространённых конструкциях:
+
+
+| Construction | Example                   | Перевод                |
+| ------------ | ------------------------- | ---------------------- |
+| Shall I...?  | Shall I open the window?  | Мне открыть окно?      |
+| Shall I...?  | Shall I make some coffee? | Приготовить кофе?      |
+| Shall we...? | Shall we go home?         | Может, пойдём домой?   |
+| Shall we...? | Shall we take a break?    | Давай сделаем перерыв? |
+
+* *Shall I make the reservation? Yes, please. — Мне забронировать? Да, пожалуйста.*
+* *Shall I open the window? No, thanks. — Мне открыть окно? Нет, спасибо.*
+* *Shall we go home? Yes, let's. — Может, пойдём домой? Да, давай.*
+
+Они особенно характерны для британского английского.
+ 
+## Affirmative
+Актив:
+
+> [!TIP]
+> **Subject + will + V1**
+
+
+
+* *He is in London now and next week he will be in Paris. - Сейчас он в Лондоне, а на следующей неделе он будет в Париже.*
+* *I **will read** an interesting book - Я буду читать интересную книгу.*
+* *You **will buy** a new dress - Ты купишь новое платье.*
+* *He **will play** tennis - Он будет играть в теннис.*
+* *We **will dream** of better days - Мы будем мечтать о лучших днях.*
+* *We **will go** to the park on Sunday. - Мы пойдем в парк в воскресенье.* (обещание)
+* *Don't eat that much, you **will get** fat. - Не ешь так много, поправишься.* (предупреждение)
+* *I **will buy** this book. - Я куплю эту книгу.*
+* *I am a pupil. I **will be** a doctor. - Я ученик. Я буду врачом.*
+* *Tom **will live** in London next year. - Том будет жить в Лондоне в следующем году.*
+* *In future people **will live** and work in space. - В будущем люди будут жить и работать в космосе.*
+* ***I'll call** you tomorrow. - Я позвоню тебе завтра.* (обещание)
+* *Let's go for a walk! - Oh no, it's raining. **I'll stay** at home. - ... Я останусь дома.*
+* *I think I **will be** rich one day if I work hard. — Я думаю, однажды я разбогатею, если буду усердно работать.*
+
+Пассив:
+
+> [!TIP]
+> **Subject + will be + V3**
+ 
+* *The documents will be sent by email. — Документы отправят по электронной почте.*
+* *The room will be cleaned in the morning. — Комнату уберут утром.*
+* *Your order will be ready tomorrow. — Ваш заказ будет готов завтра.* (это не пассив! тут обычная конструкция `will be`, так как ready — это прилагательное)
+* *Your order will be delivered tomorrow. — Ваш заказ доставят завтра.* (это пассив, так как delivered — третья форма глагола V3)
+
+<h2>Exercise: listen and write (Affirmative)</h2>
+<div id="control_affirmative"></div>
+<div id="listen_and_write_affirmative"></div>
+
+## Question
+Актив:
+
+> [!TIP]
+> **Will + Subject + V1**
+>
+> **How/What/Where ... + will + Subject + V**
+
+* *Will you buy that blue car? No, I won't. - Ты купишь ту синюю машину?*
+* *Where will I go next weekend? - Куда я поеду на следующие выходные?*
+* *When will we buy this house? - Когда мы купим этот дом?*
+* *How long will she keep your stuff? - Как долго она будет хранить твои вещи?*
+
+
+Вежливая просьба:
+
+* *Will you close the window, please? — Закроешь окно, пожалуйста?* (просьба в форме вопроса)
+* *Close the window, please. — Закрой окно, пожалуйста.* (прямая просьба)
+
+Пассив:
+
+> [!TIP]
+> **Will + Subject + be + V3**
+
+* *Will the package be delivered today? — Посылку доставят сегодня?*
+ 
+### Short Answers
+
+В кратких ответах используется will или won't.
+Смысловой глагол повторять не обязательно.
+
+| Question | Positive answer | Negative answer |
+| --- | --- | --- |
+| Will you come? | Yes, I will. | No, I won't. |
+| Will she help us? | Yes, she will. | No, she won't. |
+| Will they be here? | Yes, they will. | No, they won't. |
+| Will it rain? | Yes, it will. | No, it won't. |
+
+В утвердительных кратких ответах will не сокращается:
+
+* Yes, I will. — Correct.
+* Yes, I'll. — Incorrect.
+
+
+<h2>Exercise: listen and write (Questions)</h2>
+<div id="control_questions"></div>
+<div id="listen_and_write_questions"></div>
+
+## Negative
+Актив:
+
+> [!TIP]
+> **Subject + will not + V1**
+
+* *I will not take your bag - Я не буду брать твою сумку.*
+* *We won't find the hotel tomorrow - Мы не найдем отель.*
+* *I won't tell you my secret. You will laugh. - Я не расскажу тебе свой секрет. Ты будешь смеяться.*
+
+Пассив:
+
+> [!TIP]
+> **Subject + will not be + V3**
+
+* *The meeting won't be cancelled. — Встречу не отменят.*
+* *The book will not be read - Книгу не будут читать.*
+* *Money will not be paid - Деньги не будут уплачены.*
+
+<h2>Exercise: listen and write (Negative)</h2>
+<div id="control_negative"></div>
+<div id="listen_and_write_negative"></div>
+
+
 ### Положение наречий вероятности
-
-
+ 
 Обычно `probably`, `definitely`, `certainly` ставятся после `will`, но перед `won't`.
 
 | Affirmative             | Negative                   |
@@ -234,166 +422,7 @@ I don't think we'll have enough time.
 I don't think she'll like this dress.
 I don't think it will rain tomorrow.
 ```
-
-
-
-
-### Грамматические формулы
-
-Во времени Future Simple Tense глаголы в Base Form (V1) — глагол не изменяется (в отличие от Present Simple, где есть “-s” для he/she/it).
-
-| Base Form (V1) | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
-| :------------- | :----------------------------------- | :--------------- | :------------------- | :----------------------------- |
-| be (am/are)    | is (для he/she/it)                   | was/were         | been                 | being |
-| do             | does                                 | did              | done                 | doing |
-| go             | goes                                 | went             | gone                 | going |
-| can            | can                                  | could            | (been able to)       | (being able to) |
-| get            | gets                                 | got              | got/gotten           | getting |
-| make           | makes                                | made             | made                 | making |
-| have           | has                                  | had              | had                  | having |
-...
-
-После `will` глагол `to be` всегда используется в базовой форме `be`, а не `am / is / are`, независимо от лица и числа подлежащего.
  
-| Present Simple  | Past Simple      | **Future Simple**      |
-| --------------- | ---------------- | ------------------     |
-| I am busy.      | I was busy.      | I'll **be** busy.      |
-| She is at home. | She was at home. | She'll **be** at home. |
-| We are ready.   | We were ready.   | We'll **be** ready.    |
-| He isn't here.  | He wasn't here.  | He won't **be** here.  |
-| Are you free?   | Were you free?   | Will you **be** free?  |
-
-
-`Will` — модальный вспомогательный глагол, после которого смысловой глагол всегда используется в базовой форме `V1` без `to`.
-
-| Present Simple | Future Simple  |
-| -------------- | -------------- |
-| I work.        | I will work.   |
-| She works.     | She will work. |
-| He goes.       | He will go.    |
-| She has.       | She will have. |
-| He does.       | He will do.    |
-| She is.        | She will be.   |
-
-### Типичные ошибки
-
-| Incorrect              | Correct                     |
-| ---------------------- | --------------------------- |
-| He will goes.          | He will go.                 |
-| She will has a car.    | She will have a car.        |
-| I will to work.        | I will work.                |
-| He will is here.       | He will be here.            |
-| Do you will come?      | Will you come?              |
-| She doesn't will work. | She won't work.             |
-| I will can help you.   | I will be able to help you. |
-
-### Shall  
-
-Для современного разговорного английского A1 используем `will`. 
-
-Shall стоит рассмотреть отдельно в двух распространённых конструкциях:
-
-
-| Construction | Example                   | Перевод                |
-| ------------ | ------------------------- | ---------------------- |
-| Shall I...?  | Shall I open the window?  | Мне открыть окно?      |
-| Shall I...?  | Shall I make some coffee? | Приготовить кофе?      |
-| Shall we...? | Shall we go home?         | Может, пойдём домой?   |
-| Shall we...? | Shall we take a break?    | Давай сделаем перерыв? |
-
-Они особенно характерны для британского английского.
- 
-## Affirmative
-Актив:
-
-> [!TIP]
-> **Subject + will(shall) + V1**
-
-
-
-* *He is in London now and next week he will be in Paris. - Сейчас он в Лондоне, а на следующей неделе он будет в Париже.*
-* *I **will read** an interesting book - Я буду читать интересную книгу.*
-* *You **will buy** a new dress - Ты купишь новое платье.*
-* *He **will play** tennis - Он будет играть в теннис.*
-* *We **will dream** of better days - Мы будем мечтать о лучших днях.*
-* *We **will go** to the park on Sunday. - Мы пойдем в парк в воскресенье.* (обещание)
-* *Don't eat that much, you **will get** fat. - Не ешь так много, поправишься.* (предупреждение)
-* *I **will buy** this book. - Я куплю эту книгу.*
-* *I am a pupil. I **will be** a doctor. - Я ученик. Я буду врачом.*
-* *Tom **will live** in London next year. - Том будет жить в Лондоне в следующем году.*
-* *In future people **will live** and work in space. - В будущем люди будут жить и работать в космосе.*
-* ***I'll call** you tomorrow. - Я позвоню тебе завтра.* (обещание)
-* *Let's go for a walk! - Oh no, it's raining. **I'll stay** at home. - ... Я останусь дома.*
-* *I think I **will be** rich one day if I work hard. — Я думаю, однажды я разбогатею, если буду усердно работать.*
-
-Пассив:
-
-> [!TIP]
-> **Subject + will be + V3**
-
-* *Your order will be ready tomorrow. — Ваш заказ будет готов завтра.* (Обычная конструкция will be, не пассив.)
-* *Your order will be delivered tomorrow. — Ваш заказ доставят завтра.*
-* *The documents will be sent by email. — Документы отправят по электронной почте.*
-* *The room will be cleaned in the morning. — Комнату уберут утром.*
-
-<h2>Exercise: listen and write (Affirmative)</h2>
-<div id="control_affirmative"></div>
-<div id="listen_and_write_affirmative"></div>
-
-## Question
-Актив:
-
-> [!TIP]
-> **Will (shall) + Subject + V1**
->
-> **How/What/Where ... + will (shall) + Subject + V**
-
-* *Shall I make the reservation? Yes, you will. - Я оформлю бронирование?*
-* *Will you buy that blue car? No, I won't. - Ты купишь ту синюю машину?*
-* *Where will I go next weekend? - Куда я поеду на следующие выходные?*
-* *When will we buy this house? - Когда мы купим этот дом?*
-* *How long will she keep your stuff? - Как долго она будет хранить твои вещи?*
-
-Вежливая просьба:
-
-* *Will you close the window? - Закроешь, пожалуйста, окно?* (просьба)
-* *Close the window, please! - Закрой окно, пожалуйста.* (приказ)
-
-Пассив:
-
-> [!TIP]
-> **Will + Subject + be + V3**
-
-* *Will the package be delivered today? — Посылку доставят сегодня?*
- 
-<h2>Exercise: listen and write (Questions)</h2>
-<div id="control_questions"></div>
-<div id="listen_and_write_questions"></div>
-
-## Negative
-Актив:
-
-> [!TIP]
-> **Subject + will not (shall not) + V1**
-
-* *I will not take your bag - Я не буду брать твою сумку.*
-* *We won't find the hotel tomorrow - Мы не найдем отель.*
-* *I won't tell you my secret. You will laugh. - Я не расскажу тебе свой секрет. Ты будешь смеяться.*
-
-Пассив:
-
-> [!TIP]
-> **Subject + will not be + V3**
-
-* *The meeting won't be cancelled. — Встречу не отменят.*
-* *The book will not be read - Книгу не будут читать.*
-* *Money will not be paid - Деньги не будут уплачены.*
-
-<h2>Exercise: listen and write (Negative)</h2>
-<div id="control_negative"></div>
-<div id="listen_and_write_negative"></div>
-
-
 ## Predictions
 
 Предсказания и предположения о будущих событиях.
@@ -409,14 +438,7 @@ Shall стоит рассмотреть отдельно в двух распр�
 * maybe — может быть
 * perhaps — возможно
 
-Наречия probably, definitely, certainly обычно
-ставятся после will, но перед won't.
-
-* I'll probably come.
-* I probably won't come.
-* Maybe she'll call tomorrow.
-* I don't think he'll come.
-
+  
 
 <h2>Exercise: listen and write (Predictions)</h2>
 <div id="control_predictions"></div>
@@ -662,7 +684,7 @@ const exercises_future_simple_spontaneous_decisions = [
     ["There's nothing on TV. I'll read a book.", "По телевизору ничего интересного. Почитаю книгу."],
     ["I can't find my glasses. I'll look upstairs.", "Я не могу найти очки. Поищу наверху."],
     ["It's dark in here. I'll turn on the light.", "Здесь темно. Включу свет."],
-    ["I don't like this colour. I'll try the blue one.", "Мне не нравится этот цвет. Примерю синюю вещь."],
+    ["I don't like this colour. I'll try the blue one.", "Мне не нравится этот цвет. Примерю синюю."],
     ["The soup is cold. I'll heat it up.", "Суп холодный. Я его разогрею."],
     ["I have a headache. I'll go to bed early.", "У меня болит голова. Лягу спать рано."],
     ["It's too noisy here. I'll sit outside.", "Здесь слишком шумно. Сяду на улице."],
@@ -696,7 +718,7 @@ const exercises_future_simple_promises = [
 
 const exercises_future_simple_offers_and_requests = [
     ["I'll help you with your bags.", "Я помогу тебе с сумками."],
-    ["I'll carry that box for you.", "Я понесу эту коробку за тебя."],
+    ["I'll carry that box for you.", "Я помогу тебе донести эту коробку."],
     ["I'll show you the way.", "Я покажу тебе дорогу."],
     ["I'll drive you home.", "Я отвезу тебя домой."],
     ["I'll make you some tea.", "Я приготовлю тебе чай."],
@@ -705,7 +727,7 @@ const exercises_future_simple_offers_and_requests = [
     ["I'll pick you up at the airport.", "Я заберу тебя из аэропорта."],
     ["I'll get you a glass of water.", "Я принесу тебе стакан воды."],
     ["I'll lend you my bike.", "Я одолжу тебе свой велосипед."],
-    ["I'll hold the door for you.", "Я подержу для тебя дверь."],
+    ["I'll hold the door for you.", "Я придержу для тебя дверь."],
     ["I'll help you find your phone.", "Я помогу тебе найти телефон."],
     ["Will you help me, please?", "Поможешь мне, пожалуйста?"],
     ["Will you open the door for me?", "Откроешь мне дверь?"],
@@ -713,7 +735,7 @@ const exercises_future_simple_offers_and_requests = [
     ["Will you send me the address?", "Пришлёшь мне адрес?"],
     ["Will you turn off the light, please?", "Выключишь свет, пожалуйста?"],
     ["Will you pass me the salt?", "Передашь мне соль?"],
-    ["Will you speak more slowly, please?", "Будешь говорить помедленнее, пожалуйста?"],
+    ["Will you speak more slowly, please?", "Можешь говорить помедленнее, пожалуйста?"],
     ["Will you give me a ride home?", "Подвезёшь меня домой?"],
     ["Will you show me how it works?", "Покажешь мне, как это работает?"],
     ["Will you wake me up at seven?", "Разбудишь меня в семь?"],
@@ -777,7 +799,7 @@ const exercises_future_simple_mixed_dialogues = [
     ["Do you want to go out? No, thanks. I'll stay here.", "Хочешь куда-нибудь сходить? Нет, спасибо. Я останусь здесь."],
     ["Who will take care of the dog? I'll do it.", "Кто присмотрит за собакой? Я."],
     ["Will the children like this film? I think they will.", "Детям понравится этот фильм? Думаю, да."],
-    ["We need some bread. OK, I'll get some on my way home.", "Нам нужен хлеб. Хорошо, я куплю по дороге домой."],
+    ["We need some bread. OK, I'll get some on my way home.", "Нам нужен хлеб. Хорошо, Я куплю немного по дороге домой."],
     ["Can you come at six? I'll try, but I may be late.", "Ты можешь прийти в шесть? Постараюсь, но, возможно, опоздаю."],
     ["I don't understand this word. I'll explain it to you.", "Я не понимаю это слово. Я тебе его объясню."],
     ["Will you be hungry later? Probably. I'll take a sandwich with me.", "Ты потом проголодаешься? Вероятно. Возьму с собой бутерброд."],

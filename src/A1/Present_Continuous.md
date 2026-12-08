@@ -1,5 +1,5 @@
 # The Present Continuous Tense
-Действие происходит в данный момент или о запланированном действии в будущем.
+Настоящее длительное время (Present Continuous) используется для описания действий, происходящих в данный момент или в текущий период времени, временных обстоятельств, постепенных изменений, а также запланированных и организованных действий в будущем.
 
 Слова маркеры:
 
@@ -89,7 +89,8 @@
 | ----- | --------- |
 | work  | working   |
 | play  | playing   |
-
+| try	| trying    | 
+| carry	| carrying  | 
 
 Если глагол заканчивается на немую `-e`. Убираем `-e` и добавляем `-ing`.
  
@@ -165,7 +166,7 @@
 ### Произношение окончания -ing
 
 
-Стандартное окончание `-ing` произносится как `/ɪŋ/`, это один носовой согласный звук (американское произношение)
+Стандартное окончание `-ing` произносится как `/ɪŋ/`, это носовой согласный звук 
 
 | Word     | IPA        |
 | -------- | ---------- |
@@ -197,7 +198,7 @@
  
 ### Грамматические формулы
 
-**форма&#x20;**`-ing`**&#x20;сама по себе не образует Present Continuous**. Необходим вспомогательный глагол `am`, `is`, `are`.
+**Форма `-ing` сама по себе не образует Present Continuous.** Необходим вспомогательный глагол `am`, `is` или `are`.
 
 to be:
 
@@ -207,7 +208,7 @@ to be:
 
 | Base Form (V1) | 3rd Person Singular (Present Simple) | Past Simple (V2) | Past Participle (V3) | Present Participle (-ing form) |
 | :------------- | :----------------------------------- | :--------------- | :------------------- | :----------------------------- |
-| be (am/are)    | is (для he/she/it)                   | was/were         | been                 | **being** |
+| be             | is (для he/she/it)                   | was/were         | been                 | **being** |
 | do             | does                                 | did              | done                 | **doing** |
 | go             | goes                                 | went             | gone                 | **going** |
 | can            | can                                  | could            | -                    | -         |
@@ -248,12 +249,17 @@ to be:
 | I am not     | I'm not      | —            |
 | He is not    | He isn't     | He's not     |
 | She is not   | She isn't    | She's not    |
+| It is not    | It isn't     | It's not     |
 | You are not  | You aren't   | You're not   |
 | We are not   | We aren't    | We're not    |
 | They are not | They aren't  | They're not  |
 
 
 ### Present Simple vs Present Continuous
+
+Present Simple используется для описания привычек, регулярных действий, фактов и состояний.
+
+Present Continuous используется для описания происходящих действий, временных обстоятельств и развивающихся процессов.
 
 | Present Simple                                | Present Continuous                 |
 |---                                            |---                                 |
@@ -270,42 +276,7 @@ to be:
 | Does he wear glasses? — Он носит очки? | Is he wearing glasses? — Он сейчас в очках? |
 | What do you do? — Чем ты занимаешься? | What are you doing? — Что ты сейчас делаешь? |
 
-### Present Continuous vs Going to vs Will
-
-Небольшое сравнение поможет понять использование Present Continuous для будущего.
-
-| Construction       | Example                 | Значение                          |
-| ------------------ | ----------------------- | --------------------------------- |
-| Will               | I'll call Tom.          | Решение, например принятое сейчас |
-| Going to           | I'm going to call Tom.  | Намерение                         |
-| Present Continuous | I'm meeting Tom at six. | Запланированная встреча           |
-
-Ещё один пример:
-
-- I'll book a hotel. — Я забронирую отель.
-- I'm going to visit London. — Я собираюсь посетить Лондон.
-- I'm flying to London on Friday. — В пятницу я лечу в Лондон.
-
-Это типичные различия, а не абсолютные правила. Некоторые ситуации допускают несколько конструкций.
-
-Также необходимо различать:
-
-| Example                    | Значение                     |
-| -------------------------- | ---------------------------- |
-| I'm going to school.       | Я иду в школу.               |
-| I'm going to study.        | Я собираюсь учиться.         |
-| I'm going to London.       | Я еду в Лондон.              |
-| I'm going to visit London. | Я собираюсь посетить Лондон. |
-
-В первом и третьем примерах `going` — форма глагола движения `go`. Во втором и четвёртом используется конструкция `be going to + V1`.
-
-
-
-
-
-
-
-
+   
 ## Affirmative
 Актив:
 
@@ -313,13 +284,12 @@ to be:
 > **Subject + am/is/are + V-ing**
 
 * *She is playing tennis now - Она сейчас играет в теннис.*
-* *I am reading a novel at the moment - Я в данный момент читаю новелу.*
+* *I am reading a novel at the moment - Я сейчас читаю роман.*
 * *What are you doing now? - I am sunbathing. And you? I am playing tennis. - Что ты сейчас делаешь? Я загораю. А ты? Я играю в теннис.*
-* *My mother is cooking dinner at the moment. - Моя мама сейчас готовит обед.*
+* *My mother is cooking dinner at the moment. - Моя мама сейчас готовит ужин.*
 * *I am playing chess with Bill this Sunday. - Я играю с Биллом в шахматы в это воскресенье.* (запланированное действие)
-* *My father is not working today. - Мой отец сегодня не работает.*
-* *Usually I finish work at five, but this week I am working till 7 p.m. - Обычно я заканчиваю работу в 5, но на этой неделе я работаю до 7.*
-* *Tim is a builder. But this summer he is working as a clown. - Тим строитель. Но этим летом он работает клоуном.* (запланированное действие)
+* *Usually I finish work at five, but this week I am working till 7 p.m. - Обычно я заканчиваю работу в 5, но на этой неделе я работаю до семи вечера.*
+* *Tim usually works in an office, but this week he's working from home. — Тим обычно работает в офисе, но на этой неделе он работает из дома.* (временное обстоятельство)
 
 Пассив:
 
@@ -350,6 +320,32 @@ to be:
 
 * *Is the road being repaired? — Дорогу сейчас ремонтируют?*
 
+Различие между: состоянием, активным действием и пассивным действием:
+
+| Construction | Example                    | Перевод                 |
+| ------------ | -------------------------- | ----------------------- |
+| State        | The room is clean.         | Комната чистая.         |
+| Active       | She is cleaning the room.  | Она убирает комнату.    |
+| Passive      | The room is being cleaned. | Комнату сейчас убирают. |
+
+### Short Answers
+
+В кратких ответах используется вспомогательный глагол am, is или are. Смысловой глагол не повторяется.
+
+| Question | Positive answer | Negative answer |
+| --- | --- | --- |
+| Are you working? | Yes, I am. | No, I'm not. |
+| Is he sleeping? | Yes, he is. | No, he isn't. |
+| Is she cooking? | Yes, she is. | No, she isn't. |
+| Is it raining? | Yes, it is. | No, it isn't. |
+| Are they coming? | Yes, they are. | No, they aren't. |
+
+В утвердительных кратких ответах вспомогательный глагол не сокращается:
+
+* Yes, I am. — Correct.
+* Yes, I'm. — Incorrect.
+* Yes, she is. — Correct.
+* Yes, she's. — Incorrect.
 
 <h2>Exercise: listen and write (Question)</h2>
 <div id="control_question"></div>
@@ -364,6 +360,7 @@ to be:
 > **Subject + am/is/are + not + V-ing**
 
 * *She isn't cooking at the moment - В данный момент она не готовит.*
+* *My father is not working today. - Мой отец сегодня не работает.*
 
 Пассив:
 
@@ -458,15 +455,34 @@ Present Continuous также используется для описания �
 * *We're having dinner with our friends tonight. — Сегодня вечером мы ужинаем с друзьями.*
 * *He's starting his new job next week. — На следующей неделе он начинает новую работу.*
 
-Сравните разные способы выражения будущего:
+Сравните разные способы выражения будущего: `Present Continuous vs Going to vs Will`
 
-| Construction | Example | Meaning |
-| --- | --- | --- |
-| Will | I'll book a hotel. | Решение, например принятое в момент речи |
-| Going to | I'm going to visit London. | Намерение |
-| Present Continuous | I'm flying to London on Friday. | Запланированное путешествие |
 
-В некоторых ситуациях несколько конструкций могут быть одинаково естественными.
+| Construction       | Example                 | Значение                          |
+| ------------------ | ----------------------- | --------------------------------- |
+| Will               | I'll call Tom.          | Решение, например принятое сейчас |
+| Going to           | I'm going to call Tom.  | Намерение                         |
+| Present Continuous | I'm meeting Tom at six. | Запланированная встреча           |
+
+Ещё один пример:
+
+- I'll book a hotel. — Я забронирую отель.
+- I'm going to visit London. — Я собираюсь посетить Лондон.
+- I'm flying to London on Friday. — В пятницу я лечу в Лондон.
+
+Это типичные различия, а не абсолютные правила. Некоторые ситуации допускают несколько конструкций.
+
+Также необходимо различать:
+
+| Example                    | Значение                     |
+| -------------------------- | ---------------------------- |
+| I'm going to school.       | Я иду в школу.               |
+| I'm going to study.        | Я собираюсь учиться.         |
+| I'm going to London.       | Я еду в Лондон.              |
+| I'm going to visit London. | Я собираюсь посетить Лондон. |
+
+В первом и третьем примерах `going` — форма глагола движения `go`. Во втором и четвёртом используется конструкция `be going to + V1`.
+
 
 
 <h2>Exercise: listen and write (Future arrangements)</h2>
@@ -474,23 +490,7 @@ Present Continuous также используется для описания �
 <div id="listen_and_write_future_arrangements"></div>
 
 
-## Present Simple vs Present Continuous
-
-Present Simple используется для описания привычек, регулярных действий, фактов и состояний.
-
-Present Continuous используется для описания происходящих действий, временных обстоятельств и развивающихся процессов.
-
-| Present Simple | Present Continuous |
-| --- | --- |
-| I read every evening. | I'm reading now. |
-| She drinks coffee every morning. | She's drinking coffee now. |
-| He drives to work every day. | He's driving to work now. |
-| They play football on Sundays. | They're playing football now. |
-| I wear glasses. | I'm wearing sunglasses today. |
-| She works in an office. | She's working from home this week. |
-| I usually take the bus. | I'm walking to work today. |
-| What do you do? | What are you doing? |
-
+ 
 ### Stative Verbs
 
 Глаголы состояния обычно не используются в Continuous, даже если описывают настоящий момент.
@@ -515,6 +515,7 @@ Present Continuous используется для описания происх
 | She's wanting coffee. | She wants coffee. |
 | He's having a car. | He has a car. |
 
+
 Некоторые глаголы могут использоваться в обоих временах в зависимости от своего значения.
 
 | Present Simple | Present Continuous |
@@ -526,7 +527,7 @@ Present Continuous используется для описания происх
 | The flowers smell nice. | She's smelling the flowers. |
 | You look tired. | You're looking at me. |
 | He is rude. | He is being rude. |
-
+| I feel tired. | I'm feeling tired today. |
 
 <h3>Exercise: listen and write (Simple vs Continuous)</h3>
 <div id="control_simple_continuous"></div>
@@ -542,6 +543,7 @@ Present Continuous позволяет описывать происходяще�
 * что они держат в руках;
 * что происходит вокруг них.
 
+Примеры:
 * *A woman is wearing a red dress. She's holding a cup of coffee.*
 * *A man is sitting on a bench. He's reading a newspaper.*
 * *Two children are playing football, and their mother is watching them.*
@@ -707,7 +709,7 @@ const exercises_present_continuous_temporary_situations = [
     ["I'm helping my brother with his new shop this month.", "В этом месяце я помогаю брату с его новым магазином."],
     ["We're living in a hotel until Friday.", "Мы живём в отеле до пятницы."],
     ["She's using her old phone for now.", "Пока она пользуется своим старым телефоном."],
-    ["They're staying in Spain for the summer.", "Они остаются в Испании на лето."],
+    ["They're staying in Spain for the summer.", "Они остаются в Испании на лето./Они проводят лето в Испании"],
     ["I'm taking a break from work this month.", "В этом месяце я отдыхаю от работы."],
     ["He's looking for a job.", "Он ищет работу."],
     ["We're painting our flat this week.", "На этой неделе мы красим квартиру."],
@@ -766,10 +768,10 @@ const exercises_present_continuous_simple_vs_continuous = [
     ["My brother plays football on Sundays. He's playing now.", "Мой брат играет в футбол по воскресеньям. Сейчас он играет."],
     ["I have a car. I'm having trouble with it today.", "У меня есть машина. Сегодня у меня с ней проблемы."],
     ["I think you're right. I'm thinking about your idea.", "Я думаю, что ты прав. Я обдумываю твою идею."],
-    ["I see your house. I'm seeing your sister tonight.", "Я вижу твой дом. Сегодня вечером я встречаюсь с твоей сестрой."],
+    ["I can see Anna from here. I'm seeing her again tomorrow.","Я вижу Анну отсюда. Завтра я снова с ней встречаюсь."],
     ["The soup smells nice. She's smelling it now.", "Суп приятно пахнет. Она сейчас его нюхает."],
-    ["The cake tastes good. He's tasting it now.", "Торт вкусный. Он сейчас его пробует."],
-    ["You look tired. You're looking at the screen all the time today.", "Ты выглядишь уставшим. Ты сегодня всё время смотришь на экран."],
+    ["I'm tasting the soup. It tastes really good.", "Я пробую суп. Он очень вкусный."],
+    ["You look tired. What are you looking at?", "Ты выглядишь уставшим. На что ты смотришь?"],
     ["He's usually polite, but he's being rude today.", "Обычно он вежливый, но сегодня ведёт себя грубо."],
     ["I'm reading the instructions, but I don't understand them.", "Я читаю инструкцию, но не понимаю её."],
     ["I'm looking for my phone. I don't know where it is.", "Я ищу телефон. Не знаю, где он."],
