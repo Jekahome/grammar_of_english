@@ -146,38 +146,40 @@ class PracticeYourPlans {
         let question_5 = example[6];
         let nouns = example[7];
 
+        const icon_listen = '<svg width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor" data-d-component="icon" style="color: var(--color-text-secondary); font-size: 16px;"><path d="M4 15.8333V17.1667C4 18.4553 5.04467 19.5 6.33333 19.5C6.70152 19.5 7 19.2015 7 18.8333V14.1667C7 13.7985 6.70152 13.5 6.33333 13.5C5.04467 13.5 4 14.5447 4 15.8333ZM2 12.5C2 6.97715 6.47715 2.5 12 2.5C17.5228 2.5 22 6.97715 22 12.5V17.1667C22 19.5599 20.0599 21.5 17.6667 21.5C16.1939 21.5 15 20.3061 15 18.8333V14.1667C15 12.6939 16.1939 11.5 17.6667 11.5C18.523 11.5 19.3214 11.7484 19.9936 12.1771C19.8242 7.90854 16.3101 4.5 12 4.5C7.68986 4.5 4.17583 7.90854 4.0064 12.1771C4.6786 11.7484 5.47696 11.5 6.33333 11.5C7.80609 11.5 9 12.6939 9 14.1667V18.8333C9 20.3061 7.80609 21.5 6.33333 21.5C3.9401 21.5 2 19.5599 2 17.1667V12.5ZM20 15.8333C20 14.5447 18.9553 13.5 17.6667 13.5C17.2985 13.5 17 13.7985 17 14.1667V18.8333C17 19.2015 17.2985 19.5 17.6667 19.5C18.9553 19.5 20 18.4553 20 17.1667V15.8333Z" fill="currentColor"></path></svg>';
+
         let control = `
             Use the verb <b><i>"${origin}"</i></b> with the nouns:<br> ${nouns.join(", ")}<br><br>
              
-            <span class="icon play-btn-1-${this.#el_exercise_control.id}">⏯️ (What are you doing now?) </span></br></br>
+            <span class="icon play-btn-1-${this.#el_exercise_control.id}">${icon_listen} (What are you doing now?) </span></br></br>
             <span class="icon help-btn-1-${this.#el_exercise_control.id}">🔎 </span> For example: <i>${question_1[1]}</i>
             <span class="text-span" id="clue-easy-1-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> (для формы ${question_1[0]})</span></br></br>
             <span class="icon mic-btn-1-${this.#el_exercise_control.id}">🎙️ say </span></br><br>
             <textarea name="answer" id="answer-1-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-1-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-2-${this.#el_exercise_control.id}">⏯️ (What do you usually do every day?) </span></br></br>
+            <span class="icon play-btn-2-${this.#el_exercise_control.id}">${icon_listen} (What do you usually do every day?) </span></br></br>
             <span class="icon help-btn-2-${this.#el_exercise_control.id}">🔎 </span> For example: <i>${question_2[1]}</i>
             <span class="text-span" id="clue-easy-2-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> (для формы ${question_2[0]})</span></br></br>
             <span class="icon mic-btn-2-${this.#el_exercise_control.id}">🎙️ say </span></br><br>
             <textarea name="answer" id="answer-2-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-2-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-3-${this.#el_exercise_control.id}">⏯️ (What did you do yesterday?) </span></br></br>
+            <span class="icon play-btn-3-${this.#el_exercise_control.id}">${icon_listen} (What did you do yesterday?) </span></br></br>
             <span class="icon help-btn-3-${this.#el_exercise_control.id}">🔎 </span> For example: <i>${question_3[1]}</i>
             <span class="text-span" id="clue-easy-3-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> для формы (${question_3[0]})</span></br></br>
             <span class="icon mic-btn-3-${this.#el_exercise_control.id}">🎙️ say </span></br><br>
             <textarea name="answer" id="answer-3-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-3-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-4-${this.#el_exercise_control.id}">⏯️ (What are you going to do tomorrow?) </span></br></br>
+            <span class="icon play-btn-4-${this.#el_exercise_control.id}">${icon_listen} (What are you going to do tomorrow?) </span></br></br>
             <span class="icon help-btn-4-${this.#el_exercise_control.id}">🔎 </span> For example: <i>${question_4[1]}</i>
             <span class="text-span" id="clue-easy-4-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> для формы (${question_4[0]})</span></br></br>
             <span class="icon mic-btn-4-${this.#el_exercise_control.id}">🎙️ say </span></br><br>
             <textarea name="answer" id="answer-4-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-4-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-5-${this.#el_exercise_control.id}">⏯️ What are your plans for today?) </span></br></br>
+            <span class="icon play-btn-5-${this.#el_exercise_control.id}">${icon_listen} What are your plans for today?) </span></br></br>
             <span class="icon help-btn-5-${this.#el_exercise_control.id}">🔎 </span> For example: <i>${question_5[1]}</i>
             <span class="text-span" id="clue-easy-5-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> для формы (${question_5[0]})</span></br></br>
             <span class="icon mic-btn-5-${this.#el_exercise_control.id}">🎙️ say </span></br><br>
