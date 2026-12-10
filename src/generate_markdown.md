@@ -12,9 +12,9 @@
     <option value="adverbs">adverbs</option>
     <option value="adjective">adjective</option>
     <option value="preposition">preposition</option>
-    <option value="irregular_verbs">irregular_verbs</option>
+    <option value="irregular_verbs">irregular verbs</option>
 </select>
-<button onclick="show()">show</button>
+<button onclick="show()">show</button><br>
 <textarea id="result" rows="25" cols="160"></textarea>
 
 
@@ -25,12 +25,10 @@ function arrayToMarkdownTable(arr, headers = []) {
     throw new TypeError("❌ Ожидался массив (Array) в аргументе arr");
   }
 
-  // Проверим, что это массив массивов
   if (!arr.every(Array.isArray)) {
     throw new TypeError("❌ Ожидался массив массивов (двумерный Array)");
   }
 
-  // Если передали заголовки — используем, иначе создаём фиктивные
   const headerRow = headers.length
     ? `| ${headers.join(" | ")} |`
     : `| ${arr[0].map((_, i) => `col${i + 1}`).join(" | ")} |`;
@@ -39,10 +37,15 @@ function arrayToMarkdownTable(arr, headers = []) {
     headers.length ? headers : arr[0]
   ).map(() => "---").join(" | ")} |`;
 
-  const rows = arr.map(row => `| ${row.join(" | ")} |`);
+  const rows = arr.map(row => {
+    const cells = row.map(cell =>
+      Array.isArray(cell) ? cell.join("<br>") : cell
+    );
+    return `| ${cells.join(" | ")} |`;
+  });
+
   return [headerRow, separator, ...rows].join("\n");
 }
-
 // ----------------------------------------------------------------------------------
 
 function show(){
@@ -69,7 +72,7 @@ function show(){
             headers = ["Preposition", "Translate", "Frequency", "Example"];
             break;
         case "irregular_verbs": 
-            headers = ["i,you,we,they", "3rd person (he,she,it)", "Present participle","Past tense", "Past participle", "Translate", "Frequency"];
+            headers = ["i,you,we,they", "3rd person (he,she,it)", "Present participle","Past tense", "Past participle", "Translate", "Frequency", "Example"];
             break;
 
     }  
@@ -77,7 +80,7 @@ function show(){
    result.textContent += arrayToMarkdownTable(datasets[key], headers);
 }
 
-let datasets = [];
+let datasets = {};
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {

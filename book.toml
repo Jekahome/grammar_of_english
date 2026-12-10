@@ -18,6 +18,7 @@ additional-js = [
     "src/js/practice2.js",
     "src/js/practice3.js",
     "src/js/practice_words.js",
+    "src/js/practice_words_associations.js",
     "src/js/practice_your_plans.js",
     "src/js/editorVoice.js",
     "src/js/editor_symbol.js",

@@ -54,6 +54,7 @@
   - [Irregular verbs](A2/Irregular_verbs.md)
   - [Possessive pronouns mine, yours, ours, theirs, his, hers, its](A2/Possessive_pronouns_mine,yours,ours,theirs,his,hers,its.md)
   - [Reflexive pronouns]()
+  - [Словообразования и аффиксы](A2/Suffixes.md)
   - [Страдательный залог (Passive voice)]()
   - [Условные предложения (Conditional Sentences (1, 2)]()
   - [Употребление инфинита и герундия (Verb + Ing or to-infinitive)]()

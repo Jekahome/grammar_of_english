@@ -12,6 +12,9 @@
 * *There are three books on the table. — На столе имеется/есть три книги.*
 * *There are 20 theatres in the city. — В этом городе имеется 20 театров.*
 
+> Доп. источник:
+> [englishplan.ru](https://englishplan.ru/grammar/there-is-there-are-2/)
+
 ## Измение по времени
 * для будущего времени *there will be*
 * для прошлого времени *there was / there were*

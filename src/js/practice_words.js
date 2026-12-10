@@ -17,6 +17,8 @@ class PracticeWords {
     #menu_parts_of_speech = "nouns";
     to_en = true;
     #show_help = true;
+    #show_help_all_answer_value_options = true;
+    #show_help_all_translation_options = true;
  
     constructor({el_listen_and_write, el_exercise_control, el_menu_words, el_pixel, editor_symbol, to_en=true}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -84,136 +86,235 @@ class PracticeWords {
         if (this.to_en){
             switch (this.#menu_parts_of_speech) {
                 case "nouns": 
-                    origin = example[3];// ru
-                    origin2 = example2[3];
-                    origin3 = example3[3];
-                    
-                    sentence_help = example[5];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[3];// ru
+                        origin2 = example2[3];
+                        origin3 = example3[3];
+                    }else{
+                        let answer_arr = example[3].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[3].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[3].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[5][0];
                     const slice_nouns = example.slice(0, 2).filter((val) => val !== "");
                     word_help = slice_nouns[Math.floor(Math.random() * slice_nouns.length)];
                     break;
                 case "verbs":
-                    origin = example[6];
-                    origin2 = example2[6];
-                    origin3 = example3[6];
-                    sentence_help = example[8];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[6];
+                        origin2 = example2[6];
+                        origin3 = example3[6];
+                    }else{
+                        let answer_arr = example[6].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[6].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[6].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[8][0];
                     const slice_verbs = example.slice(0, 5).filter((val) => val !== "");
                     word_help = slice_verbs[Math.floor(Math.random() * slice_verbs.length)];
                     break;
                 case "irregular_verbs":
-                    origin = example[5];
-                    origin2 = example2[5];
-                    origin3 = example3[5];
-                    sentence_help = example[7];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[5];
+                        origin2 = example2[5];
+                        origin3 = example3[5];
+                    }else{
+                        let answer_arr = example[5].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[5].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[5].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[7][0];
                     const slice_irregular_verbs = example.slice(0, 5).filter((val) => val !== "");
                     word_help = slice_irregular_verbs[Math.floor(Math.random() * slice_irregular_verbs.length)];
                     break;
                 case "adverbs":
-                    origin = example[1];
-                    origin2 = example2[1];
-                    origin3 = example3[1];
-                    sentence_help = example[3];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[1];
+                        origin2 = example2[1];
+                        origin3 = example3[1];
+                    }else{
+                        let answer_arr = example[1].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[1].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[1].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[3][0];
                     word_help = example[0];
                     break;
                 case "adjectives":
-                    origin = example[3];
-                    origin2 = example2[3];
-                    origin3 = example3[3];
-                    sentence_help = example[5];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[3];// ru
+                        origin2 = example2[3];
+                        origin3 = example3[3];
+                    }else{
+                        let answer_arr = example[3].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[3].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[3].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[5][0];
                     const slice_adjectives = example.slice(0, 5).filter((val) => val !== "");
                     word_help = slice_adjectives[Math.floor(Math.random() * slice_adjectives.length)];
                     break;
                 case "prepositions":
-                    origin = example[1];
-                    origin2 = example2[1];
-                    origin3 = example3[1];
-                    sentence_help = example[3];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[1];
+                        origin2 = example2[1];
+                        origin3 = example3[1];
+                    }else{
+                        let answer_arr = example[1].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[1].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[1].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[3][0];
                     word_help = example[0];
                     break;
                 case "pronouns":
-                    origin = example[1];
-                    origin2 = example2[1];
-                    origin3 = example3[1];
-                    sentence_help = example[3];
+                    if (this.#show_help_all_answer_value_options){
+                        origin = example[1];
+                        origin2 = example2[1];
+                        origin3 = example3[1];
+                    }else{
+                        let answer_arr = example[1].split(',');
+                        origin = answer_arr[Math.floor(Math.random() * answer_arr.length)];  
+                        let answer2_arr = example2[1].split(',');
+                        origin2 = answer2_arr[Math.floor(Math.random() * answer2_arr.length)]; 
+                        let answer3_arr = example3[1].split(',');
+                        origin3 = answer3_arr[Math.floor(Math.random() * answer3_arr.length)]; 
+                    }
+                    sentence_help = example[3][0];
                     word_help = example[0];
                     break;  
             } 
         }else{
             switch (this.#menu_parts_of_speech) {
                 case "nouns": 
-                    say_for_ru = example[5];
+                    say_for_ru = example[5][0];
                     const noun_variants1 = example.slice(0, 2).filter(val => val !== "");
                     answer_ru = example[Math.floor(Math.random() * noun_variants1.length)];
-                    origin = `${answer_ru}  (<i>${example[5]}<i>)`;// en
+                    origin = `${answer_ru}  (<i>${example[5].join(' ')}<i>)`;// en
                     const noun_variants2 = example2.slice(0, 2).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * noun_variants2.length)]} (<i>${example2[5]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * noun_variants2.length)]} (<i>${example2[5].join(' ')}</i>)`;
                     const noun_variants3 = example3.slice(0, 2).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * noun_variants3.length)]} (<i>${example3[5]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * noun_variants3.length)]} (<i>${example3[5].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[3];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[3];// all
+                    }else{
+                        let q_arr = example[3].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
+                     
                     break;
                 case "verbs":
-                    say_for_ru = example[8];
+                    //const verb_variants = example[8].filter(val => val !== "");
+                    say_for_ru = example[8][0];
                     const verb_variants1 = example.slice(0, 5).filter(val => val !== "");
                     answer_ru = example[Math.floor(Math.random() * verb_variants1.length)];
-                    origin = `${answer_ru}  (<i>${example[8]}</i>)`;
+                    origin = `${answer_ru}  (<i>${example[8].join(' ')}</i>)`;
                     const verb_variants2 = example2.slice(0, 5).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * verb_variants2.length)]}  (<i>${example2[8]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * verb_variants2.length)]}  (<i>${example2[8].join(' ')}</i>)`;
                     const verb_variants3 = example3.slice(0, 5).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * verb_variants3.length)]}  (<i>${example3[8]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * verb_variants3.length)]}  (<i>${example3[8].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[6];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[6];
+                    }else{
+                        let q_arr = example[6].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
                     break;
                 case "irregular_verbs":
-                    say_for_ru = example[7];
+                    say_for_ru = example[7][0];
                     const iverb_variants1 = example.slice(0, 5).filter(val => val !== "");
                     answer_ru = example[Math.floor(Math.random() * iverb_variants1.length)];
-                    origin = `${answer_ru}  (<i>${example[7]}</i>)`;
+                    origin = `${answer_ru}  (<i>${example[7].join(' ')}</i>)`;
                     const iverb_variants2 = example2.slice(0, 5).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * iverb_variants2.length)]}  (<i>${example2[7]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * iverb_variants2.length)]}  (<i>${example2[7].join(' ')}</i>)`;
                     const iverb_variants3 = example3.slice(0, 5).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * iverb_variants3.length)]}  (<i>${example3[7]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * iverb_variants3.length)]}  (<i>${example3[7].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[5];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[5];
+                    }else{
+                        let q_arr = example[5].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
                     break;
                 case "adverbs":
-                    say_for_ru = example[3];
+                    say_for_ru = example[3][0];
                     answer_ru = example[0];
-                    origin = `${example[0]}  (<i>${example[3]}</i>)`;
-                    origin2 = `${example2[0]}  (<i>${example2[3]}</i>)`;
-                    origin3 = `${example3[0]}  (<i>${example3[3]}</i>)`;
+                    origin = `${example[0]}  (<i>${example[3].join(' ')}</i>)`;
+                    origin2 = `${example2[0]}  (<i>${example2[3].join(' ')}</i>)`;
+                    origin3 = `${example3[0]}  (<i>${example3[3].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[1];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[1];
+                    }else{
+                        let q_arr = example[1].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
                     break;
                 case "adjectives":
                     say_for_ru = example[5];
                     const adjectives_variants1 = example.slice(0, 3).filter(val => val !== "");
                     answer_ru = example[Math.floor(Math.random() * adjectives_variants1.length)];
-                    origin = `${answer_ru}  (<i>${example[5]}</i>)`;
+                    origin = `${answer_ru}  (<i>${example[5].join(' ')}</i>)`;
                     const adjectives_variants2 = example2.slice(0, 3).filter(val => val !== "");
-                    origin2 = `${example2[Math.floor(Math.random() * adjectives_variants2.length)]}  (<i>${example2[5]}</i>)`;
+                    origin2 = `${example2[Math.floor(Math.random() * adjectives_variants2.length)]}  (<i>${example2[5].join(' ')}</i>)`;
                     const adjectives_variants3 = example3.slice(0, 3).filter(val => val !== "");
-                    origin3 = `${example3[Math.floor(Math.random() * adjectives_variants3.length)]}  (<i>${example3[5]}</i>)`;
+                    origin3 = `${example3[Math.floor(Math.random() * adjectives_variants3.length)]}  (<i>${example3[5].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[3];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[3];
+                    }else{
+                        let q_arr = example[3].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
                     break;
                 case "prepositions":
                     say_for_ru = example[3];
                     answer_ru = example[0];
-                    origin = `${example[0]}  (<i>${example[3]}</i>)`;
-                    origin2 = `${example2[0]}  (<i>${example2[3]}</i>)`;
-                    origin3 = `${example3[0]}  (<i>${example3[3]}</i>)`;
+                    origin = `${example[0]}  (<i>${example[3].join(' ')}</i>)`;
+                    origin2 = `${example2[0]}  (<i>${example2[3].join(' ')}</i>)`;
+                    origin3 = `${example3[0]}  (<i>${example3[3].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[1];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[1];
+                    }else{
+                        let q_arr = example[1].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
                     break;
                 case "pronouns":
                     say_for_ru = example[3];
                     answer_ru = example[0];
-                    origin = `${example[0]} (<i>${example[3]}</i>)`;
-                    origin2 = `${example2[0]} (<i>${example2[3]}</i>)`;
-                    origin3 = `${example3[0]} (<i>${example3[3]}</i>)`;
+                    origin = `${example[0]} (<i>${example[3].join(' ')}</i>)`;
+                    origin2 = `${example2[0]} (<i>${example2[3].join(' ')}</i>)`;
+                    origin3 = `${example3[0]} (<i>${example3[3].join(' ')}</i>)`;
                     sentence_help = '';
-                    word_help = example[1];
+                    if (this.#show_help_all_translation_options){
+                        word_help = example[1];
+                    }else{
+                        let q_arr = example[1].split(',');
+                        word_help = q_arr[Math.floor(Math.random() * q_arr.length)];                        
+                    }
                     break;  
             } 
         }
@@ -362,12 +463,24 @@ class PracticeWords {
             <option value="pronouns">pronouns</option>
         </select>
         ${this.to_en ? `
-            <label>
+            <label title="скрыть слово задания">
                 <input type="checkbox" id="show_help_${this.to_en}"
                     ${this.#show_help ? 'checked' : ''}>
-                Show word and example
+                show the task words  
             </label>
-        ` : ''}
+            <label title="показывать все варианты значений ответа">
+                <input type="checkbox" id="show_help_all_answer_value_options_${this.to_en}"
+                    ${this.#show_help_all_answer_value_options ? 'checked' : ''}>
+                show all answer value options
+            </label>
+        ` : 
+        `
+            <label title="ограничить задание одним случайным значением или показать все значения слова">
+                <input type="checkbox" id="show_help_all_translation_options_${this.to_en}"
+                    ${this.#show_help_all_translation_options ? 'checked' : ''}>
+                show all translation options
+            </label>
+        `}
         <hr><br>
         `);
 
@@ -405,6 +518,23 @@ class PracticeWords {
                 if (help) {
                     help.hidden = !this.#show_help;
                 }
+            });
+
+            const checkbox2 = this.#el_menu_words.querySelector(
+                `#show_help_all_answer_value_options_${this.to_en}`
+            );
+
+            checkbox2.addEventListener('change', (e) => {
+                this.#show_help_all_answer_value_options = e.target.checked;
+            });
+
+        }else{
+            const checkbox = this.#el_menu_words.querySelector(
+                `#show_help_all_translation_options_${this.to_en}`
+            );
+
+            checkbox.addEventListener('change', (e) => {
+                this.#show_help_all_translation_options = e.target.checked;
             });
         }
     }
@@ -459,7 +589,6 @@ class PracticeWords {
                     } else if (score > 0) {
                         color = '#aadd44';
                     }
-
                     return `<td style="background-color: ${color};" title="${info}">${score}</td>`;
                 })
                 .join('');
@@ -474,21 +603,16 @@ class PracticeWords {
 
     getNextExerciseIndex() {
         const total = this.#exercises_listen_and_write.length;
-
         if (total === 0 || this.isCompleted()) {
             return -1;
         }
-
         let index = this.#index_listen_and_write;
-
         for (let i = 0; i < total; i++) {
             index = (index + 1) % total;
-
             if (this.#results[index] <= 0) {
                 return index;
             }
         }
-
         return -1;
     }
 
