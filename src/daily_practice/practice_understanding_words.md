@@ -112,6 +112,7 @@ Paul Nation выделяет четыре нити (four strands) работы �
 let g_practice_en = null;
 let g_practice_ru = null;
 let g_practice_associations = null;
+let g_practice_meanings = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -153,7 +154,6 @@ document.addEventListener('DOMContentLoaded', async () => {
         });
         g_practice_associations.genExercisesListenAndWrite(); 
 }
-         
     } catch (error) {
         console.error("Error build:", error);
     }
@@ -171,4 +171,5 @@ function checkAnswerAssociations(value){
     value = textNormalize(value);
     return value==g_practice_associations.getAnswer();
 }
+
 </script>    

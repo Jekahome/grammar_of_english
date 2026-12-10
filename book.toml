@@ -23,7 +23,7 @@ additional-js = [
     "src/js/editorVoice.js",
     "src/js/editor_symbol.js",
     "src/js/listen.js",
-    "src/js/avatar_expressions.js",    
+    "src/js/avatar_expressions.js",   
     "src/js/avatar.js",
     "src/js/characters/tom.js",
     "src/js/characters/sophie.js",

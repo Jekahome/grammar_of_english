@@ -468,7 +468,7 @@ class PracticeWords {
                     ${this.#show_help ? 'checked' : ''}>
                 show the task words  
             </label>
-            <label title="показывать все варианты значений ответа">
+            <label title="показывать все варианты значений ответа или один случайный">
                 <input type="checkbox" id="show_help_all_answer_value_options_${this.to_en}"
                     ${this.#show_help_all_answer_value_options ? 'checked' : ''}>
                 show all answer value options
