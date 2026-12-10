@@ -47,7 +47,6 @@ body {
 }
 
 .editor_symbol {
-    
     padding: 5px;
     border: 3px solid #c5c6cb;
     border-radius: 2px;
@@ -55,7 +54,7 @@ body {
     line-height: 40px;
     font-size: 10;
     cursor: text;
-    width: 100%;
+    width: 99%;
 }
 .space-card {
     display: inline-block;
@@ -208,4 +207,80 @@ body {
     font-style: italic;
     margin-left: 8px;
     line-height: 1.8;
+}
+
+
+
+
+/*Exercise: Correct vs. Incorrect*/
+.pci { margin: 1rem 0; }
+.pci-item { padding: .65rem 0; border-bottom: 1px solid var(--table-border-color, #8885); }
+.pci-line { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto minmax(0, 1fr) auto; align-items: center; gap: .4rem; }
+.pci-line textarea { box-sizing: border-box; width: 100%; min-width: 0; font: inherit; color: inherit; background: transparent; border: 1px solid #8888; border-radius: 4px; padding: .35rem; resize: vertical; }
+.pci-line button { display: inline-flex; align-items: center; justify-content: center; padding: .3rem; background: transparent; color: inherit; border: 0; cursor: pointer; }
+.pci-line button svg { width: 18px; height: 18px; pointer-events: none; }
+.pci-line button:disabled { opacity: .4; cursor: default; }
+.pci-message { margin: .35rem 0 0; font-size: .9em; overflow-wrap: anywhere; }
+.pci-message:empty { display: none; }
+.pci-correct { color: #26854a; }
+.pci-incorrect { color: #c54b42; }
+.pci-buttons { display: flex; justify-content: flex-end; gap: .5rem; margin: .8rem 0; }
+.pci-buttons button { padding: .4rem 1rem; cursor: pointer; }
+.pci .practice-progress-track { height: 4px; background: #8884; border-radius: 4px; }
+.pci .practice-progress-bar { height: 4px; background: #299764; border-radius: 4px; }
+.pci .practice-progress-text { text-align: right; font-size: .85em; margin-top: .3rem; }
+.pci-statistics { overflow-x: auto; margin-top: 1rem; }
+
+
+/* Grammar performance — scoped to this practice only */
+.pci .pci-statistics {
+    box-sizing: border-box;
+    margin: 1.5rem 0;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--table-border-color, #8885);
+    border-radius: 12px;
+    color: inherit;
+    overflow: visible;
+}
+.pci .pci-stats-title, .pci .pci-chart-title {
+    margin: 0 0 1rem;
+    font-weight: 600;
+    color: inherit;
+}
+.pci .pci-stats-title { font-size: 1.2em; }
+.pci .pci-chart-title { font-size: 1em; }
+.pci .pci-stats-table-wrap { overflow-x: auto; }
+.pci table.pci-stats-table {
+    display: table;
+    width: 100%;
+    min-width: 580px;
+    margin: 0 !important;
+    border-collapse: collapse;
+    font-size: .88em;
+    font-variant-numeric: tabular-nums;
+}
+.pci .pci-stats-table th, .pci .pci-stats-table td {
+    padding: .65rem .55rem;
+    border: 0;
+    border-bottom: 1px solid var(--table-border-color, #8884);
+    text-align: center;
+    background: transparent;
+}
+.pci .pci-stats-table th { font-weight: 600; background: #8881; }
+.pci .pci-stats-table tr { background: transparent; }
+.pci .pci-stats-table th:first-child, .pci .pci-stats-table td:first-child { text-align: left; }
+.pci .pci-stats-table th:not(:first-child) { white-space: normal; }
+.pci .pci-accuracy-chart { margin-top: 1.25rem; padding-top: 1.25rem; border-top: 1px solid var(--table-border-color, #8884); }
+.pci .pci-accuracy-item { margin-bottom: .95rem; }
+.pci .pci-accuracy-item:last-child { margin-bottom: 0; }
+.pci .pci-accuracy-label { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: .35rem; font-size: .9em; }
+.pci .pci-accuracy-value { font-weight: 600; font-variant-numeric: tabular-nums; }
+.pci .pci-accuracy-track { height: 7px; background: #8883; border-radius: 8px; overflow: hidden; }
+.pci .pci-accuracy-bar { height: 100%; border-radius: inherit; background: currentColor; }
+.pci .pci-level-high { color: #299764; }
+.pci .pci-level-medium { color: #c28a24; }
+.pci .pci-level-low { color: #d65b55; }
+.pci .pci-level-neutral { color: inherit; }
+@media (max-width: 600px) {
+    .pci .pci-statistics { padding: .85rem; }
 }

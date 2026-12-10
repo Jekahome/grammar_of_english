@@ -23,7 +23,7 @@ To be:
 * He/She/It - is
 * We/You/They - are
 
-### Когда используется Present Simple
+## Когда используется Present Simple
 
 
 1. Habits and routines — привычки и регулярные действия
@@ -77,7 +77,7 @@ To be:
 
 
 
-### Формы глагола
+## Формы глагола
 
 В английском языке у большинства смысловых глаголов выделяют пять основных грамматических форм.
 
@@ -112,7 +112,7 @@ To be:
 ...
 
 
-### Образование окончаний -s, -es, -ies
+## Образование окончаний -s, -es, -ies
 
 Окончание `-s` добавляется к большинству глаголов:
  
@@ -177,7 +177,7 @@ To be:
 
 
 
-### 3rd Person Singular
+## 3rd Person Singular
 
 Третье лицо — это не только местоимения `he`, `she`, `it`, но и имена людей, названия животных, предметов и другие существительные **в единственном числе**.
 
@@ -198,7 +198,7 @@ To be:
 <div id="control_third_person_singular"></div>
 <div id="listen_and_write_third_person_singular"></div>
 
-### Три грамматические модели Present Simple
+## Три грамматические модели Present Simple
 
 
 **Model 1 — Ordinary verbs**. Используем вспомогательные глаголы do / does.
@@ -242,7 +242,7 @@ To be:
 | She can swim.  | She can't swim.         | Can she swim?        |
 
 
-### Глагол have
+## Глагол have
 
 
 В современном английском необходимо освоить две распространённые модели.
@@ -532,7 +532,6 @@ Never уже содержит отрицательное значение, по�
 --- 
 
 
-
 <h2>Exercise: listen and write (Daily routines)</h2>
 <div id="control_daily_routines"></div>
 <div id="listen_and_write_daily_routines"></div>
@@ -556,6 +555,10 @@ Never уже содержит отрицательное значение, по�
 <h2>Exercise: listen and write (All)</h2>
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
+
+
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
 
 
 ---
@@ -600,6 +603,7 @@ const exercises_present_simple_routines = [
     ["I call my parents every evening.", "Я звоню родителям каждый вечер."],
     ["We spend Sundays at home.", "Мы проводим воскресенья дома."]
 ];
+
 
 const exercises_present_simple_third_person = [
     ["My brother works in a shop.", "Мой брат работает в магазине."],
@@ -847,7 +851,352 @@ const exercises_present_simple_mixed_dialogues = [
     ["I don't cook much. My husband usually cooks dinner.", "Я мало готовлю. Обычно ужин готовит мой муж."],
     ["We live near the park. We go there every Sunday.", "Мы живём рядом с парком. Мы ходим туда каждое воскресенье."]
 ];
-  
+
+/*
+[
+    "Incorrect sentence",
+    "Correct sentence",
+    "Error explanation",
+    "Error type"
+]
+*/
+const exercises_present_simple_incorrect = [
+    // missing_s
+    ["She feel happy at home.", "She feels happy at home.", "С she используется feels, а не feel.", "missing_s"],
+    ["She always say thank you.", "She always says thank you.", "С she в утвердительном Present Simple используется says, а не say.", "missing_s"],
+    ["School finish at three.", "School finishes at three.", "Подлежащее School — третье лицо единственного числа. В утвердительном Present Simple нужна форма finishes, а не finish.", "missing_s"],
+    ["She speak two languages.", "She speaks two languages.", "Подлежащее She — третье лицо единственного числа. В утвердительном Present Simple нужна форма speaks, а не speak.", "missing_s"],
+    ["My son loves football. He play every weekend.", "My son loves football. He plays every weekend.", "С he используется plays, а не play.", "missing_s"],
+    ["My daughter love animals.", "My daughter loves animals.", "My daughter — третье лицо единственного числа: loves, а не love.", "missing_s"],
+    ["She wear glasses when she reads.", "She wears glasses when she reads.", "Подлежащее She — третье лицо единственного числа. В утвердительном Present Simple нужна форма wears, а не wear.", "missing_s"],
+    ["She need a new phone.", "She needs a new phone.", "С she используется needs, а не need.", "missing_s"],
+    ["My brother work in a shop.", "My brother works in a shop.", "Подлежащее My brother — третье лицо единственного числа. В утвердительном Present Simple нужна форма works, а не work.", "missing_s"],
+    ["He hate getting up early.", "He hates getting up early.", "С he используется hates, а не hate.", "missing_s"],
+    ["I don't cook much. My husband usually cook dinner.", "I don't cook much. My husband usually cooks dinner.", "My husband — третье лицо единственного числа: cooks.", "missing_s"],
+    ["We have a dog. It sleep in the kitchen.", "We have a dog. It sleeps in the kitchen.", "С it используется sleeps, а не sleep.", "missing_s"],
+    ["This soup taste good.", "This soup tastes good.", "This soup — единственное число (it). Используется tastes.", "missing_s"],
+    ["It get cold at night.", "It gets cold at night.", "Подлежащее It — третье лицо единственного числа. В утвердительном Present Simple нужна форма gets, а не get.", "missing_s"],
+    ["My dog sleep on the sofa.", "My dog sleeps on the sofa.", "Подлежащее My dog — третье лицо единственного числа. В утвердительном Present Simple нужна форма sleeps, а не sleep.", "missing_s"],
+    ["This shop sell fresh fruit.", "This shop sells fresh fruit.", "Подлежащее This shop — третье лицо единственного числа. В утвердительном Present Simple нужна форма sells, а не sell.", "missing_s"],
+    ["The next bus come in ten minutes.", "The next bus comes in ten minutes.", "Подлежащее The next bus — третье лицо единственного числа. В утвердительном Present Simple нужна форма comes, а не come.", "missing_s"],
+    ["I live near work, but my sister live far away.", "I live near work, but my sister lives far away.", "My sister — третье лицо единственного числа: lives.", "missing_s"],
+    ["She think the film is funny.", "She thinks the film is funny.", "С she используется thinks, а не think.", "missing_s"],
+    ["The film begin at seven tonight.", "The film begins at seven tonight.", "Подлежащее The film — третье лицо единственного числа. В утвердительном Present Simple нужна форма begins, а не begin.", "missing_s"],
+    ["He draw pictures of animals.", "He draws pictures of animals.", "Подлежащее He — третье лицо единственного числа. В утвердительном Present Simple нужна форма draws, а не draw.", "missing_s"],
+    ["She go to the gym three times a week.", "She goes to the gym three times a week.", "С she глагол go принимает форму goes.", "missing_s"],
+    ["This company make cars.", "This company makes cars.", "Подлежащее This company — третье лицо единственного числа. В утвердительном Present Simple нужна форма makes, а не make.", "missing_s"],
+    ["Tom take his daughter to school.", "Tom takes his daughter to school.", "Подлежащее Tom — третье лицо единственного числа. В утвердительном Present Simple нужна форма takes, а не take.", "missing_s"],
+    ["My sister live near the sea.", "My sister lives near the sea.", "Подлежащее My sister — третье лицо единственного числа. В утвердительном Present Simple нужна форма lives, а не live.", "missing_s"],
+    ["He usually get home before seven.", "He usually gets home before seven.", "С he в утвердительном Present Simple используется gets, а не get.", "missing_s"],
+    ["She know my family.", "She knows my family.", "С she используется knows, а не know.", "missing_s"],
+    ["Water freeze at zero degrees Celsius.", "Water freezes at zero degrees Celsius.", "Подлежащее Water — третье лицо единственного числа. В утвердительном Present Simple нужна форма freezes, а не freeze.", "missing_s"],
+    ["Anna get up at six.", "Anna gets up at six.", "Подлежащее Anna — третье лицо единственного числа. В утвердительном Present Simple нужна форма gets, а не get.", "missing_s"],
+    ["The bus stop near my house.", "The bus stops near my house.", "Подлежащее The bus — третье лицо единственного числа. В утвердительном Present Simple нужна форма stops, а не stop.", "missing_s"],
+    ["She look tired today.", "She looks tired today.", "С she используется looks, а не look.", "missing_s"],
+    ["My husband work in a bank.", "My husband works in a bank.", "Подлежащее My husband — третье лицо единственного числа. В утвердительном Present Simple нужна форма works, а не work.", "missing_s"],
+    ["He forget his keys all the time.", "He forgets his keys all the time.", "Подлежащее He — третье лицо единственного числа. В утвердительном Present Simple нужна форма forgets, а не forget.", "missing_s"],
+    ["Does she work on Sundays? No, she doesn't. She work on Saturdays.", "Does she work on Sundays? No, she doesn't. She works on Saturdays.", "С she используется works, а не work.", "missing_s"],
+    ["The sun rise in the east.", "The sun rises in the east.", "Подлежащее The sun — третье лицо единственного числа. В утвердительном Present Simple нужна форма rises, а не rise.", "missing_s"],
+    ["I like dogs, but my daughter like cats.", "I like dogs, but my daughter likes cats.", "My daughter — третье лицо единственного числа: likes.", "missing_s"],
+
+    // unnecessary_s
+    ["I lives in a small town.", "I live in a small town.", "С подлежащим I в Present Simple используется базовая форма глагола без окончания -s: live.", "unnecessary_s"],
+    ["I prefers tea to coffee.", "I prefer tea to coffee.", "С I используется prefer, а не prefers.", "unnecessary_s"],
+    ["I writes new words in my notebook.", "I write new words in my notebook.", "С I используется базовая форма write, а не writes.", "unnecessary_s"],
+    ["We has lunch together.", "We have lunch together.", "С We используется базовая форма have, а не has.", "unnecessary_s"],
+    ["We visits our grandparents once a month.", "We visit our grandparents once a month.", "С we используется visit, а не visits.", "unnecessary_s"],
+    ["I sees my doctor twice a year.", "I see my doctor twice a year.", "С I используется see, а не sees.", "unnecessary_s"],
+    ["We cooks dinner together.", "We cook dinner together.", "С We используется базовая форма cook, а не cooks.", "unnecessary_s"],
+    ["We live near the park. We goes there every Sunday.", "We live near the park. We go there every Sunday.", "С we используется go, а не goes.", "unnecessary_s"],
+    ["Birds has wings.", "Birds have wings.", "С подлежащим Birds в Present Simple используется базовая форма глагола без окончания -s: have.", "unnecessary_s"],
+    ["I does the dishes after dinner.", "I do the dishes after dinner.", "С I используется базовая форма do, а не does.", "unnecessary_s"],
+    ["I remembers your face.", "I remember your face.", "С I используется remember, а не remembers.", "unnecessary_s"],
+    ["Do you reads before bed?", "Do you read before bed?", "После вспомогательного do смысловой глагол должен стоять в базовой форме read, а не reads.", "unnecessary_s"],
+    ["I feels cold.", "I feel cold.", "С I используется feel, а не feels. Обе конструкции I feel и I am feeling возможны, но I feels неверно.", "unnecessary_s"],
+
+    // incorrect_be_auxiliary
+    ["Is he know your name?", "Does he know your name?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Does.", "incorrect_be_auxiliary"],
+    ["He isn't drive at night.", "He doesn't drive at night.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: doesn't.", "incorrect_be_auxiliary"],
+    ["We are not buy food online.", "We don't buy food online.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: don't.", "incorrect_be_auxiliary"],
+    ["Is this machine make coffee?", "Does this machine make coffee?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Does.", "incorrect_be_auxiliary"],
+    ["Are you work from home?", "Do you work from home?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Do.", "incorrect_be_auxiliary"],
+    ["Are you hear that noise?", "Do you hear that noise?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Do.", "incorrect_be_auxiliary"],
+    ["Is she teach children?", "Does she teach children?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Does.", "incorrect_be_auxiliary"],
+    ["She isn't watch the news.", "She doesn't watch the news.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: doesn't.", "incorrect_be_auxiliary"],
+    ["Are you speak English at work?", "Do you speak English at work?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Do.", "incorrect_be_auxiliary"],
+    ["Are you listen to music in the car?", "Do you listen to music in the car?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Do.", "incorrect_be_auxiliary"],
+    ["He isn't make coffee at home.", "He doesn't make coffee at home.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: doesn't.", "incorrect_be_auxiliary"],
+    ["Is your mother work?", "Does your mother work?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Does.", "incorrect_be_auxiliary"],
+    ["I am not know his phone number.", "I don't know his phone number.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: don't.", "incorrect_be_auxiliary"],
+    ["We are not do our homework at school.", "We don't do our homework at school.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: don't.", "incorrect_be_auxiliary"],
+    ["Are you take the bus to school?", "Do you take the bus to school?", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: Do.", "incorrect_be_auxiliary"],
+    ["They are not live near us.", "They don't live near us.", "В вопросах и отрицаниях Present Simple с обычным смысловым глаголом используется do/does, а не am/is/are: don't.", "incorrect_be_auxiliary"],
+
+    // base_form_after_does
+    ["My father doesn't uses a computer at work.", "My father doesn't use a computer at work.", "После doesn't используется базовая форма use, а не uses.", "base_form_after_does"],
+    ["Does your sister studies English?", "Does your sister study English?", "После does используется базовая форма study, а не studies.", "base_form_after_does"],
+    ["Does this bus goes to the station?", "Does this bus go to the station?", "После does используется базовая форма go, а не goes.", "base_form_after_does"],
+    ["She doesn't believes me.", "She doesn't believe me.", "После doesn't используется believe, а не believes.", "base_form_after_does"],
+    ["Does the film starts at eight?", "Does the film start at eight?", "После does используется start, а не starts.", "base_form_after_does"],
+    ["The museum doesn't opens on Mondays.", "The museum doesn't open on Mondays.", "После doesn't используется open, а не opens.", "base_form_after_does"],
+    ["Does the shop closes at six?", "Does the shop close at six?", "После does используется close, а не closes.", "base_form_after_does"],
+    ["He has a bike, but he doesn't has a car.", "He has a bike, but he doesn't have a car.", "После doesn't используется have, а не has.", "base_form_after_does"],
+    ["Does he usually walks to school?", "Does he usually walk to school?", "После does используется walk, а не walks.", "base_form_after_does"],
+    ["This phone doesn't works.", "This phone doesn't work.", "После doesn't используется базовая форма work, а не works.", "base_form_after_does"],
+    ["She doesn't likes cold weather.", "She doesn't like cold weather.", "После doesn't используется базовая форма like, а не likes.", "base_form_after_does"],
+    ["The train doesn't stops here.", "The train doesn't stop here.", "После doesn't используется stop, а не stops.", "base_form_after_does"],
+    ["My brother doesn't reads much.", "My brother doesn't read much.", "После doesn't используется базовая форма read, а не reads.", "base_form_after_does"],
+    ["She speaks English, but she doesn't speaks French.", "She speaks English, but she doesn't speak French.", "После doesn't используется speak, а не speaks.", "base_form_after_does"],
+    ["He doesn't feels well today.", "He doesn't feel well today.", "После doesn't используется feel, а не feels.", "base_form_after_does"],
+    ["Does your brother has a car?", "Does your brother have a car?", "После does используется базовая форма have, а не has.", "base_form_after_does"],
+    ["She doesn't often goes to the cinema.", "She doesn't often go to the cinema.", "После doesn't используется go, а не goes.", "base_form_after_does"],
+    ["She doesn't has a brother.", "She doesn't have a brother.", "После doesn't используется базовая форма have, а не has.", "base_form_after_does"],
+    ["Does your son plays football?", "Does your son play football?", "После does используется базовая форма play, а не plays.", "base_form_after_does"],
+    ["Does the bus leaves at nine?", "Does the bus leave at nine?", "После does используется leave, а не leaves.", "base_form_after_does"],
+    ["Does your dad cooks dinner?", "Does your dad cook dinner?", "После does или doesn't смысловой глагол используется в базовой форме V1 без окончания -s/-es.", "base_form_after_does"],
+    ["Does the baby cries at night?", "Does the baby cry at night?", "После does или doesn't смысловой глагол используется в базовой форме V1 без окончания -s/-es.", "base_form_after_does"],
+    ["He doesn't washes his car.", "He doesn't wash his car.", "После does или doesn't смысловой глагол используется в базовой форме V1 без окончания -s/-es.", "base_form_after_does"],
+
+    // unnecessary_be
+    ["I am put milk in my coffee.", "I put milk in my coffee.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I put.", "unnecessary_be"],
+    ["I am get up as soon as I wake up.", "I get up as soon as I wake up.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I get.", "unnecessary_be"],
+    ["I am buy food on my way home.", "I buy food on my way home.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I buy.", "unnecessary_be"],
+    ["I am believe you.", "I believe you.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I believe.", "unnecessary_be"],
+    ["I am ride my bike to school.", "I ride my bike to school.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I ride.", "unnecessary_be"],
+    ["This room is gets a lot of sun.", "This room gets a lot of sun.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: gets.", "unnecessary_be"],
+    ["My wife is works in a hospital.", "My wife works in a hospital.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: works.", "unnecessary_be"],
+    ["He is works five days a week.", "He works five days a week.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: works.", "unnecessary_be"],
+    ["Snow is falls in winter here.", "Snow falls in winter here.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: falls.", "unnecessary_be"],
+    ["I am need some time to think.", "I need some time to think.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I need.", "unnecessary_be"],
+    ["My father is reads a book before bed.", "My father reads a book before bed.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: reads.", "unnecessary_be"],
+    ["I am agree with you.", "I agree with you.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I agree.", "unnecessary_be"],
+    ["I am read the news on the bus.", "I read the news on the bus.", "В утвердительном Present Simple обычный смысловой глагол не требует вспомогательного am, is или are: I read.", "unnecessary_be"],
+
+    // incorrect_negative_auxiliary
+    ["I doesn't drink coffee after dinner.", "I don't drink coffee after dinner.", "Для отрицания с подлежащим I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["My son don't eat fish.", "My son doesn't eat fish.", "Для отрицания с подлежащим My son используется doesn't, а не don't.", "incorrect_negative_auxiliary"],
+    ["I doesn't pay in cash.", "I don't pay in cash.", "Для отрицания с подлежащим I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["He don't play computer games.", "He doesn't play computer games.", "Для отрицания с подлежащим He используется doesn't, а не don't.", "incorrect_negative_auxiliary"],
+    ["He don't do the dishes.", "He doesn't do the dishes.", "Для отрицания с подлежащим He используется doesn't, а не don't.", "incorrect_negative_auxiliary"],
+    ["We eat meat, but our son don't.", "We eat meat, but our son doesn't.", "Our son — третье лицо единственного числа: doesn't.", "incorrect_negative_auxiliary"],
+    ["I doesn't remember his name.", "I don't remember his name.", "С I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["We doesn't go out on weekdays.", "We don't go out on weekdays.", "Для отрицания с подлежащим We используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["I doesn't wear glasses.", "I don't wear glasses.", "Для отрицания с подлежащим I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["I doesn't work on Sundays.", "I don't work on Sundays.", "Для отрицания с подлежащим I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["She don't tell anyone her secrets.", "She doesn't tell anyone her secrets.", "Для отрицания с подлежащим She используется doesn't, а не don't.", "incorrect_negative_auxiliary"],
+    ["I doesn't mind the noise.", "I don't mind the noise.", "С I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["I doesn't usually eat breakfast.", "I don't usually eat breakfast.", "С I используется don't, а не doesn't.", "incorrect_negative_auxiliary"],
+    ["Her baby don't sleep well.", "Her baby doesn't sleep well.", "В отрицаниях с обычным глаголом используется doesn't для he/she/it и don't для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_negative_auxiliary"],
+    ["Our neighbours doesn't speak English.", "Our neighbours don't speak English.", "В отрицаниях с обычным глаголом используется doesn't для he/she/it и don't для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_negative_auxiliary"],
+    ["This door don't close properly.", "This door doesn't close properly.", "В отрицаниях с обычным глаголом используется doesn't для he/she/it и don't для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_negative_auxiliary"],
+    ["You doesn't need a ticket.", "You don't need a ticket.", "В отрицаниях с обычным глаголом используется doesn't для he/she/it и don't для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_negative_auxiliary"],
+    ["My aunt don't eat cheese.", "My aunt doesn't eat cheese.", "В отрицаниях с обычным глаголом используется doesn't для he/she/it и don't для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_negative_auxiliary"],
+
+    // incorrect_do_does
+    ["Do she do the shopping on Saturdays?", "Does she do the shopping on Saturdays?", "Для вопроса с подлежащим she используется Does, а не Do.", "incorrect_do_does"],
+    ["Does you often work at night?", "Do you often work at night?", "В вопросе с you используется do, а не does.", "incorrect_do_does"],
+    ["Does you do your homework at home?", "Do you do your homework at home?", "Для вопроса с подлежащим you используется Do, а не Does.", "incorrect_do_does"],
+    ["Does you cook every day?", "Do you cook every day?", "Для вопроса с подлежащим you используется Do, а не Does.", "incorrect_do_does"],
+    ["Do this shop sell bread?", "Does this shop sell bread?", "Для вопроса с подлежащим this shop используется Does, а не Do.", "incorrect_do_does"],
+    ["Does you understand me?", "Do you understand me?", "Для вопроса с подлежащим you используется Do, а не Does.", "incorrect_do_does"],
+    ["Do he wear glasses?", "Does he wear glasses?", "Для вопроса с подлежащим he используется Does, а не Do.", "incorrect_do_does"],
+    ["Does you have children?", "Do you have children?", "Для вопроса с подлежащим you используется Do, а не Does.", "incorrect_do_does"],
+    ["Does your friends play tennis?", "Do your friends play tennis?", "Для вопроса с подлежащим your friends используется Do, а не Does.", "incorrect_do_does"],
+    ["Does you see the house across the street?", "Do you see the house across the street?", "Для вопроса с подлежащим you используется Do, а не Does.", "incorrect_do_does"],
+    ["Does you live alone?", "Do you live alone?", "Для вопроса с подлежащим you используется Do, а не Does.", "incorrect_do_does"],
+    ["Do she ride a bike to work?", "Does she ride a bike to work?", "Для вопроса с подлежащим she используется Does, а не Do.", "incorrect_do_does"],
+    ["Do your daughter like apples?", "Does your daughter like apples?", "В вопросах с обычным глаголом используется does для he/she/it и do для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_do_does"],
+    ["Does your classmates study here?", "Do your classmates study here?", "В вопросах с обычным глаголом используется does для he/she/it и do для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_do_does"],
+    ["Do the dog sleep outside?", "Does the dog sleep outside?", "В вопросах с обычным глаголом используется does для he/she/it и do для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_do_does"],
+    ["Does we need tickets?", "Do we need tickets?", "В вопросах с обычным глаголом используется does для he/she/it и do для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_do_does"],
+    ["Do he wash the car every week?", "Does he wash the car every week?", "В вопросах с обычным глаголом используется does для he/she/it и do для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_do_does"],
+    ["Does I need a key?", "Do I need a key?", "В вопросах с обычным глаголом используется does для he/she/it и do для I/you/we/they. Выбирай форму по подлежащему.", "incorrect_do_does"],
+
+    // missing_auxiliary
+    ["I not understand this word.", "I don't understand this word.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол don't.", "missing_auxiliary"],
+    ["My sister not go to the gym.", "My sister doesn't go to the gym.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол doesn't.", "missing_auxiliary"],
+    ["I not take sugar in my tea.", "I don't take sugar in my tea.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол don't.", "missing_auxiliary"],
+    ["He not get up early on Saturdays.", "He doesn't get up early on Saturdays.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол doesn't.", "missing_auxiliary"],
+    ["We not eat meat.", "We don't eat meat.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол don't.", "missing_auxiliary"],
+    ["He not put his clothes away.", "He doesn't put his clothes away.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол doesn't.", "missing_auxiliary"],
+    ["I not have a car.", "I don't have a car.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол don't.", "missing_auxiliary"],
+    ["They not speak Spanish.", "They don't speak Spanish.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол don't.", "missing_auxiliary"],
+    ["She not study on Fridays.", "She doesn't study on Fridays.", "Для отрицания обычного смыслового глагола в Present Simple необходим вспомогательный глагол doesn't.", "missing_auxiliary"],
+    ["My mum not drink tea.", "My mum doesn't drink tea.", "Для отрицания обычного глагола в Present Simple перед not нужен вспомогательный do или does (don't/doesn't).", "missing_auxiliary"],
+    ["You not need a coat.", "You don't need a coat.", "Для отрицания обычного глагола в Present Simple перед not нужен вспомогательный do или does (don't/doesn't).", "missing_auxiliary"],
+    ["We not use this room.", "We don't use this room.", "Для отрицания обычного глагола в Present Simple перед not нужен вспомогательный do или does (don't/doesn't).", "missing_auxiliary"],
+    ["This bus not stop here.", "This bus doesn't stop here.", "Для отрицания обычного глагола в Present Simple перед not нужен вспомогательный do или does (don't/doesn't).", "missing_auxiliary"],
+    ["They not like the film.", "They don't like the film.", "Для отрицания обычного глагола в Present Simple перед not нужен вспомогательный do или does (don't/doesn't).", "missing_auxiliary"],
+
+    // incorrect_verb_form
+    ["We starting work at nine.", "We start work at nine.", "Форма starting без вспомогательного глагола не образует сказуемое. Для регулярного действия с We нужна форма start.", "incorrect_verb_form"],
+    ["I making my bed before breakfast.", "I make my bed before breakfast.", "Форма making без вспомогательного глагола не образует сказуемое. Для регулярного действия с I нужна форма make.", "incorrect_verb_form"],
+    ["I calling my parents every evening.", "I call my parents every evening.", "Форма calling без вспомогательного глагола не образует сказуемое. Для регулярного действия с I нужна форма call.", "incorrect_verb_form"],
+    ["We going shopping at the weekend.", "We go shopping at the weekend.", "Форма going без вспомогательного глагола не образует сказуемое. Для регулярного действия с We нужна форма go.", "incorrect_verb_form"],
+    ["I studying English after dinner.", "I study English after dinner.", "Форма studying без вспомогательного глагола не образует сказуемое. Для регулярного действия с I нужна форма study.", "incorrect_verb_form"],
+    ["I coming home at six.", "I come home at six.", "Форма coming без вспомогательного глагола не образует сказуемое. Для регулярного действия с I нужна форма come.", "incorrect_verb_form"],
+    ["I eating eggs for breakfast.", "I eat eggs for breakfast.", "Форма eating без вспомогательного глагола не образует сказуемое. Для регулярного действия с I нужна форма eat.", "incorrect_verb_form"],
+    ["I writing in my diary before bed.", "I write in my diary before bed.", "Форма writing без вспомогательного глагола не образует сказуемое. Для регулярного действия с I нужна форма write.", "incorrect_verb_form"],
+
+    // incorrect_es
+    ["She passs the shop on her way to work.", "She passes the shop on her way to work.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: passes.", "incorrect_es"],
+    ["My grandmother watchs TV after dinner.", "My grandmother watches TV after dinner.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: watches.", "incorrect_es"],
+    ["My son catchs the ball with both hands.", "My son catches the ball with both hands.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: catches.", "incorrect_es"],
+    ["My uncle teachs English.", "My uncle teaches English.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: teaches.", "incorrect_es"],
+    ["He fixs bikes in his free time.", "He fixes bikes in his free time.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: fixes.", "incorrect_es"],
+    ["He washs his hands before lunch.", "He washes his hands before lunch.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: washes.", "incorrect_es"],
+    ["She brushs her hair every morning.", "She brushes her hair every morning.", "В третьем лице единственного числа после -sh, -ch, -x, -s и -ss добавляется -es. Правильная форма: brushes.", "incorrect_es"],
+
+    // incorrect_ies
+    ["She carrys a small bag to work.", "She carries a small bag to work.", "Если глагол заканчивается на согласную букву + y, в третьем лице единственного числа y заменяется на -ies: carries.", "incorrect_ies"],
+    ["My brother studys at university.", "My brother studies at university.", "Если глагол заканчивается на согласную букву + y, в третьем лице единственного числа y заменяется на -ies: studies.", "incorrect_ies"],
+    ["He trys to speak English every day.", "He tries to speak English every day.", "Если глагол заканчивается на согласную букву + y, в третьем лице единственного числа y заменяется на -ies: tries.", "incorrect_ies"],
+    ["My aunt flys to London once a month.", "My aunt flies to London once a month.", "Если глагол заканчивается на согласную букву + y, в третьем лице единственного числа y заменяется на -ies: flies.", "incorrect_ies"],
+    ["The baby crys at night.", "The baby cries at night.", "Если глагол заканчивается на согласную букву + y, в третьем лице единственного числа y заменяется на -ies: cries.", "incorrect_ies"],
+
+    // incorrect_vowel_y
+    ["He saies hello to everyone.", "He says hello to everyone.", "Если перед y стоит гласная буква, y сохраняется и добавляется -s: says.", "incorrect_vowel_y"],
+    ["She staies at home on Mondays.", "She stays at home on Mondays.", "Если перед y стоит гласная буква, y сохраняется и добавляется -s: stays.", "incorrect_vowel_y"],
+    ["He buies bread on his way home.", "He buys bread on his way home.", "Если перед y стоит гласная буква, y сохраняется и добавляется -s: buys.", "incorrect_vowel_y"],
+
+    // incorrect_have
+    ["The hotel have a swimming pool.", "The hotel has a swimming pool.", "В утвердительном Present Simple с подлежащим The hotel используется has, а не have.", "incorrect_have"],
+    ["The library have many books.", "The library has many books.", "В утвердительном Present Simple с подлежащим The library используется has, а не have.", "incorrect_have"],
+    ["My son haves lunch at school.", "My son has lunch at school.", "В утвердительном Present Simple с подлежащим My son используется has, а не haves.", "incorrect_have"],
+    ["My dad haves two sisters.", "My dad has two sisters.", "С подлежащим в третьем лице единственного числа употребляется has, а не have или haves.", "incorrect_have"],
+    ["Her teacher have a red car.", "Her teacher has a red car.", "С подлежащим в третьем лице единственного числа употребляется has, а не have или haves.", "incorrect_have"],
+
+    // incorrect_do
+    ["She dos her homework after school.", "She does her homework after school.", "Форма третьего лица единственного числа глагола do — does.", "incorrect_do"],
+    ["He dos the shopping on Friday.", "He does the shopping on Friday.", "Форма третьего лица единственного числа глагола do — does.", "incorrect_do"],
+    ["My mum do the washing every day.", "My mum does the washing every day.", "Форма третьего лица единственного числа глагола do — does.", "incorrect_do"],
+
+    // incorrect_go
+    ["His daughter gos to school by bus.", "His daughter goes to school by bus.", "Форма третьего лица единственного числа глагола go — goes.", "incorrect_go"],
+    ["Our son gos to bed early.", "Our son goes to bed early.", "Форма третьего лица единственного числа глагола go — goes.", "incorrect_go"],
+    ["She go to the library on Tuesdays.", "She goes to the library on Tuesdays.", "Форма третьего лица единственного числа глагола go — goes.", "incorrect_go"],
+
+    // missing_be
+    ["He never late for school.", "He is never late for school.", "В конструкции He is late необходим is.", "missing_be"],
+    ["My sister a teacher. She teaches English.", "My sister is a teacher. She teaches English.", "Перед обозначением профессии a teacher необходим is.", "missing_be"],
+    ["I hungry after school.", "I am hungry after school.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["My dad a doctor.", "My dad is a doctor.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["We at home on Sundays.", "We are at home on Sundays.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["She from Canada.", "She is from Canada.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["The milk cold.", "The milk is cold.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["My shoes under the bed.", "My shoes are under the bed.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["You very kind.", "You are very kind.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["It sunny today.", "It is sunny today.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["The shops very busy today.", "The shops are very busy today.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+    ["Our room very small.", "Our room is very small.", "В этом предложении нет смыслового глагола действия. Для описания состояния, признака, профессии или местонахождения нужен am/is/are.", "missing_be"],
+
+    // incorrect_be_agreement
+    ["They is often busy in the morning.", "They are often busy in the morning.", "С they используется are, а не is.", "incorrect_be_agreement"],
+    ["I is a student.", "I am a student.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["You is my best friend.", "You are my best friend.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["He are at school.", "He is at school.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["We am ready.", "We are ready.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["The books is on the table.", "The books are on the table.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["My bag are heavy.", "My bag is heavy.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["Are she your sister?", "Is she your sister?", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["Is they at work?", "Are they at work?", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["I aren't busy today.", "I'm not busy today.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+
+    // do_with_be
+    ["Do you are often tired in the evening?", "Are you often tired in the evening?", "В вопросе с be форма are ставится перед you без do.", "do_with_be"],
+    ["Do you are hungry?", "Are you hungry?", "Глагол be образует вопросы и отрицания самостоятельно, без do/does.", "do_with_be"],
+    ["Does your mum is at home?", "Is your mum at home?", "Глагол be образует вопросы и отрицания самостоятельно, без do/does.", "do_with_be"],
+    ["They don't are ready.", "They aren't ready.", "Глагол be образует вопросы и отрицания самостоятельно, без do/does.", "do_with_be"],
+    ["Does he is a teacher?", "Is he a teacher?", "Глагол be образует вопросы и отрицания самостоятельно, без do/does.", "do_with_be"],
+    ["We don't be tired today.", "We aren't tired today.", "Глагол be образует вопросы и отрицания самостоятельно, без do/does.", "do_with_be"],
+
+    // incorrect_modal_form
+    ["My sister can swims.", "My sister can swim.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["He cans drive a car.", "He can drive a car.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["I can to help you.", "I can help you.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["They can plays tennis.", "They can play tennis.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["Can she sings?", "Can she sing?", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["He can't speaks French.", "He can't speak French.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["My brother can rides a bike.", "My brother can ride a bike.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+    ["We can to cook dinner.", "We can cook dinner.", "Can не принимает окончание -s; после can/can’t используется базовая форма смыслового глагола без to.", "incorrect_modal_form"],
+
+    // do_with_modal
+    ["Do you can swim?", "Can you swim?", "Модальный глагол can образует вопросы и отрицания без do/does: Can ...? или cannot/can’t.", "do_with_modal"],
+    ["She doesn't can drive.", "She can't drive.", "Модальный глагол can образует вопросы и отрицания без do/does: Can ...? или cannot/can’t.", "do_with_modal"],
+    ["Does he can read?", "Can he read?", "Модальный глагол can образует вопросы и отрицания без do/does: Can ...? или cannot/can’t.", "do_with_modal"],
+    ["They don't can come today.", "They can't come today.", "Модальный глагол can образует вопросы и отрицания без do/does: Can ...? или cannot/can’t.", "do_with_modal"],
+    ["Do your parents can speak English?", "Can your parents speak English?", "Модальный глагол can образует вопросы и отрицания без do/does: Can ...? или cannot/can’t.", "do_with_modal"],
+
+    // stative_verb
+    ["I am knowing the answer.", "I know the answer.", "В данном значении глагол обозначает состояние, а не действие. Для выражения этого состояния в стандартном английском обычно используется Present Simple.", "stative_verb"],
+    ["This bag is belonging to my sister.", "This bag belongs to my sister.", "В данном значении глагол обозначает состояние, а не действие. Для выражения этого состояния в стандартном английском обычно используется Present Simple.", "stative_verb"],
+    ["I am owning this bike.", "I own this bike.", "В данном значении глагол описывает состояние. В стандартном английском для этого состояния употребляется Present Simple, а не Continuous.", "stative_verb"],
+    ["This key is belonging to my dad.", "This key belongs to my dad.", "В данном значении глагол описывает состояние. В стандартном английском для этого состояния употребляется Present Simple, а не Continuous.", "stative_verb"],
+    ["He is knowing my name.", "He knows my name.", "В данном значении глагол описывает состояние. В стандартном английском для этого состояния употребляется Present Simple, а не Continuous.", "stative_verb"],
+    ["My mum is having two brothers.", "My mum has two brothers.", "В данном значении глагол описывает состояние. В стандартном английском для этого состояния употребляется Present Simple, а не Continuous.", "stative_verb"],
+
+    // incorrect_have_got
+    ["He have got a sister.", "He has got a sister.", "В конструкции have got форма have/has согласуется с подлежащим. Вопросы и отрицания образуются без do/does.", "incorrect_have_got"],
+    ["We has got a garden.", "We have got a garden.", "В конструкции have got форма have/has согласуется с подлежащим. Вопросы и отрицания образуются без do/does.", "incorrect_have_got"],
+    ["Does she has got a dog?", "Has she got a dog?", "В конструкции have got форма have/has согласуется с подлежащим. Вопросы и отрицания образуются без do/does.", "incorrect_have_got"],
+    ["They hasn't got a car.", "They haven't got a car.", "В конструкции have got форма have/has согласуется с подлежащим. Вопросы и отрицания образуются без do/does.", "incorrect_have_got"],
+
+    // double_negative
+    ["He doesn't never leave his phone at home.", "He never leaves his phone at home.", "Never уже выражает отрицание. В стандартном английском дополнительное don't или doesn't здесь не требуется.", "double_negative"],
+    ["My sister doesn't never drink alcohol.", "My sister never drinks alcohol.", "Never уже выражает отрицание. В стандартном английском дополнительное don't или doesn't здесь не требуется.", "double_negative"],
+    ["We don't never smoke.", "We never smoke.", "Never уже выражает отрицание. В стандартном английском дополнительное don't или doesn't здесь не требуется.", "double_negative"],
+
+    // incorrect_short_answer
+    ["Do you drink tea? No, I doesn't. I drink coffee.", "Do you drink tea? No, I don't. I drink coffee.", "Краткий ответ должен согласовываться с подлежащим и вспомогательным глаголом вопроса: No, I don't..", "incorrect_short_answer"],
+    ["Do your children like school? Yes, they does.", "Do your children like school? Yes, they do.", "Краткий ответ должен согласовываться с подлежащим и вспомогательным глаголом вопроса: Yes, they do..", "incorrect_short_answer"],
+    ["Do you work here? Yes, I am.", "Do you work here? Yes, I do.", "Краткий ответ должен согласовываться с подлежащим и вспомогательным глаголом вопроса: Yes, I do..", "incorrect_short_answer"],
+    ["Does Anna live here? No, she don't.", "Does Anna live here? No, she doesn't.", "Краткий ответ должен согласовываться с подлежащим и вспомогательным глаголом вопроса: No, she doesn't..", "incorrect_short_answer"],
+    ["Does your brother drive? Yes, he do.", "Does your brother drive? Yes, he does.", "Краткий ответ должен согласовываться с подлежащим и вспомогательным глаголом вопроса: Yes, he does..", "incorrect_short_answer"],
+    ["Are you a student? Yes, I do.", "Are you a student? Yes, I am.", "В кратком ответе нужно использовать соответствующую форму того вспомогательного или модального глагола, который используется в вопросе.", "incorrect_short_answer"],
+    ["Can your brother swim? Yes, he does.", "Can your brother swim? Yes, he can.", "В кратком ответе нужно использовать соответствующую форму того вспомогательного или модального глагола, который используется в вопросе.", "incorrect_short_answer"],
+    ["Is your dad at home? No, he doesn't.", "Is your dad at home? No, he isn't.", "В кратком ответе нужно использовать соответствующую форму того вспомогательного или модального глагола, который используется в вопросе.", "incorrect_short_answer"],
+
+    // frequency_word_order
+    ["She gives often me good advice.", "She often gives me good advice.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["I take always my phone with me.", "I always take my phone with me.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["I keep usually my keys in my bag.", "I usually keep my keys in my bag.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["We have usually dinner at home.", "We usually have dinner at home.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["I forget often people's names.", "I often forget people's names.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["I eat hardly ever fast food.", "I hardly ever eat fast food.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["He shows sometimes me his photos.", "He sometimes shows me his photos.", "В нейтральном предложении наречие частотности не ставится между переходным глаголом и его прямым дополнением. Здесь оно стоит перед смысловым глаголом.", "frequency_word_order"],
+    ["I wash always my hands before lunch.", "I always wash my hands before lunch.", "В нейтральном предложении always ставится перед смысловым глаголом, а не между глаголом и его прямым дополнением.", "frequency_word_order"],
+
+];
+
+const present_simple_error_labels = {
+    "missing_s": "Missing -s",
+    "unnecessary_s": "Unnecessary -s",
+    "incorrect_es": "Incorrect -es",
+    "incorrect_ies": "Incorrect -ies",
+    "incorrect_vowel_y": "Incorrect vowel + y",
+    "incorrect_have": "Incorrect have / has",
+    "incorrect_do": "Incorrect do / does form",
+    "incorrect_go": "Incorrect go / goes",
+    "incorrect_do_does": "Do / Does",
+    "incorrect_negative_auxiliary": "Don't / Doesn't",
+    "base_form_after_does": "Base form after does",
+    "missing_auxiliary": "Missing auxiliary",
+    "unnecessary_be": "Unnecessary be",
+    "incorrect_be_auxiliary": "Incorrect auxiliary be",
+    "missing_be": "Missing be",
+    "incorrect_be_agreement": "Subject–verb agreement with be",
+    "do_with_be": "Do / Does with be",
+    "incorrect_modal_form": "Incorrect modal form",
+    "do_with_modal": "Do / Does with modal verbs",
+    "frequency_word_order": "Adverbs of frequency",
+    "double_negative": "Double negative",
+    "stative_verb": "Stative verbs",
+    "incorrect_have_got": "Have got / Has got",
+    "incorrect_short_answer": "Short answers",
+    "incorrect_verb_form": "Incorrect verb form"
+};
+
+ 
 const exercises_present_simple_all = [
     ...exercises_present_simple_routines,
     ...exercises_present_simple_third_person,
@@ -872,6 +1221,7 @@ let g_practice_questions = null;
 let g_practice_negative_sentences = null;
 let g_practice_third_person_singular = null;
 let g_practice_daily_routines = null;
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -985,10 +1335,19 @@ document.addEventListener('DOMContentLoaded', async () => {
                 exercises_listen_and_write: getRandomMix(exercises_present_simple_routines, false),   
                 editor_symbol: editor_symbol
             });
-            g_practice_daily_routines.genExercisesListenAndWrite();    
+            g_practice_daily_routines.genExercisesListenAndWrite();
         }
 
 
+
+
+        {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_present_simple_incorrect,
+                error_labels: present_simple_error_labels
+            });
+        }
 
  
 
