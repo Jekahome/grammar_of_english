@@ -613,35 +613,35 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralItis(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_it_is.getAnswer();
 }
 function checkAnswerGeneralTime(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_time.getAnswer();
 }
 function checkAnswerGeneralDate(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_date.getAnswer();
 }
 function checkAnswerGeneralDistance(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_distance.getAnswer();
 }
 function checkAnswerGeneralWeather(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_weather.getAnswer();
 }
 function checkAnswerGeneralView(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_view.getAnswer();
 }
 function checkAnswerGeneralAdjective(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_adjective.getAnswer();
 }
 function checkAnswerGeneralTogether(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_together.getAnswer();
 }
 </script>   

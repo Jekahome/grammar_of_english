@@ -79,7 +79,7 @@ class Practice {
         let example = this.#exercises_listen_and_write[this.#index_listen_and_write];
 
         let origin = example[0];
-        this.#answer = this.textNormalize(origin);
+        this.#answer = g_textNormalize(origin);
 
         let control = `
             <label>
@@ -159,11 +159,7 @@ class Practice {
     playSentence(sentence) {
         this.speak(sentence);
     }
-
-    textNormalize(input) {
-        return textNormalize(input);
-    }
-
+ 
     nextSentence() {
         if (this.isCompleted()) {
             return;

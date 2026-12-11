@@ -607,6 +607,9 @@ Connected speech: Распознать в речи сочетание слов:
 * `her` (who helps her)
 
 
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
+
 ---
 
 <h2>Your progress</h2>
@@ -717,8 +720,6 @@ const exercises_easy_listen_and_write_oblique_case = [
     ["Look at them.", "Посмотри на них."],
     ["I work with them.", "Я работаю с ними."],
 ];
-
-
 
 const exercises_easy_listen_and_write_oblique_case_2 = [
     // --- Личные местоимения в косвенном падеже (Me, You, Him, Her, It, Us, Them) ---
@@ -999,9 +1000,7 @@ const exercises_easy_listen_and_write_demonstrative_pronouns  = [
     ["Who are these people?", "Кто эти люди?"],
 ];
 
- 
 const exercises_easy_listen_and_write_all = [
-   
     // Указательные местоимения — вводные примеры
     ["This is my brother.", "Это мой брат."],
     ["That isn't my coat.", "Это не моё пальто."],
@@ -1333,6 +1332,324 @@ const exercises_easy_listen_and_write_all = [
     ["I want these shoes, not those shoes.", "Я хочу эти туфли, а не те."],
 ];
 
+const exercises_pronouns_incorrect = [
+    // Object pronoun as subject
+    ["Me am a boy.", "I am a boy.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Me am happy.", "I am happy.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Me like music.", "I like music.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Me speak English.", "I speak English.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Him is a doctor.", "He is a doctor.", "В роли подлежащего используется He, а не him.", "object_as_subject"],
+    ["Him is tall.", "He is tall.", "В роли подлежащего используется He, а не him.", "object_as_subject"],
+    ["Him plays football.", "He plays football.", "В роли подлежащего используется He, а не him.", "object_as_subject"],
+    ["Him drinks coffee.", "He drinks coffee.", "В роли подлежащего используется He, а не him.", "object_as_subject"],
+    ["Her is a teacher.", "She is a teacher.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Her is a driver.", "She is a driver.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Her reads books.", "She reads books.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Her likes animals.", "She likes animals.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Us are children.", "We are children.", "В роли подлежащего используется We, а не us.", "object_as_subject"],
+    ["Us are at home.", "We are at home.", "В роли подлежащего используется We, а не us.", "object_as_subject"],
+    ["Us live here.", "We live here.", "В роли подлежащего используется We, а не us.", "object_as_subject"],
+    ["Us study English.", "We study English.", "В роли подлежащего используется We, а не us.", "object_as_subject"],
+    ["Them are clever.", "They are clever.", "В роли подлежащего используется They, а не them.", "object_as_subject"],
+    ["Them are my friends.", "They are my friends.", "В роли подлежащего используется They, а не them.", "object_as_subject"],
+    ["Them play tennis.", "They play tennis.", "В роли подлежащего используется They, а не them.", "object_as_subject"],
+    ["Them go to school.", "They go to school.", "В роли подлежащего используется They, а не them.", "object_as_subject"],
+    ["Him sees me.", "He sees me.", "В роли подлежащего используется He, а не him.", "object_as_subject"],
+    ["Her knows me.", "She knows me.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Me see you.", "I see you.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Us know you.", "We know you.", "В роли подлежащего используется We, а не us.", "object_as_subject"],
+    ["Me will tell you a story.", "I will tell you a story.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Her gives you some water.", "She gives you some water.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Me think about you.", "I think about you.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Us can go with you.", "We can go with you.", "В роли подлежащего используется We, а не us.", "object_as_subject"],
+    ["Me know him.", "I know him.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Her sees him every day.", "She sees him every day.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+    ["Me work with him.", "I work with him.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Me see her.", "I see her.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Him knows her very well.", "He knows her very well.", "В роли подлежащего используется He, а не him.", "object_as_subject"],
+    ["Me often think about her.", "I often think about her.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Me like it.", "I like it.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Me found it.", "I found it.", "В роли подлежащего используется I, а не me.", "object_as_subject"],
+    ["Them see us.", "They see us.", "В роли подлежащего используется They, а не them.", "object_as_subject"],
+    ["Her knows us.", "She knows us.", "В роли подлежащего используется She, а не her.", "object_as_subject"],
+
+    // Subject pronoun as direct object
+    ["I see they.", "I see them.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["We know they.", "We know them.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["She wants to see he.", "She wants to see him.", "В роли дополнения глагола нужна объектная форма: him, а не he.", "subject_as_direct_object"],
+    ["They want to help we.", "They want to help us.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["Take he to school.", "Take him to school.", "В роли дополнения глагола нужна объектная форма: him, а не he.", "subject_as_direct_object"],
+    ["She took I to the doctor.", "She took me to the doctor.", "В роли дополнения глагола нужна объектная форма: me, а не I.", "subject_as_direct_object"],
+    ["He came to see she.", "He came to see her.", "В роли дополнения глагола нужна объектная форма: her, а не she.", "subject_as_direct_object"],
+    ["I know he very well.", "I know him very well.", "В роли дополнения глагола нужна объектная форма: him, а не he.", "subject_as_direct_object"],
+    ["I see she every morning.", "I see her every morning.", "В роли дополнения глагола нужна объектная форма: her, а не she.", "subject_as_direct_object"],
+    ["We saw they yesterday.", "We saw them yesterday.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["She uses they at work.", "She uses them at work.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["We need they today.", "We need them today.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["She likes he.", "She likes him.", "В роли дополнения глагола нужна объектная форма: him, а не he.", "subject_as_direct_object"],
+    ["They like we.", "They like us.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["Please help I.", "Please help me.", "В роли дополнения глагола нужна объектная форма: me, а не I.", "subject_as_direct_object"],
+    ["I can help they.", "I can help them.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["He helped we yesterday.", "He helped us yesterday.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["Call I tonight.", "Call me tonight.", "В роли дополнения глагола нужна объектная форма: me, а не I.", "subject_as_direct_object"],
+    ["I call she every day.", "I call her every day.", "В роли дополнения глагола нужна объектная форма: her, а не she.", "subject_as_direct_object"],
+    ["We called they yesterday.", "We called them yesterday.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["Do you know I?", "Do you know me?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["We can't find he.", "We can't find him.", "В роли дополнения глагола нужна объектная форма: him, а не he.", "subject_as_direct_object"],
+    ["She found they in the garden.", "She found them in the garden.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["Meet I at the station.", "Meet me at the station.", "В роли дополнения глагола нужна объектная форма: me, а не I.", "subject_as_direct_object"],
+    ["I met she yesterday.", "I met her yesterday.", "В роли дополнения глагола нужна объектная форма: her, а не she.", "subject_as_direct_object"],
+    ["Does she see he?", "Does she see him?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["She loves he.", "She loves him.", "В роли дополнения глагола нужна объектная форма: him, а не he.", "subject_as_direct_object"],
+    ["They love we.", "They love us.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["He doesn't understand I.", "He doesn't understand me.", "В роли дополнения глагола нужна объектная форма: me, а не I.", "subject_as_direct_object"],
+    ["Do they need we?", "Do they need us?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["I can see they.", "I can see them.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["She can take we home.", "She can take us home.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["Do you understand I?", "Do you understand me?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["Where do you see they?", "Where do you see them?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["Who helps she?", "Who helps her?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["How do you know he?", "How do you know him?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["We must find they.", "We must find them.", "В роли дополнения глагола нужна объектная форма: them, а не they.", "subject_as_direct_object"],
+    ["She must tell we.", "She must tell us.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["They will help we.", "They will help us.", "В роли дополнения глагола нужна объектная форма: us, а не we.", "subject_as_direct_object"],
+    ["Do you hear I?", "Do you hear me?", "В вопросе дополнение сохраняет объектную форму местоимения: me, him, her, us или them.", "subject_as_direct_object"],
+    ["He gave they to us.", "He gave them to us.", "В роли дополнения глагола нужна объектная форма местоимения, а не субъектная.", "subject_as_direct_object"],
+    ["Ask she about it.", "Ask her about it.", "В роли дополнения глагола нужна объектная форма местоимения, а не субъектная.", "subject_as_direct_object"],
+    ["Tell they about us.", "Tell them about us.", "В роли дополнения глагола нужна объектная форма местоимения, а не субъектная.", "subject_as_direct_object"],
+
+    // Subject pronoun as indirect object
+    ["Tell I a story.", "Tell me a story.", "Для обозначения получателя действия нужна объектная форма: me, а не I.", "subject_as_indirect_object"],
+    ["Give I a book.", "Give me a book.", "Для обозначения получателя действия нужна объектная форма: me, а не I.", "subject_as_indirect_object"],
+    ["Give he a cup of tea.", "Give him a cup of tea.", "Для обозначения получателя действия нужна объектная форма: him, а не he.", "subject_as_indirect_object"],
+    ["Show he the photo.", "Show him the photo.", "Для обозначения получателя действия нужна объектная форма: him, а не he.", "subject_as_indirect_object"],
+    ["Give she a book.", "Give her a book.", "Для обозначения получателя действия нужна объектная форма: her, а не she.", "subject_as_indirect_object"],
+    ["Tell she your name.", "Tell her your name.", "Для обозначения получателя действия нужна объектная форма: her, а не she.", "subject_as_indirect_object"],
+    ["Tell we a story.", "Tell us a story.", "Для обозначения получателя действия нужна объектная форма: us, а не we.", "subject_as_indirect_object"],
+    ["Give we some bread.", "Give us some bread.", "Для обозначения получателя действия нужна объектная форма: us, а не we.", "subject_as_indirect_object"],
+    ["Give they the books.", "Give them the books.", "Для обозначения получателя действия нужна объектная форма: them, а не they.", "subject_as_indirect_object"],
+    ["Show they your room.", "Show them your room.", "Для обозначения получателя действия нужна объектная форма: them, а не they.", "subject_as_indirect_object"],
+    ["Give she the book.", "Give her the book.", "Для обозначения получателя действия нужна объектная форма: her, а не she.", "subject_as_indirect_object"],
+    ["I asked he a question.", "I asked him a question.", "Для обозначения получателя действия нужна объектная форма: him, а не he.", "subject_as_indirect_object"],
+    ["Tell I your name.", "Tell me your name.", "Для обозначения получателя действия нужна объектная форма: me, а не I.", "subject_as_indirect_object"],
+    ["She told he a story.", "She told him a story.", "Для обозначения получателя действия нужна объектная форма: him, а не he.", "subject_as_indirect_object"],
+    ["Bring I some water.", "Bring me some water.", "Для обозначения получателя действия нужна объектная форма: me, а не I.", "subject_as_indirect_object"],
+    ["She brought we some food.", "She brought us some food.", "Для обозначения получателя действия нужна объектная форма: us, а не we.", "subject_as_indirect_object"],
+    ["Buy I an apple.", "Buy me an apple.", "Для обозначения получателя действия нужна объектная форма: me, а не I.", "subject_as_indirect_object"],
+    ["I bought she a dress.", "I bought her a dress.", "Для обозначения получателя действия нужна объектная форма: her, а не she.", "subject_as_indirect_object"],
+    ["We bought they some milk.", "We bought them some milk.", "Для обозначения получателя действия нужна объектная форма: them, а не they.", "subject_as_indirect_object"],
+    ["Show I your room.", "Show me your room.", "Для обозначения получателя действия нужна объектная форма: me, а не I.", "subject_as_indirect_object"],
+    ["He showed we his car.", "He showed us his car.", "Для обозначения получателя действия нужна объектная форма: us, а не we.", "subject_as_indirect_object"],
+
+    // Subject pronoun after preposition
+    ["Listen to I.", "Listen to me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["Come with I.", "Come with me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["Look at he.", "Look at him.", "После предлога нужна объектная форма: him, а не he.", "subject_after_preposition"],
+    ["Look at she.", "Look at her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["Wait for we.", "Wait for us.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+    ["Come with we.", "Come with us.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+    ["Look at they.", "Look at them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["I work with they.", "I work with them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["Go with I.", "Go with me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["He goes to school with she.", "He goes to school with her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["She goes to work with they.", "She goes to work with them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["Get it for I, please.", "Get it for me, please.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["I got a letter from she.", "I got a letter from her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["Make it for I.", "Make it for me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["She made dinner for we.", "She made dinner for us.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+    ["Come with we tomorrow.", "Come with us tomorrow.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+    ["Do it for I.", "Do it for me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["She did it for we.", "She did it for us.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+    ["Say it to I.", "Say it to me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["He said hello to she.", "He said hello to her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["She often thinks about they.", "She often thinks about them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["Give it to I.", "Give it to me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["Bring it to he.", "Bring it to him.", "После предлога нужна объектная форма: him, а не he.", "subject_after_preposition"],
+    ["Show it to she.", "Show it to her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["Send it to they.", "Send it to them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["She writes to he every week.", "She writes to him every week.", "После предлога нужна объектная форма: him, а не he.", "subject_after_preposition"],
+    ["I wrote to they yesterday.", "I wrote to them yesterday.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["Look at I.", "Look at me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["She looks at he.", "She looks at him.", "После предлога нужна объектная форма: him, а не he.", "subject_after_preposition"],
+    ["They look at we.", "They look at us.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+    ["I always listen to she.", "I always listen to her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["We listen to they.", "We listen to them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["Wait for I.", "Wait for me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["She waits for he.", "She waits for him.", "После предлога нужна объектная форма: him, а не he.", "subject_after_preposition"],
+    ["We are waiting for they.", "We are waiting for them.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["Talk to I.", "Talk to me.", "После предлога нужна объектная форма: me, а не I.", "subject_after_preposition"],
+    ["I often talk to she.", "I often talk to her.", "После предлога нужна объектная форма: her, а не she.", "subject_after_preposition"],
+    ["We talked to they yesterday.", "We talked to them yesterday.", "После предлога нужна объектная форма: them, а не they.", "subject_after_preposition"],
+    ["She speaks to he every day.", "She speaks to him every day.", "После предлога нужна объектная форма: him, а не he.", "subject_after_preposition"],
+    ["He spoke to we.", "He spoke to us.", "После предлога нужна объектная форма: us, а не we.", "subject_after_preposition"],
+
+    // This / that with plural nouns
+    ["This apples are sweet.", "These apples are sweet.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That children are quiet.", "Those children are quiet.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This students are smart.", "These students are smart.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That flowers smell good.", "Those flowers smell good.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This pencils are long.", "These pencils are long.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That people are busy.", "Those people are busy.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This chairs are old.", "These chairs are old.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That windows are dirty.", "Those windows are dirty.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Eat this vegetables.", "Eat these vegetables.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Check that bags.", "Check those bags.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This books are heavy.", "These books are heavy.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That stars are bright.", "Those stars are bright.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This shoes are too small.", "These shoes are too small.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That cookies are tasty.", "Those cookies are tasty.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Put this keys on the table.", "Put these keys on the table.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Don't touch that boxes.", "Don't touch those boxes.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["I want this cakes.", "I want these cakes.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Look at that birds.", "Look at those birds.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This children are noisy.", "These children are noisy.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That cars are expensive.", "Those cars are expensive.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Give me that pens.", "Give me those pens.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["I can't see that birds.", "I can't see those birds.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Who are this people?", "Who are these people?", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This children are at school.", "These children are at school.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That books are on that table.", "Those books are on that table.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["This people are not from my country.", "These people are not from my country.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["That questions are not difficult.", "Those questions are not difficult.", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Are that students?", "Are those students?", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["What are this things?", "What are these things?", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+    ["Where are this people from?", "Where are these people from?", "Перед существительным во множественном числе используются these или those, а не this или that.", "demonstrative_singular_plural"],
+
+    // These / those with singular nouns
+    ["These bus goes to the city center.", "This bus goes to the city center.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those bird is very small.", "That bird is very small.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["I don't like these movie.", "I don't like this movie.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Who lives in those house?", "Who lives in that house?", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those man is a teacher.", "That man is a teacher.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Wash these cup.", "Wash this cup.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Open those door, please.", "Open that door, please.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those mountain is big.", "That mountain is big.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Who is those boy over there?", "Who is that boy over there?", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those window is open.", "That window is open.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["These room is very clean.", "This room is very clean.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those dog is very friendly.", "That dog is very friendly.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["I want those book.", "I want that book.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["You know these man.", "You know this man.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["She does not want these bag.", "She does not want this bag.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["They do not go to those place.", "They do not go to that place.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["I do not like these city.", "I do not like this city.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["We do not use these room.", "We do not use this room.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Do you know these woman?", "Do you know this woman?", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Do we need these box?", "Do we need this box?", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Who do you know in these city?", "Who do you know in this city?", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["These book interests me.", "This book interests me.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["These thing is on the table.", "This thing is on the table.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those woman is my mother.", "That woman is my mother.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["These thing is not for you.", "This thing is not for you.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+    ["Those man is not a teacher.", "That man is not a teacher.", "Перед существительным в единственном числе используются this или that, а не these или those.", "demonstrative_plural_singular"],
+
+    // Demonstrative pronoun + is / are
+    ["These is my favorite song.", "This is my favorite song.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Is these your bag?", "Is this your bag?", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Is those your house?", "Is that your house?", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is my brother.", "This is my brother.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those isn't my coat.", "That isn't my coat.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Are this your keys?", "Are these your keys?", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Are that your shoes?", "Are those your shoes?", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is my family.", "This is my family.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those is your house.", "That is your house.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["This are good people.", "These are good people.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["That are students.", "Those are students.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is a big city.", "This is a big city.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those is a small room.", "That is a small room.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["This are my hands.", "These are my hands.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["That are their children.", "Those are their children.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is clean water.", "This is clean water.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those is an interesting question.", "That is an interesting question.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is not my mother.", "This is not my mother.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those is not your bag.", "That is not your bag.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["This are not my things.", "These are not my things.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["That are not students.", "Those are not students.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is not a problem.", "This is not a problem.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those is not a good idea.", "That is not a good idea.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["This are not our rooms.", "These are not our rooms.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["That are not my friends.", "Those are not my friends.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["These is not your number.", "This is not your number.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Those is not the right place.", "That is not the right place.", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+    ["Is these your school?", "Is this your school?", "В этой конструкции this/that согласуется с is, а these/those — с are.", "demonstrative_be_agreement"],
+
+    // This / that with uncountable nouns
+    ["These soup is hot.", "This soup is hot.", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+    ["These milk is fresh.", "This milk is fresh.", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+    ["I like these coffee.", "I like this coffee.", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+    ["These water is cold.", "This water is cold.", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+    ["These money is for you.", "This money is for you.", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+    ["These water is not cold.", "This water is not cold.", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+    ["Is these water clean?", "Is this water clean?", "С неисчисляемым существительным используется this или that, а не these или those.", "demonstrative_uncountable"],
+
+    // Missing subject pronoun
+    ["My sister is at home because is ill.", "My sister is at home because she is ill.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["Tom is tired because rides his bike every day.", "Tom is tired because he rides his bike every day.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["Anna is my friend, and I know that lives next door.", "Anna is my friend, and I know that she lives next door.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["My parents are in Spain because love the sea.", "My parents are in Spain because they love the sea.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["My brother is happy because has a new job.", "My brother is happy because he has a new job.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["The dog is in the kitchen because needs food.", "The dog is in the kitchen because it needs food.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["I like my phone because works well.", "I like my phone because it works well.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+    ["My sister is late because missed the bus.", "My sister is late because she missed the bus.", "В полном повествовательном предложении нужно подлежащее; здесь оно пропущено.", "missing_subject"],
+
+    // Missing it: weather, time, distance
+    ["I think is raining outside.", "I think it is raining outside.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think is snowing today.", "I think it is snowing today.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think was cold yesterday.", "I think it was cold yesterday.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think is getting dark.", "I think it is getting dark.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think is ten o'clock.", "I think it is ten o'clock.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think was very windy last night.", "I think it was very windy last night.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think is hot in here.", "I think it is hot in here.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+    ["I think is five kilometres from here to the station.", "I think it is five kilometres from here to the station.", "В безличных предложениях о погоде, времени или расстоянии английский требует формального подлежащего it.", "missing_dummy_it"],
+
+    // It / they: number agreement
+    ["These are my keys. It are new.", "These are my keys. They are new.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["This is my phone. They is old.", "This is my phone. It is old.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["Those are my shoes. It are dirty.", "Those are my shoes. They are dirty.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["This is my bag. They is heavy.", "This is my bag. It is heavy.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["These are my books. It are here.", "These are my books. They are here.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["That is my bike. They is red.", "That is my bike. It is red.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["These are my glasses. It are broken.", "These are my glasses. They are broken.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+    ["That is a big box. They is empty.", "That is a big box. It is empty.", "Местоимение должно соответствовать числу предметов, а глагол — местоимению: it is для одного предмета, they are для нескольких.", "pronoun_number"],
+
+    // It / they in short answers
+    ["Is this your book? Yes, they is.", "Is this your book? Yes, it is.", "В кратком ответе о предмете используется it, о нескольких предметах — they; форма be должна согласовываться с местоимением.", "demonstrative_short_answer"],
+    ["Is that your car? No, they isn't.", "Is that your car? No, it isn't.", "В кратком ответе о предмете используется it, о нескольких предметах — they; форма be должна согласовываться с местоимением.", "demonstrative_short_answer"],
+    ["Are these your keys? Yes, it are.", "Are these your keys? Yes, they are.", "В кратком ответе о предмете используется it, о нескольких предметах — they; форма be должна согласовываться с местоимением.", "demonstrative_short_answer"],
+    ["Are those your bags? No, it aren't.", "Are those your bags? No, they aren't.", "В кратком ответе о предмете используется it, о нескольких предметах — they; форма be должна согласовываться с местоимением.", "demonstrative_short_answer"],
+    ["Is this an apple? Yes, they is.", "Is this an apple? Yes, it is.", "В кратком ответе о предмете используется it, о нескольких предметах — they; форма be должна согласовываться с местоимением.", "demonstrative_short_answer"],
+    ["Are these oranges? No, it aren't.", "Are these oranges? No, they aren't.", "В кратком ответе о предмете используется it, о нескольких предметах — they; форма be должна согласовываться с местоимением.", "demonstrative_short_answer"],
+
+    // Object pronoun as subject in questions
+    ["Am me late?", "Am I late?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Is him your brother?", "Is he your brother?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Is her at home?", "Is she at home?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Are us ready?", "Are we ready?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Are them your friends?", "Are they your friends?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Can me help you?", "Can I help you?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Does him live here?", "Does he live here?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Does her like music?", "Does she like music?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Do us have time?", "Do we have time?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+    ["Do them work here?", "Do they work here?", "В вопросе подлежащее сохраняет субъектную форму местоимения, даже если стоит после вспомогательного глагола.", "object_as_subject_question"],
+
+];
+
+const pronouns_error_labels = {
+    "object_as_subject": "Object pronoun as subject",
+    "subject_as_direct_object": "Subject pronoun as direct object",
+    "subject_as_indirect_object": "Subject pronoun as indirect object",
+    "subject_after_preposition": "Subject pronoun after preposition",
+    "demonstrative_singular_plural": "This / that with plural nouns",
+    "demonstrative_plural_singular": "These / those with singular nouns",
+    "demonstrative_be_agreement": "Demonstrative pronoun + is / are",
+    "demonstrative_uncountable": "This / that with uncountable nouns",
+    "missing_subject": "Missing subject pronoun",
+    "missing_dummy_it": "Missing it: weather, time, distance",
+    "pronoun_number": "It / they: number agreement",
+    "demonstrative_short_answer": "It / they in short answers",
+    "object_as_subject_question": "Object pronoun as subject in questions"
+};
+
 const exercises_practice3_nominative_case = [
   ['/img/pronouns/I.png',
     [
@@ -1494,6 +1811,7 @@ let g_practice_all = null;
    
 let g_practice3_nominative_case = null;
 let g_practice3_demonstrative_pronouns = null;
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -1519,7 +1837,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_oblique_case.genExercisesListenAndWrite();    
         }
-
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase2, suffix_id: "oblique_case_2"});
             g_practice_oblique_case_2 = new Practice({
@@ -1530,9 +1847,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_oblique_case_2.genExercisesListenAndWrite();    
         }
-
-
-
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerDemonstrativePronouns, suffix_id: "demonstrative_pronouns"});
             g_practice_demonstrative_pronouns = new Practice({
@@ -1572,6 +1886,15 @@ document.addEventListener('DOMContentLoaded', async () => {
                 user_rules_callback: validateDemonstrativePronouns
             });
         }
+
+
+       {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_pronouns_incorrect,
+                error_labels: pronouns_error_labels
+            });
+        }
         {
           const statistics = new PracticeStatistics(
               document.getElementById('practice_statistics'),
@@ -1590,23 +1913,23 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 function checkAnswerNominativeCase(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_nominative_case.getAnswer();
 }
 function checkAnswerObliqueCase(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_oblique_case.getAnswer();
 }
 function checkAnswerObliqueCase2(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_oblique_case_2.getAnswer();
 }
 function checkAnswerDemonstrativePronouns(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_demonstrative_pronouns.getAnswer();
 }
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
  

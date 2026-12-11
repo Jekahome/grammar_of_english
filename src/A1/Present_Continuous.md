@@ -568,6 +568,9 @@ Present Continuous позволяет описывать происходяще�
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
+
 ---
 
 <h2>Your progress</h2>
@@ -832,6 +835,284 @@ const exercises_present_continuous_mixed_dialogues = [
     ["What's she doing? She's trying to fix her phone.", "Что она делает? Она пытается починить телефон."]
 ];
 
+const exercises_present_continuous_incorrect = [
+
+    // -ing: silent final e
+    ["She's makeing a sandwich.", "She's making a sandwich.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["He's takeing a shower.", "He's taking a shower.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["We're writeing invitations.", "We're writing invitations.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["They're comeing downstairs.", "They're coming downstairs.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["I'm giveing the baby a bath.", "I'm giving the baby a bath.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+
+    // -ing: consonant doubling
+    ["I'm runing to catch the bus.", "I'm running to catch the bus.", "В этой форме перед -ing последняя согласная удваивается.", "ing_doubling"],
+    ["She's siting next to me.", "She's sitting next to me.", "В этой форме перед -ing последняя согласная удваивается.", "ing_doubling"],
+    ["They're swiming in the sea.", "They're swimming in the sea.", "В этой форме перед -ing последняя согласная удваивается.", "ing_doubling"],
+    ["He's puting on his coat.", "He's putting on his coat.", "В этой форме перед -ing последняя согласная удваивается.", "ing_doubling"],
+    ["I'm geting ready for school.", "I'm getting ready for school.", "В этой форме перед -ing последняя согласная удваивается.", "ing_doubling"],
+
+    // -ing: ie → y
+    ["He's lieing on the sofa.", "He's lying on the sofa.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["She's tieing her shoes.", "She's tying her shoes.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+
+    // -ing: keep y
+    ["I'm triing on a jacket.", "I'm trying on a jacket.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["They're studing for a test.", "They're studying for a test.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["We're enjoing the music.", "We're enjoying the music.", "Перед -ing буква y сохраняется.", "ing_y"],
+
+    // Stative verbs
+    ["I am knowing the answer.", "I know the answer.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["She is owning two cars.", "She owns two cars.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["This bag is belonging to me.", "This bag belongs to me.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["We are possessing a small house.", "We possess a small house.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["I am having two brothers.", "I have two brothers.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["He is having blue eyes.", "He has blue eyes.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["I am knowing where it is.", "I know where it is.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["This box is containing six cups.", "This box contains six cups.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["The book is consisting of ten chapters.", "The book consists of ten chapters.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["This word is meaning \"house\".", "This word means \"house\".", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["She is knowing my name.", "She knows my name.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+    ["This key is belonging to my sister.", "This key belongs to my sister.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
+
+    // Short answers
+    ["Are you feeling better? Yes, I do.", "Are you feeling better? Yes, I am.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Is she cooking dinner? Yes, she does.", "Is she cooking dinner? Yes, she is.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Are they sleeping? Yes, they do.", "Are they sleeping? Yes, they are.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Is it raining? Yes, it does.", "Is it raining? Yes, it is.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Are we leaving now? Yes, we do.", "Are we leaving now? Yes, we are.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Is Tom working today? Yes, he does.", "Is Tom working today? Yes, he is.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Are you listening? Yes, I is.", "Are you listening? Yes, I am.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Is your sister coming? Yes, she are.", "Is your sister coming? Yes, she is.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Are the children playing? Yes, they is.", "Are the children playing? Yes, they are.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+    ["Is the baby sleeping? Yes, it are.", "Is the baby sleeping? Yes, it is.", "В кратком ответе на вопрос с am/is/are используется соответствующая форма be, а не do/does или форма, не согласованная с подлежащим.", "short_answer"],
+
+    // Present Continuous passive
+    ["The room is being cleaneded.", "The room is being cleaned.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["My car is being repair.", "My car is being repaired.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["The letters are being write.", "The letters are being written.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["The windows are being wash.", "The windows are being washed.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["Is the road being fix?", "Is the road being fixed?", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["The food is being prepare.", "The food is being prepared.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["The bags are being carry upstairs.", "The bags are being carried upstairs.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+    ["The door is being paint.", "The door is being painted.", "Пассивный Present Continuous образуется по формуле am/is/are + being + V3. После being нужна третья форма глагола.", "continuous_passive"],
+
+    // Do / does with -ing
+    ["Do you waiting for me?", "Are you waiting for me?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does he taking a shower?", "Is he taking a shower?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does she talking on the phone?", "Is she talking on the phone?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do they playing outside?", "Are they playing outside?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do we going the right way?", "Are we going the right way?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does it raining now?", "Is it raining now?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do you looking for your keys?", "Are you looking for your keys?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does your mum cooking dinner?", "Is your mum cooking dinner?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do the children doing their homework?", "Are the children doing their homework?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does someone using this chair?", "Is someone using this chair?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do you listening to music?", "Are you listening to music?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does your phone charging?", "Is your phone charging?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do you working tomorrow?", "Are you working tomorrow?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does she coming with us tonight?", "Is she coming with us tonight?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do they moving house this week?", "Are they moving house this week?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does the water getting warmer?", "Is the water getting warmer?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do you enjoying your holiday?", "Are you enjoying your holiday?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does he still talking to the doctor?", "Is he still talking to the doctor?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do you joining us for lunch tomorrow?", "Are you joining us for lunch tomorrow?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Do you reading my email?", "Are you reading my email?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does he washing the dishes?", "Is he washing the dishes?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+    ["Does she waiting outside?", "Is she waiting outside?", "В вопросе Present Continuous используется am/is/are перед подлежащим, а не do/does.", "do_in_question"],
+
+    // Question word order
+    ["Where you are going?", "Where are you going?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["What she is doing?", "What is she doing?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["Why they are laughing?", "Why are they laughing?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["What time we are leaving?", "What time are we leaving?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["Where he is working today?", "Where is he working today?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["Why you are crying?", "Why are you crying?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["What the children are reading?", "What are the children reading?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+    ["Who she is calling?", "Who is she calling?", "В прямом вопросе с вопросительным словом (не подлежащим) форма be ставится перед подлежащим.", "question_word_order"],
+
+    // Do / does in negatives
+    ["She doesn't watching TV right now.", "She isn't watching TV right now.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["He doesn't wearing his glasses.", "He's not wearing his glasses.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["We don't waiting for the bus.", "We aren't waiting for the bus.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["They don't listening to me.", "They're not listening to me.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["It doesn't raining anymore.", "It isn't raining anymore.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["I don't using the computer right now.", "I'm not using the computer right now.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["She doesn't answering her phone.", "She's not answering her phone.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["He doesn't eating his lunch.", "He isn't eating his lunch.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["We don't going out tonight.", "We're not going out tonight.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["The children don't sleeping yet.", "The children aren't sleeping yet.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["My brother doesn't working today.", "My brother isn't working today.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["You don't looking at the right page.", "You're not looking at the right page.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["I don't taking the car today.", "I'm not taking the car today.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["She doesn't feeling well today.", "She isn't feeling well today.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["We don't staying at that hotel.", "We're not staying at that hotel.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+    ["The washing machine doesn't working.", "The washing machine isn't working.", "Отрицание Present Continuous образуется с am/is/are + not + V-ing, без do/does.", "do_in_negative"],
+
+    // Missing be in negatives
+    ["They not coming to dinner tonight.", "They aren't coming to dinner tonight.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["I not drinking coffee this week.", "I'm not drinking coffee this week.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["I not working next Monday.", "I'm not working next Monday.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["Why are you taking the bus today? My car not working.", "Why are you taking the bus today? My car isn't working.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["I not reading the news.", "I am not reading the news.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["He not cooking today.", "He is not cooking today.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["She not driving to work.", "She is not driving to work.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["We not playing tennis.", "We are not playing tennis.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["They not watching a film.", "They are not watching a film.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+    ["The baby not crying now.", "The baby is not crying now.", "В отрицании Present Continuous перед not необходима форма am/is/are.", "missing_be_negative"],
+
+    // Position of not
+    ["My parents not are staying here.", "My parents are not staying here.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["You not are helping me.", "You are not helping me.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["Anna not is using my phone.", "Anna is not using my phone.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["The dog not is eating its food.", "The dog is not eating its food.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["I not am wearing a coat.", "I am not wearing a coat.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["He not is listening to music.", "He is not listening to music.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["They not are waiting outside.", "They are not waiting outside.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["We not are having lunch yet.", "We are not having lunch yet.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["My sister not is studying today.", "My sister is not studying today.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+    ["The children not are drawing pictures.", "The children are not drawing pictures.", "В обычном отрицании Present Continuous not ставится после am/is/are.", "negative_word_order"],
+
+    // Missing -ing after be
+    ["We are paint our flat this week.", "We're painting our flat this week.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["You are stand in front of the door.", "You're standing in front of the door.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I am work from home this week.", "I'm working from home this week.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["He is take money out of his wallet.", "He's taking money out of his wallet.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["We are buy tickets at the station.", "We're buying tickets at the station.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I can hear music. Someone is play the piano.", "I can hear music. Someone is playing the piano.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["They are build a house near the school.", "They're building a house near the school.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["She is try to open the jar.", "She's trying to open the jar.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["It is get dark.", "It's getting dark.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["We are take the children to the zoo tomorrow.", "We're taking the children to the zoo tomorrow.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I am copy the words into my notebook.", "I'm copying the words into my notebook.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The children are draw pictures.", "The children are drawing pictures.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["She is have a birthday party on Friday.", "She's having a birthday party on Friday.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["She is pack her suitcase.", "She's packing her suitcase.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I am visit my grandparents this Sunday.", "I'm visiting my grandparents this Sunday.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The snow is melt.", "The snow is melting.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I am look up a word in the dictionary.", "I'm looking up a word in the dictionary.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["He is brush his teeth.", "He's brushing his teeth.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The bus is stop at the traffic lights.", "The bus is stopping at the traffic lights.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["We are look for a new flat.", "We're looking for a new flat.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The teacher is explain the exercise.", "The teacher is explaining the exercise.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The leaves are turn yellow.", "The leaves are turning yellow.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["We are have dinner with our friends tonight.", "We're having dinner with our friends tonight.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The dog is drink water.", "The dog is drinking water.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["He is ride his bike.", "He's riding his bike.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I am take the train at nine tomorrow.", "I'm taking the train at nine tomorrow.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["More people are use bikes.", "More people are using bikes.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["I am have lunch with my boss tomorrow.", "I'm having lunch with my boss tomorrow.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["The driver is open the bus doors.", "The driver is opening the bus doors.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+    ["She is prepare for an exam.", "She's preparing for an exam.", "После вспомогательного am/is/are в активном Present Continuous нужна форма V-ing, а не V1.", "missing_ing"],
+
+    // Am / is / are agreement
+    ["My phone are charging.", "My phone is charging.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["The show are beginning.", "The show is beginning.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["I is feeling better every day.", "I'm feeling better every day.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["He are looking for a job.", "He's looking for a job.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["He are filling a glass with water.", "He's filling a glass with water.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["I is washing my hands.", "I'm washing my hands.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["We is planning our weekend.", "We're planning our weekend.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["She are closing the curtains.", "She's closing the curtains.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["We is meeting outside the cinema at seven.", "We're meeting outside the cinema at seven.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["Your English are getting better.", "Your English is getting better.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["She are sending a voice message.", "She's sending a voice message.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["Is it still raining? No, the sun are shining.", "Is it still raining? No, the sun is shining.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["I is going to bed earlier these days.", "I'm going to bed earlier these days.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["The baby are growing fast.", "The baby is growing fast.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["We is flying to Rome on Friday.", "We're flying to Rome on Friday.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["I is helping my brother with his new shop this month.", "I'm helping my brother with his new shop this month.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["We is cleaning the kitchen.", "We're cleaning the kitchen.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["She are using her old phone for now.", "She's using her old phone for now.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["They is playing cards.", "They're playing cards.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["A woman are walking her dog.", "A woman is walking her dog.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["The room are getting warmer.", "The room is getting warmer.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["The water are getting hot.", "The water is getting hot.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["I is looking at the menu.", "I'm looking at the menu.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["They is moving the table.", "They're moving the table.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["He are working on a new project.", "He's working on a new project.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["The days is getting longer.", "The days are getting longer.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["We is waiting for our food.", "We're waiting for our food.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["My daughter are learning to swim.", "My daughter is learning to swim.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["She are choosing a birthday present.", "She's choosing a birthday present.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["She are driving home.", "She's driving home.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["My sister are drying her hair.", "My sister is drying her hair.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["My parents is watching the news.", "My parents are watching the news.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["She are cutting the bread.", "She's cutting the bread.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["He are learning to drive.", "He's learning to drive.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+    ["I is cooking pasta for dinner.", "I'm cooking pasta for dinner.", "Форма вспомогательного be должна согласовываться с подлежащим: I am, he/she/it is, you/we/they are; единственное число обычно is, множественное — are.", "be_agreement"],
+
+    // Missing am / is / are
+    ["She feeding the cat.", "She's feeding the cat.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["He watering the plants.", "He's watering the plants.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["I taking a break from work this month.", "I'm taking a break from work this month.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["I looking for the right bus stop.", "I'm looking for the right bus stop.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["I checking my email.", "I'm checking my email.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We leaving for the airport at five.", "We're leaving for the airport at five.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["The baby crying.", "The baby is crying.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["Anna talking to her neighbour.", "Anna is talking to her neighbour.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["He starting his new job on Monday.", "He's starting his new job on Monday.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["Prices going up.", "Prices are going up.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We having breakfast.", "We're having breakfast.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["I meeting Anna at six tonight.", "I'm meeting Anna at six tonight.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["They getting married next month.", "They're getting married next month.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["She seeing her dentist tomorrow morning.", "She's seeing her dentist tomorrow morning.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We living in a hotel until Friday.", "We're living in a hotel until Friday.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["I listening to a podcast.", "I'm listening to a podcast.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["Someone ringing the doorbell.", "Someone is ringing the doorbell.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["She paying for her shopping.", "She's paying for her shopping.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["They carrying boxes upstairs.", "They're carrying boxes upstairs.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["She writing her first book.", "She's writing her first book.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["The city becoming more crowded.", "The city is becoming more crowded.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["He fixing his bike.", "He's fixing his bike.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We taking an English course this summer.", "We're taking an English course this summer.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["He playing tennis with Tom on Sunday.", "He's playing tennis with Tom on Sunday.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["They staying in Spain for the summer.", "They're staying in Spain for the summer.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["My daughter growing up so fast.", "My daughter is growing up so fast.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["He opening a bottle of water.", "He's opening a bottle of water.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["It getting colder outside.", "It's getting colder outside.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["He washing the car.", "He's washing the car.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["The queue getting longer.", "The queue is getting longer.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["I reading a book about Italy.", "I'm reading a book about Italy.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We moving into our new flat on Saturday.", "We're moving into our new flat on Saturday.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["She taking her driving test next Tuesday.", "She's taking her driving test next Tuesday.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We eating lunch in the garden.", "We're eating lunch in the garden.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["It snowing outside.", "It's snowing outside.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["The waiter bringing our drinks.", "The waiter is bringing our drinks.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We shopping for shoes.", "We're shopping for shoes.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["My sister coming to stay with us this weekend.", "My sister is coming to stay with us this weekend.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["The weather getting better.", "The weather is getting better.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["She staying with her parents this month.", "She's staying with her parents this month.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["We walking along the beach.", "We're walking along the beach.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+    ["They crossing the street.", "They're crossing the street.", "Форма V-ing сама по себе не образует сказуемое Present Continuous. Перед ней нужна соответствующая форма am/is/are.", "missing_be"],
+
+    // Third-person -s after be
+    ["She is reads a magazine.", "She is reading a magazine.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["He is drinks some tea.", "He is drinking some tea.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["Anna is cooks lunch.", "Anna is cooking lunch.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["My dad is drives to the station.", "My dad is driving to the station.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["The cat is sits on the chair.", "The cat is sitting on the chair.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["Tom is plays the guitar.", "Tom is playing the guitar.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+];
+
+const present_continuous_error_labels = {
+    "ing_final_e": "-ing: silent final e",
+    "ing_doubling": "-ing: consonant doubling",
+    "ing_ie": "-ing: ie → y",
+    "ing_y": "-ing: keep y",
+    "stative_verb": "Stative verbs",
+    "short_answer": "Short answers",
+    "continuous_passive": "Present Continuous passive",
+    "do_in_question": "Do / does with -ing",
+    "question_word_order": "Question word order",
+    "do_in_negative": "Do / does in negatives",
+    "missing_be_negative": "Missing be in negatives",
+    "negative_word_order": "Position of not",
+    "missing_ing": "Missing -ing after be",
+    "be_agreement": "Am / is / are agreement",
+    "missing_be": "Missing am / is / are",
+    "inflected_verb_after_be": "Third-person -s after be"
+};
+
 const exercises_present_continuous_all = [
     ...exercises_present_continuous_ing_forms,
     ...exercises_present_continuous_affirmative,
@@ -858,6 +1139,7 @@ let g_practice_future_arrangements = null;
 let g_practice_simple_continuous = null;
 let g_practice_describing_scenes = null;
 let g_practice_mixed_dialogues = null;
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -1000,7 +1282,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 
 
-
+         {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_present_continuous_incorrect,
+                error_labels: present_continuous_error_labels
+            });
+        }
         {
           const statistics = new PracticeStatistics(
               document.getElementById('practice_statistics'),
@@ -1028,51 +1316,51 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 function checkAnswerIngForms(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_ing_forms.getAnswer();
 }
 function checkAnswerAffirmative(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_affirmative.getAnswer();
 }
 function checkAnswerQuestions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_question.getAnswer();
 }
 function checkAnswerNegative(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_negative.getAnswer();
 }
 function checkAnswerActionsNow(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_actions_now.getAnswer();
 }
 function checkAnswerTemporarySituations(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_temporary_situations.getAnswer();
 }
 function checkAnswerChangingSituations(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_changing_situations.getAnswer();
 }
 function checkAnswerFutureArrangements(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_future_arrangements.getAnswer();
 }
 function checkAnswerSimpleContinuous(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_simple_continuous.getAnswer();
 }
 function checkAnswerDescribingScenes(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_describing_scenes.getAnswer();
 }
 function checkAnswerMixedDialogues(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_mixed_dialogues.getAnswer();
 }
 

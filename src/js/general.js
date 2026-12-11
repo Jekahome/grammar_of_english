@@ -1,8 +1,6 @@
 
 window.globalScriptReady = new Promise(resolve => {
     document.addEventListener('DOMContentLoaded', async () => {
-        resolve();
-
         document.querySelectorAll('.quiet-loop').forEach(function(audio) {
           audio.volume = 0.2;
           audio.loop = true;
@@ -15,9 +13,8 @@ window.globalScriptReady = new Promise(resolve => {
             source.src = base + originalSrc;
             audio.load();
           }
-
         });
-
+        resolve();
     });
 });
 
@@ -6425,7 +6422,7 @@ const words_c2 = [
 ];
 
 //---------------------------------------------------------------------------
-function textNormalize(input) {
+function g_textNormalize(input) {
   const contractions = { 
     "they're": "they are",
     "you're": "you are",

@@ -415,19 +415,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralHave(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_have.getAnswer();
 }
 function checkAnswerGeneralHaveNoun(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_have_noun.getAnswer();
 }
 function checkAnswerGeneralHaveObligations(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_have_obligations.getAnswer();
 }
 function checkAnswerGeneralHaveAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_have_all_exercises.getAnswer();
 }
 </script>   

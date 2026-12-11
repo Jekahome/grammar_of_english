@@ -25,10 +25,10 @@ class PracticeCorrectIncorrect {
         this.#container = container;
         this.#error_labels = {...error_labels};
         for (const [incorrect, correct, explanation, type] of exercises) {
-            if (![incorrect, correct, explanation, type].every(v => typeof v === 'string' && v.trim()) || textNormalize(incorrect) === textNormalize(correct)) {
+            if (![incorrect, correct, explanation, type].every(v => typeof v === 'string' && v.trim()) || g_textNormalize(incorrect) === g_textNormalize(correct)) {
                 throw new Error('Invalid exercise: expected [incorrect, correct, explanation, type]');
             }
-            const group = textNormalize(correct);
+            const group = g_textNormalize(correct);
             this.#items.push(
                 {sentence: correct, correct, explanation: '', type, valid: true, group},
                 {sentence: incorrect, correct, explanation, type, valid: false, group}
@@ -97,7 +97,7 @@ class PracticeCorrectIncorrect {
         const groups = new Set();
         const sentences = new Set();
         const add = item => {
-            const key = textNormalize(item.sentence);
+            const key = g_textNormalize(item.sentence);
             if (groups.has(item.group) || sentences.has(key)) return false;
             const limit = item.valid ? goodCount : 4 - goodCount;
             if (result.filter(other => other.valid === item.valid).length >= limit) return false;
@@ -118,7 +118,7 @@ class PracticeCorrectIncorrect {
                 if (chosen.length === 4) return chosen;
                 for (let i = start; i < pool.length; i++) {
                     const item = pool[i];
-                    if (chosen.some(other => other.group === item.group || textNormalize(other.sentence) === textNormalize(item.sentence))) continue;
+                    if (chosen.some(other => other.group === item.group || g_textNormalize(other.sentence) === g_textNormalize(item.sentence))) continue;
                     if (chosen.filter(other => other.valid === item.valid).length >= (item.valid ? goodCount : 4 - goodCount)) continue;
                     const found = find([...chosen, item], i + 1);
                     if (found) return found;
@@ -231,7 +231,7 @@ class PracticeCorrectIncorrect {
             const item = row.item;
             const selectedCorrectly = row.checkbox.checked === item.valid;
             const answer = row.answer.value.trim();
-            const correctionCorrect = !answer || textNormalize(answer) === textNormalize(item.correct);
+            const correctionCorrect = !answer || g_textNormalize(answer) === g_textNormalize(item.correct);
             const success = selectedCorrectly && correctionCorrect;
             const pending = !this.#completed.has(item.id);
             if (pending && !row.helped) {

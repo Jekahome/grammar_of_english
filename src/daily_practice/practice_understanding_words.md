@@ -160,15 +160,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerEn(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_en.getAnswer();
 }
 function checkAnswerRu(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_ru.getAnswer();
 }
 function checkAnswerAssociations(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_associations.getAnswer();
 }
 

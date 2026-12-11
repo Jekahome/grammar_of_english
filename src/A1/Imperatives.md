@@ -364,31 +364,31 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralOrder(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_order.getAnswer();
 }
 function checkAnswerGeneralWish(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_wish.getAnswer();
 }
 function checkAnswerGeneralInstructions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_instructions.getAnswer();
 }
 function checkAnswerGeneralProposals(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_proposals.getAnswer();
 }
 function checkAnswerGeneralWarnings(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_warnings.getAnswer();
 }
 function checkAnswerGeneralPhrasalVerbs(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_phrasal_verbs.getAnswer();
 }
 function checkAnswerGeneralAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 </script>   

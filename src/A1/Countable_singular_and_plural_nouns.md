@@ -474,16 +474,16 @@ Plural-only nouns
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
+
 ---
 
 <h2>Your progress</h2>
 <div id="practice_statistics"></div> 
 
 <script>
-
  
-
-
 const exercises_regular_plurals = [
     ["I see a cat.", "Я вижу кота."],
     ["I see nine cats.", "Я вижу девять котов."],
@@ -614,7 +614,6 @@ const exercises_irregular_plurals = [
     ["Two people are waiting outside.", "Два человека ждут на улице."],
 ];
 
-
 const exercises_countable_nouns = [
     ["My friends always help me.", "Мои друзья всегда мне помогают."],
     ["There are three rooms in my flat.", "В моей квартире три комнаты."],
@@ -645,6 +644,7 @@ const exercises_countable_nouns = [
     ["Each child has a book.", "У каждого ребёнка есть книга."],
     ["The shops are open.", "Магазины открыты."],
 ];
+
 const exercises_uncountable_nouns = [
     ["I don't drink coffee in the evening.", "Я не пью кофе вечером."],
     ["I smell coffee.", "Я чувствую запах кофе."],
@@ -722,6 +722,7 @@ const exercises_uncountable_nouns = [
     ["We have enough food.", "У нас достаточно еды."],
     ["There is some rice on the plate.", "На тарелке есть немного риса."],
 ];
+
 const exercises_quantity_and_number = [
     ["We need thirteen bottles of water.", "Нам нужно тринадцать бутылок воды."],
     ["Fourteen bottles of water are on the table.", "Четырнадцать бутылок воды на столе."],
@@ -746,6 +747,7 @@ const exercises_quantity_and_number = [
     ["I need a sheet of paper.", "Мне нужен лист бумаги."],
     ["I need five sheets of paper.", "Мне нужно пять листов бумаги."],
 ];
+
 const exercises_countable_uncountable = [
     ["We ordered three coffees and eleven teas.", "Мы заказали три кофе и одиннадцать чая."],
     ["Let's have a coffee.", "Давай выпьем кофе (чашку кофе)."],
@@ -785,6 +787,7 @@ const exercises_countable_uncountable = [
     ["I need some paper.", "Мне нужна бумага."],
     ["I read a paper every morning.", "Я читаю газету каждое утро."],
 ];
+
 const exercises_plural_only_nouns = [
     ["My jeans are blue.", "Мои джинсы синие."],
     ["These jeans are new.", "Эти джинсы новые."],
@@ -835,6 +838,288 @@ const exercises_plural_pronunciation = [
     ["I eat oranges every day.", "Я ем апельсины каждый день."]
 ];
 
+const exercises_nouns_incorrect = [
+    ["I see nine cat.", "I see nine cats.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I have nineteen pen.", "I have nineteen pens.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I hear many dog.", "I hear many dogs.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["We have eighteen class today.", "We have eighteen classes today.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I see three fox.", "I see three foxes.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I need four brush.", "I need four brushes.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I have many potato.", "I have many potatoes.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I see five piano.", "I see five pianos.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I have six knife.", "I have six knives.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I see many baby.", "I see many babies.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["She has seven diary.", "She has seven diaries.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I have two photo of my family.", "I have two photos of my family.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I have three key.", "I have three keys.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["We have two quiz today.", "We have two quizzes today.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["He has two apple.", "He has two apples.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["She has a few friend here.", "She has a few friends here.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["How many brother do you have?", "How many brothers do you have?", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["We need two cup.", "We need two cups.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I have two dog.", "I have two dogs.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I bought three ticket yesterday.", "I bought three tickets yesterday.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["She has four sister.", "She has four sisters.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["He reads two book a month.", "He reads two books a month.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["We visited five shop.", "We visited five shops.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I can see six bird.", "I can see six birds.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["They have three bedroom.", "They have three bedrooms.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I washed ten plate.", "I washed ten plates.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["We ate four sandwich.", "We ate four sandwiches.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["She bought two dress.", "She bought two dresses.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I need five envelope.", "I need five envelopes.", "После числительного больше одного или указания на несколько предметов нужна форма множественного числа.", "missing_plural"],
+    ["I see a cats.", "I see a cat.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["This is a books.", "This is a book.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I have a pens.", "I have a pen.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["He has a new cars.", "He has a new car.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I'm waiting for a buses.", "I'm waiting for a bus.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["We have an English classes.", "We have an English class.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I wash a dishes.", "I wash a dish.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I need a brushes.", "I need a brush.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["She eats a peaches.", "She eats a peach.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I have one knives.", "I have one knife.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I have a keys.", "I have a key.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I have one brothers.", "I have one brother.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["Every rooms has a window.", "Every room has a window.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["Each children has a book.", "Each child has a book.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["She is a teachers.", "She is a teacher.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["He has an apples.", "He has an apple.", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["Do you have a questions?", "Do you have a question?", "После a/an, one, every или each в этой конструкции требуется существительное в единственном числе.", "unnecessary_plural"],
+    ["I wash the dishs.", "I wash the dishes.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["These are my watchs.", "These are my watches.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["There are boxs on the floor.", "There are boxes on the floor.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["She eats peachs.", "She eats peaches.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["I bought two sandwichs for lunch.", "I bought two sandwiches for lunch.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["The churchs are old.", "The churches are old.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["I watched three matchs last week.", "I watched three matches last week.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["There are two bushs in the garden.", "There are two bushes in the garden.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["She has two dresss.", "She has two dresses.", "После шипящих и свистящих окончаний в этих словах используется -es, а не просто -s.", "plural_es"],
+    ["These are storys.", "These are stories.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["Big citys are busy.", "Big cities are busy.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["Those are strawberrys.", "Those are strawberries.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["They are boies.", "They are boys.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["These are toies.", "These are toys.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["I lost my keies.", "I lost my keys.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["She has two puppys.", "She has two puppies.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["We have three partys this week.", "We have three parties this week.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["The familys live here.", "The families live here.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["I work on Sundaies.", "I work on Sundays.", "После согласной y меняется на -ies, а после гласной y сохраняется и добавляется -s.", "plural_y"],
+    ["These are tomatos.", "These are tomatoes.", "Для этих слов нужно запомнить форму множественного числа: некоторые получают -es, другие только -s.", "plural_o"],
+    ["I bought three potatos.", "I bought three potatoes.", "Для этих слов нужно запомнить форму множественного числа: некоторые получают -es, другие только -s.", "plural_o"],
+    ["There are two pianoes in the hall.", "There are two pianos in the hall.", "Для этих слов нужно запомнить форму множественного числа: некоторые получают -es, другие только -s.", "plural_o"],
+    ["There are two radioes in the room.", "There are two radios in the room.", "Для этих слов нужно запомнить форму множественного числа: некоторые получают -es, другие только -s.", "plural_o"],
+    ["I visited two zooes.", "I visited two zoos.", "Для этих слов нужно запомнить форму множественного числа: некоторые получают -es, другие только -s.", "plural_o"],
+    ["She printed four photoes.", "She printed four photos.", "Для этих слов нужно запомнить форму множественного числа: некоторые получают -es, другие только -s.", "plural_o"],
+    ["There are many wolfs in the forest.", "There are many wolves in the forest.", "У этих существительных нужно запомнить множественное число: некоторые меняют -f/-fe на -ves, другие добавляют -s.", "plural_f"],
+    ["I have twenty knifes.", "I have twenty knives.", "У этих существительных нужно запомнить множественное число: некоторые меняют -f/-fe на -ves, другие добавляют -s.", "plural_f"],
+    ["These are leafs from that tree.", "These are leaves from that tree.", "У этих существительных нужно запомнить множественное число: некоторые меняют -f/-fe на -ves, другие добавляют -s.", "plural_f"],
+    ["These shelfs are empty.", "These shelves are empty.", "У этих существительных нужно запомнить множественное число: некоторые меняют -f/-fe на -ves, другие добавляют -s.", "plural_f"],
+    ["They are here with their wifes.", "They are here with their wives.", "У этих существительных нужно запомнить множественное число: некоторые меняют -f/-fe на -ves, другие добавляют -s.", "plural_f"],
+    ["I cut two loafes of bread.", "I cut two loaves of bread.", "У этих существительных нужно запомнить множественное число: некоторые меняют -f/-fe на -ves, другие добавляют -s.", "plural_f"],
+    ["We saw three giraffs at the zoo.", "We saw three giraffes at the zoo.", "Giraffe заканчивается на -e и образует множественное число добавлением -s: giraffes.", "plural_f"],
+    ["We are womans.", "We are women.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["They are mans.", "They are men.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["The childs are happy.", "The children are happy.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["My foots hurt.", "My feet hurt.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["I see eight mices.", "I see eight mice.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["These are tooths.", "These are teeth.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["The childrens are playing.", "The children are playing.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["These mens are teachers.", "These men are teachers.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["They are strong womens.", "They are strong women.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["My teeths are white.", "My teeth are white.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Look, ten mices!", "Look, ten mice!", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Two personses are waiting for the bus.", "Two people are waiting for the bus.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["I can see three geeses.", "I can see three geese.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Two childrens are outside.", "Two children are outside.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["She has two childs.", "She has two children.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["I brush my tooths twice a day.", "I brush my teeth twice a day.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["He has cold foots.", "He has cold feet.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Three womans work here.", "Three women work here.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Four mans are in the kitchen.", "Four men are in the kitchen.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["The cat caught two mices in the garden.", "The cat caught two mice in the garden.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Six geeses are near the lake.", "Six geese are near the lake.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["I saw two childs at the park.", "I saw two children at the park.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["The baby has two tooths.", "The baby has two teeth.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["My new shoes hurt my foots.", "My new shoes hurt my feet.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["Both womans are doctors.", "Both women are doctors.", "У этого существительного особая форма множественного числа; обычное окончание -s здесь не подходит.", "irregular_plural"],
+    ["There are many sheeps.", "There are many sheep.", "У sheep и deer формы единственного и множественного числа совпадают. У fish обычная форма для нескольких рыб — fish; fishes тоже возможно, поэтому здесь не проверяется как ошибка.", "unchanged_plural"],
+    ["There are two deers in the forest.", "There are two deer in the forest.", "У sheep и deer формы единственного и множественного числа совпадают. У fish обычная форма для нескольких рыб — fish; fishes тоже возможно, поэтому здесь не проверяется как ошибка.", "unchanged_plural"],
+    ["We saw five sheeps on the farm.", "We saw five sheep on the farm.", "У sheep и deer формы единственного и множественного числа совпадают. У fish обычная форма для нескольких рыб — fish; fishes тоже возможно, поэтому здесь не проверяется как ошибка.", "unchanged_plural"],
+    ["Three deers crossed the road.", "Three deer crossed the road.", "У sheep и deer формы единственного и множественного числа совпадают. У fish обычная форма для нескольких рыб — fish; fishes тоже возможно, поэтому здесь не проверяется как ошибка.", "unchanged_plural"],
+    ["I can see ten sheeps.", "I can see ten sheep.", "У sheep и deer формы единственного и множественного числа совпадают. У fish обычная форма для нескольких рыб — fish; fishes тоже возможно, поэтому здесь не проверяется как ошибка.", "unchanged_plural"],
+    ["The farmer has twenty sheeps.", "The farmer has twenty sheep.", "У sheep и deer формы единственного и множественного числа совпадают. У fish обычная форма для нескольких рыб — fish; fishes тоже возможно, поэтому здесь не проверяется как ошибка.", "unchanged_plural"],
+    ["I need book.", "I need a book.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["There is student in the room.", "There is a student in the room.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["We don't have car.", "We don't have a car.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["That is big table.", "That is a big table.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["She is girl.", "She is a girl.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["He is boy.", "He is a boy.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["I see fox.", "I see a fox.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["This is tomato.", "This is a tomato.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["I have potato.", "I have a potato.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["I see piano.", "I see a piano.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["I have knife.", "I have a knife.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["She has scarf.", "She has a scarf.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["She has diary.", "She has a diary.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["This is toy.", "This is a toy.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["I can see goose.", "I can see a goose.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["I want new chair.", "I want a new chair.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["He bought bicycle yesterday.", "He bought a bicycle yesterday.", "Обычное исчисляемое существительное в единственном числе в этой конструкции требует определителя, например a/an, the или my.", "missing_determiner"],
+    ["My parents give me good advices.", "My parents give me good advice.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["Our teachers need more informations.", "Our teachers need more information.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["The workers moved the furnitures.", "The workers moved the furniture.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["Do your children get a lot of homeworks?", "Do your children get a lot of homework?", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["Young parents often need good advices.", "Young parents often need good advice.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I packed my luggages before the trip.", "I packed my luggage before the trip.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["We bought new equipments for the gym.", "We bought new equipment for the gym.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I have too much homeworks.", "I have too much homework.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["She gave me some useful informations.", "She gave me some useful information.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I need more informations about the ticket.", "I need more information about the ticket.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["We need some new furnitures.", "We need some new furniture.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["Please give me some advices.", "Please give me some advice.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["He has a lot of luggages.", "He has a lot of luggage.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["My sister does the houseworks every day.", "My sister does the housework every day.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["We need more equipments for the kitchen.", "We need more equipment for the kitchen.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I found some useful informations online.", "I found some useful information online.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["She gave us a lot of advices.", "She gave us a lot of advice.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I finished my homeworks before dinner.", "I finished my homework before dinner.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["They bought some furnitures for the bedroom.", "They bought some furniture for the bedroom.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["Please send me more informations.", "Please send me more information.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["We have too much luggages for this car.", "We have too much luggage for this car.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["He needs more advices about his job.", "He needs more advice about his job.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["The school has new equipments.", "The school has new equipment.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I do my houseworks on Saturday.", "I do my housework on Saturday.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["She gave him useful advices.", "She gave him useful advice.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I have a lot of homeworks today.", "I have a lot of homework today.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["We have enough informations now.", "We have enough information now.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["They moved all their furnitures yesterday.", "They moved all their furniture yesterday.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["She put her luggages in the car.", "She put her luggage in the car.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I need some more advices.", "I need some more advice.", "В данном значении существительное неисчисляемое и не получает обычное окончание множественного числа.", "uncountable_plural"],
+    ["I need an advice.", "I need some advice.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["She gave me an information.", "She gave me some information.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["We bought a furniture.", "We bought some furniture.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["I have a homework to do.", "I have some homework to do.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["He needs an equipment for his job.", "He needs some equipment for his job.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["She has a luggage.", "She has some luggage.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["Can you give me an advice?", "Can you give me some advice?", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["I found a useful information.", "I found some useful information.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["We need a new furniture for this room.", "We need some new furniture for this room.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["I have a good news for you.", "I have some good news for you.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["She bought a new equipment for the shop.", "She bought some new equipment for the shop.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["He gave me a good advice.", "He gave me some good advice.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["I need an information about the bus.", "I need some information about the bus.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["We have a heavy luggage.", "We have some heavy luggage.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["There is a furniture in the hall.", "There is some furniture in the hall.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["My teacher gave me a homework.", "My teacher gave me some homework.", "В данном неисчисляемом значении a/an непосредственно перед существительным не используется.", "uncountable_article"],
+    ["The new furniture are in the room.", "The new furniture is in the room.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["My homework are difficult.", "My homework is difficult.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["My luggage are in the car.", "My luggage is in the car.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The equipment are new.", "The equipment is new.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["My money are in my bag.", "My money is in my bag.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["Your advice are useful.", "Your advice is useful.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["This information are important.", "This information is important.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The milk are cold.", "The milk is cold.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["Water are good for you.", "Water is good for you.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["Rice are in the kitchen.", "Rice is in the kitchen.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["There are snow on the mountains in winter.", "There is snow on the mountains in winter.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["There are smoke in the kitchen.", "There is smoke in the kitchen.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The light in this room are very bright.", "The light in this room is very bright.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The food are ready.", "The food is ready.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["Her hair are very long.", "Her hair is very long.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The housework are finished.", "The housework is finished.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The bread are fresh.", "The bread is fresh.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["The information on this page are useful.", "The information on this page is useful.", "Неисчисляемое существительное в данном значении требует глагола в единственном числе.", "uncountable_agreement"],
+    ["My jeans is blue.", "My jeans are blue.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["These jeans is new.", "These jeans are new.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["Your trousers is clean.", "Your trousers are clean.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["Those trousers is too long.", "Those trousers are too long.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["My shorts is black.", "My shorts are black.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["Where is my shorts?", "Where are my shorts?", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["Where is my glasses?", "Where are my glasses?", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["My glasses is on the table.", "My glasses are on the table.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["These sunglasses is nice.", "These sunglasses are nice.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["The scissors is in the bag.", "The scissors are in the bag.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["These scissors is small.", "These scissors are small.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["My clothes is wet.", "My clothes are wet.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["Your clothes is clean.", "Your clothes are clean.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["The stairs is wet.", "The stairs are wet.", "В данном значении существительное употребляется во множественном числе и требует соответствующей формы глагола.", "plural_only_agreement"],
+    ["The news are interesting.", "The news is interesting.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["The news are good.", "The news is good.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["Mathematics are difficult.", "Mathematics is difficult.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["Physics are interesting.", "Physics is interesting.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["Economics are important.", "Economics is important.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["The news from school are bad.", "The news from school is bad.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["Maths are my favourite subject.", "Maths is my favourite subject.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["Physics are my favourite subject.", "Physics is my favourite subject.", "News и названия учебных дисциплин в этих значениях имеют форму на -s, но согласуются с глаголом в единственном числе.", "plural_looking_singular"],
+    ["The child are happy.", "The child is happy.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["These flowers is beautiful.", "These flowers are beautiful.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["Where are my key?", "Where is my key?", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["Where is my keys?", "Where are my keys?", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["The shops is open.", "The shops are open.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["The rooms is big.", "The rooms are big.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["The boys is at school.", "The boys are at school.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["The buses is late.", "The buses are late.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["These boxes is empty.", "These boxes are empty.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["Two people is waiting outside.", "Two people are waiting outside.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["My friends is at home today.", "My friends are at home today.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["The little city are nice.", "The little city is nice.", "Глагол согласуется с числом подлежащего: в этих примерах единственное число требует is, множественное — are.", "countable_agreement"],
+    ["We need thirteen bottle of water.", "We need thirteen bottles of water.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["I want three slice of bread.", "I want three slices of bread.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["I need five sheet of paper.", "I need five sheets of paper.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["I have two pair of glasses.", "I have two pairs of glasses.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["I need a pairs of scissors for this job.", "I need a pair of scissors for this job.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["I need a loaves of bread for breakfast.", "I need a loaf of bread for breakfast.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["I need two piece of advice.", "I need two pieces of advice.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["We bought three bag of rice.", "We bought three bags of rice.", "При подсчёте изменяется число счётного слова (bottle, piece, pair и т. п.), а не неисчисляемого существительного.", "unit_number"],
+    ["This pair of jeans are too small.", "This pair of jeans is too small.", "Глагол согласуется со счётным словом, а не с существительным после of.", "unit_agreement"],
+    ["These two pairs of jeans is new.", "These two pairs of jeans are new.", "Глагол согласуется со счётным словом, а не с существительным после of.", "unit_agreement"],
+    ["This pair of glasses are expensive.", "This pair of glasses is expensive.", "Глагол согласуется со счётным словом, а не с существительным после of.", "unit_agreement"],
+    ["Two cups of tea is on the table.", "Two cups of tea are on the table.", "Глагол согласуется со счётным словом, а не с существительным после of.", "unit_agreement"],
+    ["A bag of rice are in the kitchen.", "A bag of rice is in the kitchen.", "Глагол согласуется со счётным словом, а не с существительным после of.", "unit_agreement"],
+    ["Two bags of rice is in the kitchen.", "Two bags of rice are in the kitchen.", "Глагол согласуется со счётным словом, а не с существительным после of.", "unit_agreement"],
+    ["There is too many coffee in my cup.", "There is too much coffee in my cup.", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["I have a few time left before class.", "I have a little time left before class.", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["There isn't many water left.", "There isn't much water left.", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["How much sisters do you have?", "How many sisters do you have?", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["I have much books on my desk.", "I have many books on my desk.", "Books — исчисляемое существительное во множественном числе, поэтому используется many, а не much.", "countability_quantifier"],
+    ["We have a little chairs in this room.", "We have a few chairs in this room.", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["How many money do you need?", "How much money do you need?", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["She has a few homework to do.", "She has a little homework to do.", "Many/a few требуют исчисляемого множественного числа, much/a little — неисчисляемого существительного.", "countability_quantifier"],
+    ["I broke a glasses yesterday.", "I broke a glass yesterday.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["My grandmother has a chickens in her garden.", "My grandmother has a chicken in her garden.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["There are two drinking glass on the table.", "There are two drinking glasses on the table.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["We ordered a coffees for each person.", "We ordered a coffee for each person.", "В кафе a coffee может означать одну порцию кофе; после a нужна форма единственного числа.", "countability_context"],
+    ["I read a papers every morning.", "I read a paper every morning.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["I found a hairs in my soup.", "I found a hair in my soup.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["We need to buy a new lights for the kitchen.", "We need to buy a new light for the kitchen.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["I bought a new irons to iron my shirts.", "I bought a new iron to iron my shirts.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["She ate a chocolates from the box.", "She ate a chocolate from the box.", "Число и определитель зависят от значения существительного: отдельный предмет или порция исчисляемы, вещество или общее количество — нет.", "countability_context"],
+    ["Two people are here, and one people is outside.", "Two people are here, and one person is outside.", "Для одного человека нужна форма person; для нескольких людей обычно people.", "irregular_plural"],
+    ["I can see one fishes in the tank.", "I can see one fish in the tank.", "После one нужна форма единственного числа fish. Во множественном числе fish часто не меняется.", "unnecessary_plural"],
+];
+
+const nouns_error_labels = {
+    "missing_plural": "Missing plural ending",
+    "unnecessary_plural": "Plural after singular determiner",
+    "plural_es": "Plural: -es",
+    "plural_y": "Plural: consonant + y / vowel + y",
+    "plural_o": "Plural: nouns ending in -o",
+    "plural_f": "Plural: -f / -fe",
+    "irregular_plural": "Irregular plurals",
+    "unchanged_plural": "Unchanged plural: sheep / deer / fish",
+    "missing_determiner": "Missing singular noun determiner",
+    "uncountable_plural": "Uncountable noun with plural ending",
+    "uncountable_article": "A / an with uncountable noun",
+    "uncountable_agreement": "Uncountable noun + singular verb",
+    "plural_only_agreement": "Plural-only nouns + plural verb",
+    "plural_looking_singular": "News / school subjects + singular verb",
+    "countable_agreement": "Countable noun: singular / plural agreement",
+    "unit_number": "Number of units / pairs",
+    "unit_agreement": "Unit / pair: verb agreement",
+    "countability_quantifier": "Countability and quantity words",
+    "countability_context": "Countable / uncountable meaning"
+};
+
 const exercises_easy_listen_and_write = [
     ...exercises_regular_plurals,
     ...exercises_irregular_plurals,
@@ -855,6 +1140,7 @@ let g_practice_irregular_plurals = null;
 let g_practice_regular_plurals = null;
 let g_practice_quantity_and_number = null;
 let g_practice_countable_and_uncountable_meanings = null;
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -961,7 +1247,13 @@ document.addEventListener('DOMContentLoaded', async () => {
         }
 
 
-
+        {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_nouns_incorrect,
+                error_labels: nouns_error_labels
+            });
+        }
         {
           const statistics = new PracticeStatistics(
               document.getElementById('practice_statistics'),
@@ -984,39 +1276,39 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 function checkAnswerUncountableNouns(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_uncountable_nouns.getAnswer();
 }
 function checkAnswerCountableNouns(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_countable_nouns.getAnswer();
 }
 function checkAnswerPluralOnlyNouns(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_plural_only_nouns.getAnswer();
 }
 function checkAnswerPluralPronunciation(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_plural_pronunciation.getAnswer();
 }
 function checkAnswerIrregularPlurals(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_irregular_plurals.getAnswer();
 }
 function checkAnswerRegularPlurals(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_regular_plurals.getAnswer();
 }
 function checkAnswerQuantityAndNumber(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_quantity_and_number.getAnswer();
 }
 function checkAnswerCountableUncountable(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_countable_and_uncountable_meanings.getAnswer();
 }
 

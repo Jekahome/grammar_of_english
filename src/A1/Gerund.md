@@ -187,6 +187,8 @@
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
 
 ---
 
@@ -360,6 +362,190 @@ const exercises_gerund_mixed_dialogues = [
     ["Are you interested in cooking? Yes, but I'm not very good at it.", "Тебе интересно готовить? Да, но у меня это не очень хорошо получается."]
 ];
 
+const exercises_gerund_incorrect = [
+
+    // To-infinitive after enjoy
+    ["He enjoys to play football.", "He enjoys playing football.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["Tom enjoys to listen to music.", "Tom enjoys listening to music.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["Does he enjoy to swim?", "Does he enjoy swimming?", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["My mum enjoys to grow flowers.", "My mum enjoys growing flowers.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["We enjoy to eat outside.", "We enjoy eating outside.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["She doesn't enjoy to drive at night.", "She doesn't enjoy driving at night.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["Do you enjoy to meet new people?", "Do you enjoy meeting new people?", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["I enjoy to sing in the shower.", "I enjoy singing in the shower.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["He enjoys to make breakfast.", "He enjoys making breakfast.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["She's cooking dinner. She enjoys to cook.", "She's cooking dinner. She enjoys cooking.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["I'm learning English. I enjoy to learn languages.", "I'm learning English. I enjoy learning languages.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["They're playing tennis. They enjoy to play together.", "They're playing tennis. They enjoy playing together.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["I'm driving to work. I don't enjoy to drive.", "I'm driving to work. I don't enjoy driving.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["I want to buy a bike because I enjoy to cycle.", "I want to buy a bike because I enjoy cycling.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["He wants to make a film. He enjoys to tell stories.", "He wants to make a film. He enjoys telling stories.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["They want to go to the park. They enjoy to walk there.", "They want to go to the park. They enjoy walking there.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["We enjoy to walk and talking together.", "We enjoy walking and talking together.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["I enjoy to read books before going to bed.", "I enjoy reading books before going to bed.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["My friends enjoy to dance at parties.", "My friends enjoy dancing at parties.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["Does your dad enjoy to fish?", "Does your dad enjoy fishing?", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["I don't enjoy to get up early.", "I don't enjoy getting up early.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["She enjoys to take photos of birds.", "She enjoys taking photos of birds.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["We enjoy to cook together on Sundays.", "We enjoy cooking together on Sundays.", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+    ["Do you enjoy to watch cartoons?", "Do you enjoy watching cartoons?", "После enjoy, если далее называется действие, используется форма -ing, а не инфинитив с to.", "enjoy_to_infinitive"],
+
+    // Bare verb after like / love / hate / enjoy
+    ["I like read books.", "I like reading books.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["She loves cook for her family.", "She loves cooking for her family.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["We hate wait for the bus.", "We hate waiting for the bus.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["They like watch films together.", "They like watching films together.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["I don't like wash the dishes.", "I don't like washing the dishes.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["My sister loves take photos.", "My sister loves taking photos.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["She hates get up early.", "She hates getting up early.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["Do you like dance?", "Do you like dancing?", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["We love spend time together.", "We love spending time together.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["He doesn't like clean his room.", "He doesn't like cleaning his room.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["I like learn new words.", "I like learning new words.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["Do they like play cards?", "Do they like playing cards?", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["I hate lose my keys.", "I hate losing my keys.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["He loves ride his bike.", "He loves riding his bike.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["My dad likes fix things.", "My dad likes fixing things.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["I like draw animals.", "I like drawing animals.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["They love travel by train.", "They love travelling by train.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["He hates do homework.", "He hates doing homework.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["She likes wear bright colours.", "She likes wearing bright colours.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["Does your brother like fish?", "Does your brother like fishing?", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["My children love play in the snow.", "My children love playing in the snow.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["We enjoy read in the garden.", "We enjoy reading in the garden.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["I enjoy walk to school.", "I enjoy walking to school.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["She enjoys swim in the sea.", "She enjoys swimming in the sea.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["He enjoys draw pictures.", "He enjoys drawing pictures.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["Do you enjoy cook at home?", "Do you enjoy cooking at home?", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["They enjoy play board games.", "They enjoy playing board games.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+    ["I don't enjoy wash my car.", "I don't enjoy washing my car.", "После like, love и hate действие можно выразить формой -ing или инфинитивом с to; после enjoy нужна форма -ing. Базовая форма без to здесь не подходит.", "bare_verb_after_preference"],
+
+    // Finite verb after preference verb
+    ["She likes reads in bed.", "She likes reading in bed.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["He loves plays with his dog.", "He loves playing with his dog.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["My brother enjoys cooks dinner.", "My brother enjoys cooking dinner.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["Anna hates waits in long lines.", "Anna hates waiting in long lines.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["My son likes watches football.", "My son likes watching football.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["She enjoys makes cakes.", "She enjoys making cakes.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["He hates washes his car.", "He hates washing his car.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["My sister loves sings.", "My sister loves singing.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["I enjoyed visited the museum.", "I enjoyed visiting the museum.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+    ["We enjoyed talked to our friends.", "We enjoyed talking to our friends.", "Когда второе действие является дополнением к глаголу предпочтения, оно не принимает личное окончание -s или форму прошедшего времени. Здесь нужна форма -ing.", "inflected_verb_after_preference"],
+
+    // Unnecessary preposition after enjoy
+    ["I enjoy of playing the piano.", "I enjoy playing the piano.", "Enjoy принимает форму -ing непосредственно, без предлогов of или in.", "extra_preposition_after_enjoy"],
+    ["She enjoys in reading magazines.", "She enjoys reading magazines.", "Enjoy принимает форму -ing непосредственно, без предлогов of или in.", "extra_preposition_after_enjoy"],
+    ["We enjoy of swimming at the pool.", "We enjoy swimming at the pool.", "Enjoy принимает форму -ing непосредственно, без предлогов of или in.", "extra_preposition_after_enjoy"],
+    ["He enjoys in listening to the radio.", "He enjoys listening to the radio.", "Enjoy принимает форму -ing непосредственно, без предлогов of или in.", "extra_preposition_after_enjoy"],
+    ["They enjoy of watching TV at home.", "They enjoy watching TV at home.", "Enjoy принимает форму -ing непосредственно, без предлогов of или in.", "extra_preposition_after_enjoy"],
+    ["Do you enjoy in drawing flowers?", "Do you enjoy drawing flowers?", "Enjoy принимает форму -ing непосредственно, без предлогов of или in.", "extra_preposition_after_enjoy"],
+
+    // Good / bad at + -ing
+    ["I'm good at to cook.", "I'm good at cooking.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["She's good at draw animals.", "She's good at drawing animals.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["He's bad at to remember names.", "He's bad at remembering names.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["Are you good at swim?", "Are you good at swimming?", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["My brother is good at to play tennis.", "My brother is good at playing tennis.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["I'm not good at dance.", "I'm not good at dancing.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["My dad is good at to fix bikes.", "My dad is good at fixing bikes.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["She's bad at find her keys.", "She's bad at finding her keys.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["We're good at to make sandwiches.", "We're good at making sandwiches.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["Are they good at to sing?", "Are they good at singing?", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["He's taking photos. He's good at take photos.", "He's taking photos. He's good at taking photos.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+    ["She's singing now. She's good at to sing.", "She's singing now. She's good at singing.", "После предлога at в конструкции good/bad at действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_at"],
+
+    // Interested in + -ing
+    ["We're interested in to learn English.", "We're interested in learning English.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["She's interested in make clothes.", "She's interested in making clothes.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["Are you interested in to take photos?", "Are you interested in taking photos?", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["He's interested in learn to cook.", "He's interested in learning to cook.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["I'm interested in to read about animals.", "I'm interested in reading about animals.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["My sister is interested in paint pictures.", "My sister is interested in painting pictures.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["Are they interested in to visit Spain?", "Are they interested in visiting Spain?", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["He's interested in play the guitar.", "He's interested in playing the guitar.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["We're interested in to buy a new bike.", "We're interested in buying a new bike.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+    ["She's interested in watch old films.", "She's interested in watching old films.", "После предлога in в конструкции interested in действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_in"],
+
+    // Before / after + -ing
+    ["I wash my hands before to eat.", "I wash my hands before eating.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["She brushes her teeth before go to bed.", "She brushes her teeth before going to bed.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["He checks his bag before to leave home.", "He checks his bag before leaving home.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["We had a coffee before start work.", "We had a coffee before starting work.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["Turn off the light before leave the room.", "Turn off the light before leaving the room.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["I drink water after to run.", "I drink water after running.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["She washes the dishes after cook dinner.", "She washes the dishes after cooking dinner.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["We went home after to watch the film.", "We went home after watching the film.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["He called me after finish work.", "He called me after finishing work.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["I feel better after to talk to you.", "I feel better after talking to you.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["I read a book before to go to sleep.", "I read a book before going to sleep.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["She takes a shower after to play tennis.", "She takes a shower after playing tennis.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["We eat breakfast before go to school.", "We eat breakfast before going to school.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["He drinks tea after have lunch.", "He drinks tea after having lunch.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["They clean the kitchen after to make dinner.", "They clean the kitchen after making dinner.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+    ["I check my phone before leave the house.", "I check my phone before leaving the house.", "Если после before или after непосредственно следует глагол без собственного подлежащего, используется форма -ing, а не инфинитив или базовая форма.", "infinitive_after_before_after"],
+
+    // Without + -ing
+    ["He left without to say goodbye.", "He left without saying goodbye.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["She went to work without have breakfast.", "She went to work without having breakfast.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["Don't leave without to tell me.", "Don't leave without telling me.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["He took my pen without ask.", "He took my pen without asking.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["She opened the door without to make a noise.", "She opened the door without making a noise.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["I went home without buy anything.", "I went home without buying anything.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["He went to bed without to brush his teeth.", "He went to bed without brushing his teeth.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+    ["We left the shop without pay.", "We left the shop without paying.", "После предлога without действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_without"],
+
+    // For + -ing
+    ["Thanks for to help me.", "Thanks for helping me.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["Thank you for call me.", "Thank you for calling me.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["Thanks for to come to my party.", "Thanks for coming to my party.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["Thank you for make dinner.", "Thank you for making dinner.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["Thanks for to wait for me.", "Thanks for waiting for me.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["Thank you for send the photo.", "Thank you for sending the photo.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["I'm sorry for to make a noise.", "I'm sorry for making a noise.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+    ["Thanks for tell me the news.", "Thanks for telling me the news.", "В выражениях благодарности и извинения после предлога for действие выражается формой -ing, а не инфинитивом или базовой формой.", "infinitive_after_for"],
+
+    // Missing at / in / for
+    ["He is good cooking rice.", "He is good at cooking rice.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["She is bad spelling words.", "She is bad at spelling words.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["Are you good reading maps?", "Are you good at reading maps?", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["I'm interested learning Spanish.", "I'm interested in learning Spanish.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["My brother is interested drawing.", "My brother is interested in drawing.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["We are interested visiting Rome.", "We are interested in visiting Rome.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["Thank you helping my sister.", "Thank you for helping my sister.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+    ["Thanks buying the tickets.", "Thanks for buying the tickets.", "В этих конструкциях нужен предлог: good/bad at, interested in, thanks for. Форма -ing не заменяет предлог.", "missing_preposition"],
+
+    // Wrong preposition before -ing
+    ["I'm good of writing stories.", "I'm good at writing stories.", "В стандартной конструкции good/bad at используется at, interested in — in, thanks for — for. Нужно запомнить предлог вместе с выражением.", "wrong_preposition"],
+    ["She is interested at learning French.", "She is interested in learning French.", "В стандартной конструкции good/bad at используется at, interested in — in, thanks for — for. Нужно запомнить предлог вместе с выражением.", "wrong_preposition"],
+    ["He is bad of drawing faces.", "He is bad at drawing faces.", "В стандартной конструкции good/bad at используется at, interested in — in, thanks for — for. Нужно запомнить предлог вместе с выражением.", "wrong_preposition"],
+    ["Are you interested of cooking Italian food?", "Are you interested in cooking Italian food?", "В стандартной конструкции good/bad at используется at, interested in — in, thanks for — for. Нужно запомнить предлог вместе с выражением.", "wrong_preposition"],
+    ["Thanks of helping us today.", "Thanks for helping us today.", "В стандартной конструкции good/bad at используется at, interested in — in, thanks for — for. Нужно запомнить предлог вместе с выражением.", "wrong_preposition"],
+    ["Thank you at bringing the food.", "Thank you for bringing the food.", "В стандартной конструкции good/bad at используется at, interested in — in, thanks for — for. Нужно запомнить предлог вместе с выражением.", "wrong_preposition"],
+
+    // Parallel -ing forms
+    ["I like travelling and meet new people.", "I like travelling and meeting new people.", "Если два действия соединены and и оба зависят от одного глагола предпочтения или предлога, в этой конструкции обе формы должны быть согласованы: -ing + and + -ing.", "parallel_ing"],
+    ["She enjoys singing and to dance.", "She enjoys singing and dancing.", "Если два действия соединены and и оба зависят от одного глагола предпочтения или предлога, в этой конструкции обе формы должны быть согласованы: -ing + and + -ing.", "parallel_ing"],
+    ["We love cooking and eat together.", "We love cooking and eating together.", "Если два действия соединены and и оба зависят от одного глагола предпочтения или предлога, в этой конструкции обе формы должны быть согласованы: -ing + and + -ing.", "parallel_ing"],
+    ["He enjoys reading and write stories.", "He enjoys reading and writing stories.", "Если два действия соединены and и оба зависят от одного глагола предпочтения или предлога, в этой конструкции обе формы должны быть согласованы: -ing + and + -ing.", "parallel_ing"],
+    ["I'm good at drawing and to paint.", "I'm good at drawing and painting.", "Если два действия соединены and и оба зависят от одного глагола предпочтения или предлога, в этой конструкции обе формы должны быть согласованы: -ing + and + -ing.", "parallel_ing"],
+    ["They enjoy swimming and play tennis.", "They enjoy swimming and playing tennis.", "Если два действия соединены and и оба зависят от одного глагола предпочтения или предлога, в этой конструкции обе формы должны быть согласованы: -ing + and + -ing.", "parallel_ing"]
+];
+
+const gerund_error_labels = {
+    "enjoy_to_infinitive": "To-infinitive after enjoy",
+    "bare_verb_after_preference": "Bare verb after like / love / hate / enjoy",
+    "inflected_verb_after_preference": "Finite verb after preference verb",
+    "extra_preposition_after_enjoy": "Unnecessary preposition after enjoy",
+    "infinitive_after_at": "Good / bad at + -ing",
+    "infinitive_after_in": "Interested in + -ing",
+    "infinitive_after_before_after": "Before / after + -ing",
+    "infinitive_after_without": "Without + -ing",
+    "infinitive_after_for": "For + -ing",
+    "missing_preposition": "Missing at / in / for",
+    "wrong_preposition": "Wrong preposition before -ing",
+    "parallel_ing": "Parallel -ing forms"
+};
+
 const exercises_gerund_all = [
     ...exercises_gerund_likes_and_dislikes,
     ...exercises_gerund_go_activities,
@@ -381,6 +567,7 @@ const practices = [
 ];
 
 let g_practice_all = null;
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -398,12 +585,19 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_all.genExercisesListenAndWrite();    
         } 
+        {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_gerund_incorrect,
+                error_labels: gerund_error_labels
+            });
+        }
 
         for (const [id, name, exercises] of practices) {
             let practice = null;
             const editor_symbol = new EditorSymbol({
                 callback: value => practice !== null &&
-                    textNormalize(value) == practice.getAnswer()
+                    g_textNormalize(value) == practice.getAnswer()
             });
 
             practice = new Practice({
@@ -426,7 +620,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
 
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 

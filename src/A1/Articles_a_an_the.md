@@ -972,47 +972,47 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 function checkAnswerIndefiniteArticle(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_indefinite_article.getAnswer();
 }
 function checkAnswerAorAn(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_a_or_an.getAnswer();
 }
 function checkAnswerDefiniteArticle(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_definite_article.getAnswer();
 }
 function checkAnswerFirstAndSecondMention(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_first_second_mention.getAnswer();
 }
 function checkAnswerZeroArticle(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_zero_article.getAnswer();
 }
 function checkAnswerGeneralSpecific(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_general_specific.getAnswer();
 }
 function checkAnswerOtherDeterminers(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_other_determiners.getAnswer();
 }
 function checkAnswerArticlesWithPlaces(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_articles_places.getAnswer();
 }
 function checkAnswerGeographicalNames(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_articles_geography.getAnswer();
 }
 function checkAnswerFixedExpressions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_articles_fixed_expressions.getAnswer();
 }
 

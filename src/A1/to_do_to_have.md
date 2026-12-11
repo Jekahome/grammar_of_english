@@ -657,11 +657,11 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerToDo(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_to_do.getAnswer();
 }
 function checkAnswerToDHave(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_to_have.getAnswer();
 }
 </script>      

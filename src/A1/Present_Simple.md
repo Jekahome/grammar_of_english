@@ -1348,9 +1348,6 @@ document.addEventListener('DOMContentLoaded', async () => {
                 error_labels: present_simple_error_labels
             });
         }
-
- 
-
         {
           const statistics = new PracticeStatistics(
               document.getElementById('practice_statistics'),
@@ -1374,43 +1371,43 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 function checkAnswerDialogues(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_dialogues.getAnswer();
 }
 function checkAnswerTimetables(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_timetables.getAnswer();
 }
 function checkAnswerFactsAndSituations(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_facts_and_situations.getAnswer();
 }
 function checkAnswerStatesAndPreferences(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_states_and_preferences.getAnswer();
 }
 function checkAnswerAdverbsOfFrequency(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_adverbs_of_frequency.getAnswer();
 }
 function checkAnswerQuestions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_questions.getAnswer();
 }
 function checkAnswerNegative(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_negative_sentences.getAnswer();
 }
 function checkAnswerThirdPersonSingular(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_third_person_singular.getAnswer();
 }
 function checkAnswerDailyRoutines(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_daily_routines.getAnswer();
 }
 

@@ -1313,35 +1313,35 @@ document.addEventListener('DOMContentLoaded', async () => {
     }
 });
 function checkAnswerGeneralSimple(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_simple.getAnswer();
 }
 function checkAnswerGeneralStateSubject(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_state_subject.getAnswer();
 }
 function checkAnswerGeneralAs(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_as.getAnswer();
 }
 function checkAnswerGeneralLess(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_less.getAnswer();
 }
 function checkAnswerGeneralThan(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_than.getAnswer();
 }
 function checkAnswerGeneralIrregular(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_irregular.getAnswer();
 }
 function checkAnswerGeneralForms(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_forms.getAnswer();
 }
 function checkAnswerGeneralAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 </script>   

@@ -126,7 +126,7 @@ class PracticeIrregularVerbs {
             test2 = example[2];
         }
 
-        this.#answer = this.textNormalize(test2[0]);
+        this.#answer = g_textNormalize(test2[0]);
  
         let control = `
             <label>
@@ -233,11 +233,7 @@ class PracticeIrregularVerbs {
     playSentence(sentence) {
         this.speak(sentence);
     }
-
-    textNormalize(input) {
-        return textNormalize(input);
-    }
-
+ 
     nextSentence() {
         if (this.isCompleted()) {
             return;

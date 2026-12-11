@@ -321,9 +321,9 @@ class PracticeWords {
 
 
         if (this.to_en){
-            this.#answer = this.textNormalize(word_help);
+            this.#answer = g_textNormalize(word_help);
         }else{
-            this.#answer = this.textNormalize(answer_ru);
+            this.#answer = g_textNormalize(answer_ru);
         }
 
         
@@ -398,11 +398,7 @@ class PracticeWords {
     playSentence(sentence){
         this.speak(sentence);
     }
-
-    textNormalize(input) {
-        return textNormalize(input);
-    }
-
+ 
     nextSentence(){
         if (this.isCompleted()) {
             return;

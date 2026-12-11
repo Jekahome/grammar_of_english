@@ -644,23 +644,23 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralIndefinite(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_indefinite.getAnswer();
 }
 function checkAnswerGeneralDefinite(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_definite.getAnswer();
 }
 function checkAnswerGeneralQuestion(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_question.getAnswer();
 }
 function checkAnswerGeneralModal(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_modal.getAnswer();
 }
 function checkAnswerGeneralAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 </script>   

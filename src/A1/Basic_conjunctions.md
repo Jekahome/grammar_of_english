@@ -368,19 +368,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralConjAdv(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_conj_adv.getAnswer();
 }
 function checkAnswerGeneralCoordConj(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_coord_conj.getAnswer();
 }
 function checkAnswerGeneralSubConj(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_sub_conj.getAnswer();
 }
 function checkAnswerGeneralAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
  

@@ -182,7 +182,7 @@ class PracticeWordsAssociations {
                 break;  
         } 
     
-        this.#answer = this.textNormalize(origin);
+        this.#answer = g_textNormalize(origin);
       
         const options = [[origin,ex], [origin2,ex2], [origin3,ex3], [origin4,ex4]].sort(() => Math.random() - 0.5);
         const quiz_html = `
@@ -248,11 +248,7 @@ class PracticeWordsAssociations {
     playSentence(sentence){
         this.speak(sentence);
     }
-
-    textNormalize(input) {
-        return textNormalize(input);
-    }
-
+ 
     nextSentence(){
         if (this.isCompleted()) {
             return;

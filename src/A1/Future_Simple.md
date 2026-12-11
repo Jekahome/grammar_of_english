@@ -528,10 +528,7 @@ Requests:
 <div id="control_warnings_and_consequences"></div>
 <div id="listen_and_write_warnings_and_consequences"></div>
 
-
-
-
-
+ 
 ---
 
 <h2>Exercise: listen and write (Mixed dialogues)</h2>
@@ -541,6 +538,9 @@ Requests:
 <h2>Exercise: listen and write (All)</h2>
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
+
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
 
 ---
 
@@ -812,6 +812,299 @@ const exercises_future_simple_mixed_dialogues = [
     ["Will you send me the photos? Sure. I'll send them tonight.", "Пришлёшь мне фотографии? Конечно. Отправлю их сегодня вечером."]
 ];
 
+const exercises_future_simple_incorrect = [
+
+    // Third-person -s after will
+    ["I'll leaves the keys on the table.", "I'll leave the keys on the table.", "После will или won’t нужна базовая форма leave, без окончания третьего лица.", "will_inflected_s"],
+    ["Eat something, or you'll gets hungry later.", "Eat something, or you'll get hungry later.", "После will или won’t нужна базовая форма get, без окончания третьего лица.", "will_inflected_s"],
+    ["I'm sure he'll finds a good job.", "I'm sure he'll find a good job.", "После will или won’t нужна базовая форма find, без окончания третьего лица.", "will_inflected_s"],
+    ["How much will it cost? I think it'll costs about ten euros.", "How much will it cost? I think it'll cost about ten euros.", "После will или won’t нужна базовая форма cost, без окончания третьего лица.", "will_inflected_s"],
+    ["The test will has twenty questions.", "The test will have twenty questions.", "После will или won’t нужна базовая форма have, без окончания третьего лица.", "will_inflected_s"],
+    ["She'll brings her laptop tomorrow.", "She'll bring her laptop tomorrow.", "После will или won’t нужна базовая форма bring, без окончания третьего лица.", "will_inflected_s"],
+    ["He'll tells us the news tonight.", "He'll tell us the news tonight.", "После will или won’t нужна базовая форма tell, без окончания третьего лица.", "will_inflected_s"],
+    ["She'll starts her new job next week.", "She'll start her new job next week.", "После will или won’t нужна базовая форма start, без окончания третьего лица.", "will_inflected_s"],
+    ["The journey will takes two hours.", "The journey will take two hours.", "После will или won’t нужна базовая форма take, без окончания третьего лица.", "will_inflected_s"],
+    ["Maybe he'll changes his mind.", "Maybe he'll change his mind.", "После will или won’t нужна базовая форма change, без окончания третьего лица.", "will_inflected_s"],
+
+    // To-infinitive after will
+    ["We'll to have the results tomorrow afternoon.", "We'll have the results tomorrow afternoon.", "После модального will используется инфинитив без to: have.", "will_to_infinitive"],
+    ["We'll to talk about it at lunch.", "We'll talk about it at lunch.", "После модального will используется инфинитив без to: talk.", "will_to_infinitive"],
+    ["This shirt looks nice. I'll to take it.", "This shirt looks nice. I'll take it.", "После модального will используется инфинитив без to: take.", "will_to_infinitive"],
+    ["I'll to finish the work today, I promise.", "I'll finish the work today, I promise.", "После модального will используется инфинитив без to: finish.", "will_to_infinitive"],
+    ["It's too hot outside. I'll to stay at home.", "It's too hot outside. I'll stay at home.", "После модального will используется инфинитив без to: stay.", "will_to_infinitive"],
+    ["I'm hungry. I'll to make a sandwich.", "I'm hungry. I'll make a sandwich.", "После модального will используется инфинитив без to: make.", "will_to_infinitive"],
+    ["Maybe people will to work less in the future.", "Maybe people will work less in the future.", "После модального will используется инфинитив без to: work.", "will_to_infinitive"],
+    ["They won't to stay long.", "They won't stay long.", "После модального will используется инфинитив без to: stay.", "will_to_infinitive"],
+    ["My son will to start school next year.", "My son will start school next year.", "После модального will используется инфинитив без to: start.", "will_to_infinitive"],
+    ["I have a headache. I'll to go to bed early.", "I have a headache. I'll go to bed early.", "После модального will используется инфинитив без to: go.", "will_to_infinitive"],
+    ["You'll to need your passport.", "You'll need your passport.", "После модального will используется инфинитив без to: need.", "will_to_infinitive"],
+    ["I'll to finish it by Monday.", "I'll finish it by Monday.", "После модального will используется инфинитив без to: finish.", "will_to_infinitive"],
+
+    // Past form after will
+    ["Put on some sunscreen, or you'll got sunburned.", "Put on some sunscreen, or you'll get sunburned.", "После will или won’t используется V1 (get), а не прошедшая форма.", "will_past_form"],
+    ["This key won't opened the door.", "This key won't open the door.", "После will или won’t используется V1 (open), а не прошедшая форма.", "will_past_form"],
+    ["I'll carried that box for you.", "I'll carry that box for you.", "После will или won’t используется V1 (carry), а не прошедшая форма.", "will_past_form"],
+    ["I think it will rained tomorrow.", "I think it will rain tomorrow.", "После will или won’t используется V1 (rain), а не прошедшая форма.", "will_past_form"],
+    ["I'm not ready yet. I'll called you later.", "I'm not ready yet. I'll call you later.", "После will или won’t используется V1 (call), а не прошедшая форма.", "will_past_form"],
+    ["I won't touched your things.", "I won't touch your things.", "После will или won’t используется V1 (touch), а не прошедшая форма.", "will_past_form"],
+    ["I'll showed you the way.", "I'll show you the way.", "После will или won’t используется V1 (show), а не прошедшая форма.", "will_past_form"],
+    ["Perhaps we'll got some snow this winter.", "Perhaps we'll get some snow this winter.", "После will или won’t используется V1 (get), а не прошедшая форма.", "will_past_form"],
+    ["I'll got you a glass of water.", "I'll get you a glass of water.", "После will или won’t используется V1 (get), а не прошедшая форма.", "will_past_form"],
+    ["What would you like to drink? I'll had some tea, please.", "What would you like to drink? I'll have some tea, please.", "После will или won’t используется V1 (have), а не прошедшая форма.", "will_past_form"],
+    ["Can you keep a secret? Of course. I won't told anyone.", "Can you keep a secret? Of course. I won't tell anyone.", "После will или won’t используется V1 (tell), а не прошедшая форма.", "will_past_form"],
+    ["We'll had lunch together tomorrow.", "We'll have lunch together tomorrow.", "После will или won’t используется V1 (have), а не прошедшая форма.", "will_past_form"],
+    ["Speak quietly, or you'll woke the baby.", "Speak quietly, or you'll wake the baby.", "После will или won’t используется V1 (wake), а не прошедшая форма.", "will_past_form"],
+    ["She won't finished before six.", "She won't finish before six.", "После will или won’t используется V1 (finish), а не прошедшая форма.", "will_past_form"],
+    ["The price will included breakfast.", "The price will include breakfast.", "После will или won’t используется V1 (include), а не прошедшая форма.", "will_past_form"],
+    ["Be careful! You'll fell.", "Be careful! You'll fall.", "После will или won’t используется V1 (fall), а не прошедшая форма.", "will_past_form"],
+    ["I won't bought a ticket today.", "I won't buy a ticket today.", "После will или won’t используется V1 (buy), а не прошедшая форма.", "will_past_form"],
+    ["She will went home early.", "She will go home early.", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+    ["They will came back on Sunday.", "They will come back on Sunday.", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+    ["He will took the bus tomorrow.", "He will take the bus tomorrow.", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+    ["Will you bought some bread?", "Will you buy some bread?", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+    ["Will she sent the letter today?", "Will she send the letter today?", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+    ["We won't saw him tomorrow.", "We won't see him tomorrow.", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+    ["I will made you some tea.", "I will make you some tea.", "После will или won’t нужна базовая форма V1, а не прошедшая форма V2.", "will_past_form"],
+
+    // -ing after will without be
+    ["Will you be hungry later? Probably. I'll taking a sandwich with me.", "Will you be hungry later? Probably. I'll take a sandwich with me.", "Для Future Simple после will нужна форма V1 (take), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I won't taking my laptop on holiday.", "I won't take my laptop on holiday.", "Для Future Simple после will нужна форма V1 (take), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["We'll talking later.", "We'll talk later.", "Для Future Simple после will нужна форма V1 (talk), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I'll paying for dinner.", "I'll pay for dinner.", "Для Future Simple после will нужна форма V1 (pay), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["Can you come at six? I'll trying, but I may be late.", "Can you come at six? I'll try, but I may be late.", "Для Future Simple после will нужна форма V1 (try), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["The children won't going to school tomorrow.", "The children won't go to school tomorrow.", "Для Future Simple после will нужна форма V1 (go), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["My brother will driving us to the airport.", "My brother will drive us to the airport.", "Для Future Simple после will нужна форма V1 (drive), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I won't telling anyone.", "I won't tell anyone.", "Для Future Simple после will нужна форма V1 (tell), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["You'll finding the address in my message.", "You'll find the address in my message.", "Для Future Simple после will нужна форма V1 (find), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["They won't having internet at the hotel.", "They won't have internet at the hotel.", "Для Future Simple после will нужна форма V1 (have), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I'll making more time for my family.", "I'll make more time for my family.", "Для Future Simple после will нужна форма V1 (make), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I'm sure you'll enjoying the trip.", "I'm sure you'll enjoy the trip.", "Для Future Simple после will нужна форма V1 (enjoy), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I'll writing your name on the list.", "I'll write your name on the list.", "Для Future Simple после will нужна форма V1 (write), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["We'll having a new neighbour next month.", "We'll have a new neighbour next month.", "Для Future Simple после will нужна форма V1 (have), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["We won't needing a taxi.", "We won't need a taxi.", "Для Future Simple после will нужна форма V1 (need), а не -ing. Для Future Continuous потребовалось бы be.", "will_ing_without_be"],
+    ["I'll letting you know as soon as I can.", "I'll let you know as soon as I can.", "После will нужна базовая форма let. Форма letting требует другой конструкции.", "will_ing_without_be"],
+
+    // Missing be after will
+    ["Tomorrow will the first day of our holiday.", "Tomorrow will be the first day of our holiday.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["My daughter will ten on Friday.", "My daughter will be ten on Friday.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I don't think the film will boring.", "I don't think the film will be boring.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I won't able to meet you tomorrow.", "I won't be able to meet you tomorrow.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["She'll here soon.", "She'll be here soon.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["Our last lesson will on Thursday.", "Our last lesson will be on Thursday.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["Next Monday will a public holiday.", "Next Monday will be a public holiday.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I promise I won't late.", "I promise I won't be late.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["There will six people at dinner.", "There will be six people at dinner.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I'll back in five minutes.", "I'll be back in five minutes.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I'll thirty next month.", "I'll be thirty next month.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["She'll twenty in May.", "She'll be twenty in May.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I'll there on time.", "I'll be there on time.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["It'll cold tonight.", "It'll be cold tonight.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["Everything will fine.", "Everything will be fine.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["I'll home tonight.", "I'll be home tonight.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["He won't at work on Monday.", "He won't be at work on Monday.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["Dinner will ready in half an hour.", "Dinner will be ready in half an hour.", "После will перед прилагательным, существительным или указанием места необходим глагол be.", "missing_be"],
+    ["He will happy to see you.", "He will be happy to see you.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["We will busy tomorrow morning.", "We will be busy tomorrow morning.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["They will at the airport at noon.", "They will be at the airport at noon.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["I will with you all day.", "I will be with you all day.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["She will a good teacher.", "She will be a good teacher.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["It will very hot tomorrow.", "It will be very hot tomorrow.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["Will you ready at six?", "Will you be ready at six?", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["Will your dad at home tomorrow?", "Will your dad be at home tomorrow?", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["The children won't tired after the trip.", "The children won't be tired after the trip.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["Your room will ready at two.", "Your room will be ready at two.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["My parents will in Spain next week.", "My parents will be in Spain next week.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+    ["I will careful next time.", "I will be careful next time.", "В Future Simple для описания состояния, профессии или местонахождения после will необходим глагол be.", "missing_be"],
+
+    // Incorrect form of be after will
+    ["You'll is able to use the pool tomorrow.", "You'll be able to use the pool tomorrow.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["It's your birthday tomorrow. Yes, I'll is twenty-five.", "It's your birthday tomorrow. Yes, I'll be twenty-five.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["There won't is enough chairs for everyone.", "There won't be enough chairs for everyone.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["The library will is closed for two weeks.", "The library will be closed for two weeks.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["I think the train will is late.", "I think the train will be late.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["The new bridge will is ready in June.", "The new bridge will be ready in June.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["The bus will is here at ten.", "The bus will be here at ten.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["Leave now, or you'll is late for school.", "Leave now, or you'll be late for school.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["There will is a bus from the airport to the hotel.", "There will be a bus from the airport to the hotel.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["Charge your phone, or you won't is able to call me.", "Charge your phone, or you won't be able to call me.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["Will you have time tomorrow? No, I won't. I'll is at work all day.", "Will you have time tomorrow? No, I won't. I'll be at work all day.", "После will используется базовая форма be, а не is, am или are.", "incorrect_be_form"],
+    ["We will are ready soon.", "We will be ready soon.", "После will используется базовая форма be, независимо от подлежащего.", "incorrect_be_form"],
+    ["I will am at school tomorrow.", "I will be at school tomorrow.", "После will используется базовая форма be, независимо от подлежащего.", "incorrect_be_form"],
+    ["Will she is at the party?", "Will she be at the party?", "После will используется базовая форма be, независимо от подлежащего.", "incorrect_be_form"],
+
+    // Unnecessary be before main verb
+    ["I can't find my glasses. I'll be look upstairs.", "I can't find my glasses. I'll look upstairs.", "В активном Future Simple после will сразу используется look. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I'm thirsty. I'll be get some water.", "I'm thirsty. I'll get some water.", "В активном Future Simple после will сразу используется get. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I hope it won't be rain heavily on Saturday.", "I hope it won't rain heavily on Saturday.", "В активном Future Simple после will сразу используется rain. Дополнительный be не нужен.", "unnecessary_be"],
+    ["Don't forget your ticket. You won't be get in without it.", "Don't forget your ticket. You won't get in without it.", "В активном Future Simple после will сразу используется get. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I've got five minutes. I'll be check my email.", "I've got five minutes. I'll check my email.", "В активном Future Simple после will сразу используется check. Дополнительный be не нужен.", "unnecessary_be"],
+    ["Will she be here soon? I hope so. I'll be call her.", "Will she be here soon? I hope so. I'll call her.", "В активном Future Simple после will сразу используется call. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I won't be leave without you.", "I won't leave without you.", "В активном Future Simple после will сразу используется leave. Дополнительный be не нужен.", "unnecessary_be"],
+    ["The phone is ringing. I'll be answer it.", "The phone is ringing. I'll answer it.", "В активном Future Simple после will сразу используется answer. Дополнительный be не нужен.", "unnecessary_be"],
+    ["Don't run with that glass. You'll be drop it.", "Don't run with that glass. You'll drop it.", "В активном Future Simple после will сразу используется drop. Дополнительный be не нужен.", "unnecessary_be"],
+    ["Don't worry. It won't be take long.", "Don't worry. It won't take long.", "В активном Future Simple после will сразу используется take. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I'll be drive you home.", "I'll drive you home.", "В активном Future Simple после will сразу используется drive. Дополнительный be не нужен.", "unnecessary_be"],
+    ["We'll be see them again in three weeks.", "We'll see them again in three weeks.", "В активном Future Simple после will сразу используется see. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I won't be take a day off next week.", "I won't take a day off next week.", "В активном Future Simple после will сразу используется take. Дополнительный be не нужен.", "unnecessary_be"],
+    ["I'll be keep your secret.", "I'll keep your secret.", "В активном Future Simple после will сразу используется keep. Дополнительный be не нужен.", "unnecessary_be"],
+    ["She will be buy a new phone.", "She will buy a new phone.", "В активном Future Simple используется will + V1. Дополнительный be перед смысловым глаголом не нужен.", "unnecessary_be"],
+    ["We will be visit our friends.", "We will visit our friends.", "В активном Future Simple используется will + V1. Дополнительный be перед смысловым глаголом не нужен.", "unnecessary_be"],
+
+    // Do / does with will
+    ["Do they will stay for dinner?", "Will they stay for dinner?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will tell him I'm here?", "Will you tell him I'm here?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will come with us? No, I won't. I'll stay at home.", "Will you come with us? No, I won't. I'll stay at home.", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will wait for me?", "Will you wait for me?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do I will need my passport?", "Will I need my passport?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will feed the cat tonight?", "Will you feed the cat tonight?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will open the door for me?", "Will you open the door for me?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will help me, please?", "Will you help me, please?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will turn off the light, please?", "Will you turn off the light, please?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will pass me the salt?", "Will you pass me the salt?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will speak more slowly, please?", "Will you speak more slowly, please?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+    ["Do you will wake me up at seven?", "Will you wake me up at seven?", "Will самостоятельно образует вопрос; вспомогательный do не используется.", "do_with_will"],
+
+    // Question word order with will
+    ["Will be you at home tonight?", "Will you be at home tonight?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will come she with us?", "Will she come with us?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will have we enough time?", "Will we have enough time?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will need you the car this afternoon?", "Will you need the car this afternoon?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will take it long?", "Will it take long?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will your parents you visit this summer?", "Will your parents visit you this summer?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will get she here before nine?", "Will she get here before nine?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will work you this weekend?", "Will you work this weekend?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will bring he his children?", "Will he bring his children?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Where will meet we tomorrow?", "Where will we meet tomorrow?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["When will arrive it?", "When will it arrive?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["How will get you to school?", "How will you get to school?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["What will buy she?", "What will she buy?", "В обычном вопросе порядок слов: will + подлежащее + V1. В специальном вопросе вопросительное слово стоит перед will.", "question_word_order"],
+    ["Will cook he dinner?", "Will he cook dinner?", "В вопросе после will должно стоять подлежащее, затем смысловой глагол в V1.", "question_word_order"],
+
+    // Incorrect auxiliary in negative
+    ["This dress is too expensive. I don't will buy it.", "This dress is too expensive. I won't buy it.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["I don't will do it again.", "I won't do it again.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["He doesn't will need his car this weekend.", "He won't need his car this weekend.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["I don't will eat anything before the test.", "I won't eat anything before the test.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["She doesn't will have her phone with her.", "She won't have her phone with her.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["You don't will need to bring any food.", "You won't need to bring any food.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["I don't will lose your keys.", "I won't lose your keys.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["She doesn't will come to dinner tonight.", "She won't come to dinner tonight.", "Отрицание Future Simple образуется с will not / won’t, без do или don’t.", "negative_auxiliary"],
+    ["We do not will leave early.", "We will not leave early.", "В Future Simple отрицание образуется с will not / won’t, без дополнительного do/does или be.", "negative_auxiliary"],
+    ["He does not will buy the car.", "He will not buy the car.", "В Future Simple отрицание образуется с will not / won’t, без дополнительного do/does или be.", "negative_auxiliary"],
+    ["They do not will be at home.", "They will not be at home.", "В Future Simple отрицание образуется с will not / won’t, без дополнительного do/does или be.", "negative_auxiliary"],
+    ["I am not will call him.", "I will not call him.", "В Future Simple отрицание образуется с will not / won’t, без дополнительного do/does или be.", "negative_auxiliary"],
+    ["She is not will take the bus.", "She will not take the bus.", "В Future Simple отрицание образуется с will not / won’t, без дополнительного do/does или be.", "negative_auxiliary"],
+
+    // Position of not
+    ["I not will forget your address.", "I will not forget your address.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["She not will finish the book tonight.", "She will not finish the book tonight.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["We not will be ready by six.", "We will not be ready by six.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["They not will need our help.", "They will not need our help.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["He not will come to school tomorrow.", "He will not come to school tomorrow.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["You not will lose your money.", "You will not lose your money.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["The shop not will open on Sunday.", "The shop will not open on Sunday.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["My parents not will stay at that hotel.", "My parents will not stay at that hotel.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["It not will snow tonight.", "It will not snow tonight.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+    ["I not will tell your sister.", "I will not tell your sister.", "В отрицании Future Simple частица not стоит после will: will not или won’t.", "negative_word_order"],
+
+    // Will with another modal verb
+    ["I will can swim next summer.", "I will be able to swim next summer.", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["She will can drive next year.", "She will be able to drive next year.", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["He will can come tomorrow.", "He will be able to come tomorrow.", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["We will can use the kitchen soon.", "We will be able to use the kitchen soon.", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["They will can help us next week.", "They will be able to help us next week.", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["Will he can come?", "Will he be able to come?", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["Will you can carry this bag?", "Will you be able to carry this bag?", "В стандартном английском нельзя сочетать will и can. Для будущей способности используется will be able to + V1.", "will_with_modal"],
+    ["I will must work on Saturday.", "I will have to work on Saturday.", "В стандартном английском нельзя сочетать will и must. Для будущей необходимости используется will have to + V1.", "will_with_modal"],
+    ["She will must get up early tomorrow.", "She will have to get up early tomorrow.", "В стандартном английском нельзя сочетать will и must. Для будущей необходимости используется will have to + V1.", "will_with_modal"],
+    ["We will must pay for the tickets.", "We will have to pay for the tickets.", "В стандартном английском нельзя сочетать will и must. Для будущей необходимости используется will have to + V1.", "will_with_modal"],
+    ["Will they must leave early?", "Will they have to leave early?", "В стандартном английском нельзя сочетать will и must. Для будущей необходимости используется will have to + V1.", "will_with_modal"],
+
+    // Short answers with will
+    ["Will you be at home tonight? Yes, I do.", "Will you be at home tonight? Yes, I will.", "В кратком ответе на вопрос с will используется will или won’t. В утвердительном кратком ответе will не сокращается.", "short_answer"],
+    ["Will she call? Yes, she is.", "Will she call? Yes, she will.", "В кратком ответе на вопрос с will используется will или won’t. В утвердительном кратком ответе will не сокращается.", "short_answer"],
+    ["Will he help? Yes, he does.", "Will he help? Yes, he will.", "В кратком ответе на вопрос с will используется will или won’t. В утвердительном кратком ответе will не сокращается.", "short_answer"],
+    ["Will they come? Yes, they are.", "Will they come? Yes, they will.", "В кратком ответе на вопрос с will используется will или won’t. В утвердительном кратком ответе will не сокращается.", "short_answer"],
+    ["Will you pay? Yes, I am.", "Will you pay? Yes, I will.", "В кратком ответе на вопрос с will используется will или won’t. В утвердительном кратком ответе will не сокращается.", "short_answer"],
+    ["Will we need a taxi? Yes, we do.", "Will we need a taxi? Yes, we will.", "В кратком ответе на вопрос с will используется will или won’t. В утвердительном кратком ответе will не сокращается.", "short_answer"],
+    ["Will it rain tomorrow? No, it doesn't.", "Will it rain tomorrow? No, it won't.", "Краткий отрицательный ответ на вопрос с will строится с won’t, а не с doesn’t.", "short_answer"],
+    ["Will you help us? Yes, I was.", "Will you help us? Yes, I will.", "В кратком утвердительном ответе используется полная неизменяемая форма will, без -s и без сокращения.", "short_answer"],
+    ["Will she be here? Yes, she wills.", "Will she be here? Yes, she will.", "В кратком утвердительном ответе используется полная неизменяемая форма will, без -s и без сокращения.", "short_answer"],
+
+    // There will be
+    ["Will there food at the party?", "Will there be food at the party?", "Для обозначения наличия чего-либо в будущем используется there will be, в вопросе — will there be.", "future_there_be"],
+    ["There will are two new shops here.", "There will be two new shops here.", "Для обозначения наличия чего-либо в будущем используется there will be, в вопросе — will there be.", "future_there_be"],
+    ["There will a meeting tomorrow.", "There will be a meeting tomorrow.", "Для обозначения наличия чего-либо в будущем используется there will be, в вопросе — will there be.", "future_there_be"],
+    ["Will be there a taxi outside?", "Will there be a taxi outside?", "Для обозначения наличия чего-либо в будущем используется there will be, в вопросе — will there be.", "future_there_be"],
+    ["There will have a party at our school tomorrow.", "There will be a party at our school tomorrow.", "Для обозначения наличия чего-либо в будущем используется there will be, в вопросе — will there be.", "future_there_be"],
+
+    // Future passive: will be + V3
+    ["Your order will be deliver tomorrow.", "Your order will be delivered tomorrow.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The room will be wash by the cleaner tomorrow.", "The room will be washed by the cleaner tomorrow.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The letters will be send tomorrow.", "The letters will be sent tomorrow.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The window will repaired next week.", "The window will be repaired next week.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The keys will be give to you at the hotel.", "The keys will be given to you at the hotel.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The photos will be took by my brother.", "The photos will be taken by my brother.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["Will the car be wash tomorrow?", "Will the car be washed tomorrow?", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The food will be bring to your room.", "The food will be brought to your room.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The tickets will printed tomorrow.", "The tickets will be printed tomorrow.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+    ["The table will be setted before dinner.", "The table will be set before dinner.", "В пассивном Future Simple используется will + be + V3. Подлежащее получает действие, а не выполняет его.", "future_passive"],
+
+    // Future time expressions
+    ["I'll see you on tomorrow morning.", "I'll see you tomorrow morning.", "Перед tomorrow или next + период в этом обстоятельстве времени не нужен предлог.", "future_time_expression"],
+    ["I'll call you at tomorrow.", "I'll call you tomorrow.", "Перед tomorrow или next + период в этом обстоятельстве времени не нужен предлог.", "future_time_expression"],
+    ["I'll send the email in two hours later.", "I'll send the email in two hours.", "Для значения «через определённое время» используется in + период. Дополнительное later здесь не требуется.", "future_time_expression"],
+    ["We will leave at tomorrow morning.", "We will leave tomorrow morning.", "Перед tomorrow или next + период в этом обстоятельстве времени не нужен предлог.", "future_time_expression"],
+    ["She will arrive in three hours later.", "She will arrive in three hours.", "Для значения «через определённое время» используется in + период. Дополнительное later здесь не требуется.", "future_time_expression"],
+    ["I will see him at next week.", "I will see him next week.", "Перед tomorrow или next + период в этом обстоятельстве времени не нужен предлог.", "future_time_expression"],
+
+    // Be going to + V1
+    ["I going to call Tom.", "I am going to call Tom.", "В конструкции be going to перед going обязательна соответствующая форма am/is/are.", "going_to_form"],
+    ["She going to buy a ticket.", "She is going to buy a ticket.", "В конструкции be going to перед going обязательна соответствующая форма am/is/are.", "going_to_form"],
+    ["We are going visit London.", "We are going to visit London.", "Конструкция для намерения — be going to + V1. После going необходимо to.", "going_to_form"],
+    ["He is going to buys a car.", "He is going to buy a car.", "После be going to используется базовая форма V1 без -s, -ed или -ing.", "going_to_form"],
+    ["They are going to went home.", "They are going to go home.", "После be going to используется базовая форма V1 без -s, -ed или -ing.", "going_to_form"],
+    ["Do you going to cook dinner?", "Are you going to cook dinner?", "Вопрос с be going to образуется перестановкой am/is/are перед подлежащим, без do.", "going_to_form"],
+    ["She is going to studying tonight.", "She is going to study tonight.", "После be going to используется базовая форма V1 без -s, -ed или -ing.", "going_to_form"],
+
+    // Position of adverbs with will
+    ["She will like probably it.", "She will probably like it.", "Наречие в нейтральной конструкции ставится после will перед смысловым глаголом. Не следует помещать его между переходным глаголом и прямым дополнением.", "adverb_word_order"],
+    ["We will need probably a taxi.", "We will probably need a taxi.", "Наречие в нейтральной конструкции ставится после will перед смысловым глаголом. Не следует помещать его между переходным глаголом и прямым дополнением.", "adverb_word_order"],
+    ["He will buy definitely it.", "He will definitely buy it.", "Наречие в нейтральной конструкции ставится после will перед смысловым глаголом. Не следует помещать его между переходным глаголом и прямым дополнением.", "adverb_word_order"],
+    ["I will tell never you.", "I will never tell you.", "Наречие в нейтральной конструкции ставится после will перед смысловым глаголом. Не следует помещать его между переходным глаголом и прямым дополнением.", "adverb_word_order"],
+    ["They will bring probably their bags.", "They will probably bring their bags.", "Наречие в нейтральной конструкции ставится после will перед смысловым глаголом. Не следует помещать его между переходным глаголом и прямым дополнением.", "adverb_word_order"],
+
+    // Past participle after will
+    ["She will gone to bed early.", "She will go to bed early.", "В Future Simple после will нужна базовая форма V1, а не форма V3. Для других конструкций с V3 необходим дополнительный вспомогательный глагол.", "will_participle"],
+    ["I will written the letter tomorrow.", "I will write the letter tomorrow.", "В Future Simple после will нужна базовая форма V1, а не форма V3. Для других конструкций с V3 необходим дополнительный вспомогательный глагол.", "will_participle"],
+    ["He will eaten lunch at home.", "He will eat lunch at home.", "В Future Simple после will нужна базовая форма V1, а не форма V3. Для других конструкций с V3 необходим дополнительный вспомогательный глагол.", "will_participle"],
+    ["Will you seen him tomorrow?", "Will you see him tomorrow?", "В Future Simple после will нужна базовая форма V1, а не форма V3. Для других конструкций с V3 необходим дополнительный вспомогательный глагол.", "will_participle"],
+    ["They will flown to Rome next month.", "They will fly to Rome next month.", "В Future Simple после will нужна базовая форма V1, а не форма V3. Для других конструкций с V3 необходим дополнительный вспомогательный глагол.", "will_participle"],
+    ["We will taken a taxi to the station.", "We will take a taxi to the station.", "В Future Simple после will нужна базовая форма V1, а не форма V3. Для других конструкций с V3 необходим дополнительный вспомогательный глагол.", "will_participle"]
+];
+
+const future_simple_error_labels = {
+    "will_inflected_s": "Third-person -s after will",
+    "will_to_infinitive": "To-infinitive after will",
+    "will_past_form": "Past form after will",
+    "will_ing_without_be": "-ing after will without be",
+    "missing_be": "Missing be after will",
+    "incorrect_be_form": "Incorrect form of be after will",
+    "unnecessary_be": "Unnecessary be before main verb",
+    "do_with_will": "Do / does with will",
+    "question_word_order": "Question word order with will",
+    "negative_auxiliary": "Incorrect auxiliary in negative",
+    "negative_word_order": "Position of not",
+    "will_with_modal": "Will with another modal verb",
+    "short_answer": "Short answers with will",
+    "future_there_be": "There will be",
+    "future_passive": "Future passive: will be + V3",
+    "future_time_expression": "Future time expressions",
+    "going_to_form": "Be going to + V1",
+    "adverb_word_order": "Position of adverbs with will",
+    "will_participle": "Past participle after will"
+};
+
 const exercises_future_simple_all = [
     ...exercises_future_simple_affirmative,
     ...exercises_future_simple_negative,
@@ -838,7 +1131,7 @@ let g_practice_offers_and_requests = null;
 let g_practice_future_facts = null;
 let g_practice_warnings_and_consequences = null;
 let g_practice_mixed_dialogues = null;
-
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -982,6 +1275,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 
 
+         {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_future_simple_incorrect,
+                error_labels: future_simple_error_labels
+            });
+        }
         {
           const statistics = new PracticeStatistics(
               document.getElementById('practice_statistics'),
@@ -1007,51 +1307,51 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 function checkAnswerTimeExpressions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_time_expressions.getAnswer();
 }
 function checkAnswerAffirmative(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_affirmative.getAnswer();
 }
 function checkAnswerQuestions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_questions.getAnswer();
 }
 function checkAnswerNegative(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_negative.getAnswer();
 }
 function checkAnswerPredictions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_predictions.getAnswer();
 }
 function checkAnswerSpontaneousDecisions(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_spontaneous_decisions.getAnswer();
 }
 function checkAnswerPromises(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_promises.getAnswer();
 }
 function checkAnswerOffersAndRequests(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_offers_and_requests.getAnswer();
 }
 function checkAnswerFutureFacts(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_future_facts.getAnswer();
 }
 function checkAnswerWarnings(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_warnings_and_consequences.getAnswer();
 }
 function checkAnswerMixedDialogues(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_mixed_dialogues.getAnswer();
 }
 

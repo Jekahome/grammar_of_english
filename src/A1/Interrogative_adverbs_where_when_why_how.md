@@ -142,7 +142,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralQuestionInterrogativeAdverbs(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice.getAnswer();
 }
  

@@ -774,11 +774,11 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 function checkAnswerGeneralPhrasalVerbs(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_phrasal_verbs.getAnswer();
 }
 </script> 

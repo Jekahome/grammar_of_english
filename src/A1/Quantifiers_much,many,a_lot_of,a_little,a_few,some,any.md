@@ -435,19 +435,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralMany(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_many.getAnswer();
 }
 function checkAnswerGeneralFew(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_few.getAnswer();
 }
 function checkAnswerGeneralSome(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_some.getAnswer();
 }
 function checkAnswerGeneralQuantifiers(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_quantifiers.getAnswer();
 }
 </script>   

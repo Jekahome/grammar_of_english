@@ -377,19 +377,19 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralMarkers(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_markers.getAnswer();
 }
 function checkAnswerGeneralIrregular(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_irregular.getAnswer();
 }
 function  checkAnswerGeneralQuestion(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_question.getAnswer();
 }
 function  checkAnswerGeneralAll(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
 </script>   

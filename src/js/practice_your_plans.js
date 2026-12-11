@@ -346,11 +346,7 @@ class PracticeYourPlans {
     playSentence(sentence, question_number=1){
         this.speak(sentence, question_number);
     }
-
-    textNormalize(input) {
-        return textNormalize(input);
-    }
-
+  
     nextWord(){
         this.genExercisesListenAndWrite();
     }

@@ -835,15 +835,15 @@ document.addEventListener('DOMContentLoaded', async () => {
 });
  
 function checkAnswerGeneralIrregularVerbsShort(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_irregular_verbs_short.getAnswer();
 }
 function checkAnswerGeneralIrregularVerbsSentence(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_irregular_verbs_sentence.getAnswer();
 }
 function checkAnswerGeneralIrregularVerbs(value){
-    value = textNormalize(value);
+    value = g_textNormalize(value);
     return value==g_practice_irregular_verbs.getAnswer();
 }
 </script> 
