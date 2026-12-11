@@ -272,23 +272,23 @@ class Avatar {
     }
 
     setImage(src) {
-            const svg = this.root.querySelector('svg');
-            if (svg){
-                const img = document.createElement('img');
-                img.src = src;
-                img.style.width = '100%';
+        const svg = this.root.querySelector('svg');
+        if (svg){
+            const img = document.createElement('img');
+            img.src = src;
+            img.style.width = '100%';
 
-                svg.replaceWith(img);
-            }
+            svg.replaceWith(img);
+        }
     }
 
     setMode(mode) {
-            this.mode = mode;
+        this.mode = mode;
 
-            const editor = this.root.querySelector('.avatar-editor');
-            if (editor) {
-                editor.hidden = mode === 'computer';
-            }
+        const editor = this.root.querySelector('.avatar-editor');
+        if (editor) {
+            editor.hidden = mode === 'computer';
+        }
     }
  
 

@@ -146,20 +146,15 @@ class PracticeCorrectIncorrect {
     }
 
     buildRow(item) {
-        const icons = {
-            listen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 13h3v7H3zM18 13h3v7h-3z"/></svg>',
-            mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>',
-            help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17h.01"/></svg>'
-        };
         const el = document.createElement('div');
         el.className = 'pci-item';
         el.innerHTML = `<div class="pci-line">
             <input type="checkbox" class="pci-select" aria-label="Sentence is correct">
-            <button type="button" class="pci-listen" title="Listen" aria-label="Listen">${icons.listen}</button>
+            <button type="button" class="pci-listen" title="Listen" aria-label="Listen">${g_icons.listen}</button>
             <textarea class="pci-sentence" rows="2" readonly aria-label="Original sentence"></textarea>
-            <button type="button" class="pci-mic" title="Say" aria-label="Say">${icons.mic}</button>
+            <button type="button" class="pci-mic" title="Say" aria-label="Say">${g_icons.mic}</button>
             <textarea class="pci-answer" rows="2" placeholder="Your answer (optional)" aria-label="Your answer"></textarea>
-            <button type="button" class="pci-help" title="Help" aria-label="Help">${icons.help}</button>
+            <button type="button" class="pci-help" title="Help" aria-label="Help">${g_icons.help}</button>
         </div><div class="pci-message" aria-live="polite"></div>`;
         const q = selector => el.querySelector(selector);
         const row = {item, el, token: `${this.#round}:${item.id}`, checkbox: q('.pci-select'), sentence: q('.pci-sentence'), answer: q('.pci-answer'), mic: q('.pci-mic'), message: q('.pci-message'), help: q('.pci-help'), helped: false};

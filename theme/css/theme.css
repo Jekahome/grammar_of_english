@@ -218,7 +218,7 @@ body {
 .pci-line { display: grid; grid-template-columns: auto auto minmax(0, 1fr) auto minmax(0, 1fr) auto; align-items: center; gap: .4rem; }
 .pci-line textarea { box-sizing: border-box; width: 100%; min-width: 0; font: inherit; color: inherit; background: transparent; border: 1px solid #8888; border-radius: 4px; padding: .35rem; resize: vertical; }
 .pci-line button { display: inline-flex; align-items: center; justify-content: center; padding: .3rem; background: transparent; color: inherit; border: 0; cursor: pointer; }
-.pci-line button svg { width: 18px; height: 18px; pointer-events: none; }
+.pci-line button svg { pointer-events: none; }
 .pci-line button:disabled { opacity: .4; cursor: default; }
 .pci-message { margin: .35rem 0 0; font-size: .9em; overflow-wrap: anywhere; }
 .pci-message:empty { display: none; }

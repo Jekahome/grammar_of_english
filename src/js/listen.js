@@ -595,15 +595,9 @@ class Listen {
         this.#manualControls.appendChild(this.subtitleTimeInfo);
 
 
-
-
         // кнопки управления записью
-
-        const icon_mic = '<svg fill="#ffffff" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" xml:space="preserve" width="16px" height="16px" style="width: 16px; height: 16px; color: rgb(255, 255, 255);" stroke="#ffffff"><g id="SVGRepo_bgCarrier" stroke-width="0"/><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/><g id="SVGRepo_iconCarrier"><g> <g> <g> <path d="M488.413,118.27c0-31.606-12.309-61.323-34.659-83.671C411.664-7.493,345.498-11.175,299.184,23.53l-7.131-7.131 L268.211,40.24l7.12,7.12c-16.405,21.844-24.698,48.595-23.458,76.141L39.935,351.283l38.815,38.815 c-18.243,21.376-21.458,35.552-24.34,48.289c-2.975,13.143-5.545,24.493-30.822,49.771L47.429,512 c32.17-32.171,36.257-50.232,39.865-66.169c2.247-9.924,4.128-18.212,15.358-31.83l34.416,34.416l227.782-211.94 c1.797,0.081,3.593,0.133,5.382,0.133c25.634,0,50.338-8.262,70.754-23.594l7.124,7.124l23.841-23.841l-7.121-7.121 C480.132,168.825,488.413,144.186,488.413,118.27z M137.911,401.577L86.773,350.44l182.909-196.581l64.81,64.811L137.911,401.577 z M366.302,202.793l-80.745-80.745c-0.818-18.069,4.097-35.659,13.96-50.502l117.286,117.287 C401.963,198.697,384.374,203.609,366.302,202.793z M440.649,164.995L323.369,47.714c32.839-21.755,77.634-18.184,106.543,10.725 c15.982,15.982,24.783,37.231,24.783,59.83C454.695,135.143,449.785,151.259,440.649,164.995z"/> <rect x="191.378" y="260.003" transform="matrix(-0.7071 -0.7071 0.7071 -0.7071 165.2732 622.1811)" width="40.234" height="33.717"/> </g> </g> </g> </g></svg>';
-        const icon_safe = '<svg width="16px" height="16px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 16px; height: 16px; color: rgb(250, 250, 250);" stroke="#fafafa"><g id="SVGRepo_bgCarrier" stroke-width="0"/><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/><g id="SVGRepo_iconCarrier"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 5C4 4.44772 4.44772 4 5 4H7V7C7 7.55228 7.44772 8 8 8H15C15.5523 8 16 7.55228 16 7V4H16.1716C16.4368 4 16.6911 4.10536 16.8787 4.29289L19.7071 7.12132C19.8946 7.30886 20 7.56321 20 7.82843V19C20 19.5523 19.5523 20 19 20H18V13C18 12.4477 17.5523 12 17 12H7C6.44772 12 6 12.4477 6 13V20H5C4.44772 20 4 19.5523 4 19V5ZM8 20H16V14H8V20ZM14 4H9V6H14V4ZM5 2C3.34315 2 2 3.34315 2 5V19C2 20.6569 3.34315 22 5 22H19C20.6569 22 22 20.6569 22 19V7.82843C22 7.03278 21.6839 6.26972 21.1213 5.70711L18.2929 2.87868C17.7303 2.31607 16.9672 2 16.1716 2H5Z" fill="#000000"/> </g></svg>';
-
         const manualBtnRecordMic = document.createElement('button');
-        manualBtnRecordMic.innerHTML = `${icon_mic}`;
+        manualBtnRecordMic.innerHTML = `${g_icons.mic_white}`;
         manualBtnRecordMic.id = 'listen-manual-record-mic';
         manualBtnRecordMic.className = 'control-manual-btn';
         manualBtnRecordMic.style.display = 'none';
@@ -614,9 +608,8 @@ class Listen {
         this.#manualControls.appendChild(manualBtnRecordMic);
         this.#manualBtnRecordMic = manualBtnRecordMic;
 
-
         const manualBtnRecordSave = document.createElement('button');
-        manualBtnRecordSave.innerHTML = `${icon_safe}`;
+        manualBtnRecordSave.innerHTML = `${g_icons.safe}`;
         manualBtnRecordSave.title = 'Save audio file';
         manualBtnRecordSave.id = 'listen-manual-record-save';
         manualBtnRecordSave.className = 'control-manual-btn';
@@ -627,7 +620,6 @@ class Listen {
         });
         this.#manualControls.appendChild(manualBtnRecordSave);
         this.#manualBtnRecordSave = manualBtnRecordSave;
-
 
         const downloadBtn = document.createElement('button');
         downloadBtn.textContent = '⬇︎ (0)';
@@ -641,8 +633,6 @@ class Listen {
         });
         this.#manualControls.appendChild(downloadBtn);
         this.#downloadBtn = downloadBtn;
-
-
 
         // <audio id="recorded-audio" controls style="display:none; width:100%;"></audio>
         const manualRecordedAudio = document.createElement('audio');
@@ -670,7 +660,6 @@ class Listen {
         this.#manualInputRecord = manualInputRecord;
 
         //===========================================
-
         const styleTag = document.createElement('style');
         styleTag.id = "listen-user-styles";
         container.appendChild(styleTag);
@@ -689,25 +678,17 @@ class Listen {
 
     saveRecording() {
         const blob = this.#record?.blob;
-
         if (!blob) return;
-
         const index = this.index === -1 ? 0 : this.index;
-
         this.#savedRecordings.set(index, blob);
-
         if (this.#downloadBtn) {
             this.#downloadBtn.disabled = false;
             this.#downloadBtn.textContent =
                 `⬇︎ (${this.#savedRecordings.size}/${this.subs.length})`;
         }
-        const icon_safe = '<svg width="16px" height="16px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 16px; height: 16px; color: rgb(255, 255, 255);" stroke="#fafafa"><g id="SVGRepo_bgCarrier" stroke-width="0"/><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/><g id="SVGRepo_iconCarrier"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 5C4 4.44772 4.44772 4 5 4H7V7C7 7.55228 7.44772 8 8 8H15C15.5523 8 16 7.55228 16 7V4H16.1716C16.4368 4 16.6911 4.10536 16.8787 4.29289L19.7071 7.12132C19.8946 7.30886 20 7.56321 20 7.82843V19C20 19.5523 19.5523 20 19 20H18V13C18 12.4477 17.5523 12 17 12H7C6.44772 12 6 12.4477 6 13V20H5C4.44772 20 4 19.5523 4 19V5ZM8 20H16V14H8V20ZM14 4H9V6H14V4ZM5 2C3.34315 2 2 3.34315 2 5V19C2 20.6569 3.34315 22 5 22H19C20.6569 22 22 20.6569 22 19V7.82843C22 7.03278 21.6839 6.26972 21.1213 5.70711L18.2929 2.87868C17.7303 2.31607 16.9672 2 16.1716 2H5Z" fill="#000000"/> </g></svg>';
-        const icon_safe_ok = '<svg width="16px" height="16px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="width: 16px; height: 16px; color: rgb(70, 236, 150);" stroke="#46ec96"><g id="SVGRepo_bgCarrier" stroke-width="0"/><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/><g id="SVGRepo_iconCarrier"><path fill-rule="evenodd" clip-rule="evenodd" d="M4 5C4 4.44772 4.44772 4 5 4H7V7C7 7.55228 7.44772 8 8 8H15C15.5523 8 16 7.55228 16 7V4H16.1716C16.4368 4 16.6911 4.10536 16.8787 4.29289L19.7071 7.12132C19.8946 7.30886 20 7.56321 20 7.82843V19C20 19.5523 19.5523 20 19 20H18V13C18 12.4477 17.5523 12 17 12H7C6.44772 12 6 12.4477 6 13V20H5C4.44772 20 4 19.5523 4 19V5ZM8 20H16V14H8V20ZM14 4H9V6H14V4ZM5 2C3.34315 2 2 3.34315 2 5V19C2 20.6569 3.34315 22 5 22H19C20.6569 22 22 20.6569 22 19V7.82843C22 7.03278 21.6839 6.26972 21.1213 5.70711L18.2929 2.87868C17.7303 2.31607 16.9672 2 16.1716 2H5Z" fill="#000000"/> </g></svg>';
-        
-        this.#manualBtnRecordSave.innerHTML =  `${icon_safe_ok}`;
-
+        this.#manualBtnRecordSave.innerHTML =  `${g_icons.safe_ok}`;
         setTimeout(() => {
-            this.#manualBtnRecordSave.innerHTML = `${icon_safe}`;
+            this.#manualBtnRecordSave.innerHTML = `${g_icons.safe}`;
         }, 1000);
     }
 
