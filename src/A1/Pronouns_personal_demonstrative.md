@@ -1818,7 +1818,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
         {
           
-            let editor_symbol = new EditorSymbol({callback: checkAnswerNominativeCase, suffix_id: "nominative_case"});
+            let editor_symbol = new EditorSymbol({callback: checkAnswerNominativeCase});
             g_practice_nominative_case = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_nominative_case'), 
                 el_exercise_control: document.getElementById('control_nominative_case'), 
@@ -1828,7 +1828,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_nominative_case.genExercisesListenAndWrite(); 
         }
         {
-            let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase, suffix_id: "oblique_case"});
+            let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase});
             g_practice_oblique_case = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_oblique_case'), 
                 el_exercise_control: document.getElementById('control_oblique_case'), 
@@ -1838,7 +1838,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_oblique_case.genExercisesListenAndWrite();    
         }
         {
-            let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase2, suffix_id: "oblique_case_2"});
+            let editor_symbol = new EditorSymbol({callback: checkAnswerObliqueCase2});
             g_practice_oblique_case_2 = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_oblique_case_2'), 
                 el_exercise_control: document.getElementById('control_oblique_case_2'), 
@@ -1848,7 +1848,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_oblique_case_2.genExercisesListenAndWrite();    
         }
         {
-            let editor_symbol = new EditorSymbol({callback: checkAnswerDemonstrativePronouns, suffix_id: "demonstrative_pronouns"});
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDemonstrativePronouns});
             g_practice_demonstrative_pronouns = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_demonstrative_pronouns'), 
                 el_exercise_control: document.getElementById('control_demonstrative_pronouns'), 
@@ -1858,7 +1858,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_demonstrative_pronouns.genExercisesListenAndWrite();    
         }
         {
-            let editor_symbol = new EditorSymbol({callback: checkAnswerAll, suffix_id: "all"});
+            let editor_symbol = new EditorSymbol({callback: checkAnswerAll});
             g_practice_all = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_all'), 
                 el_exercise_control: document.getElementById('control_all'), 

@@ -583,7 +583,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIndefinite, suffix_id: 'indefinite'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIndefinite});
 
         g_practice_indefinite = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_indefinite'), 
@@ -594,7 +594,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_indefinite.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralDefinite, suffix_id: 'definite'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralDefinite});
 
         g_practice_definite = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_definite'), 
@@ -605,7 +605,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_definite.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralQuestion, suffix_id: 'question'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralQuestion});
 
         g_practice_question = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_question'), 
@@ -616,7 +616,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_question.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralModal, suffix_id: 'modal'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralModal});
 
         g_practice_modal = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_modal'), 
@@ -627,7 +627,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_modal.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll, suffix_id: 'all'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll});
         const exercises_easy_listen_and_write_all = exercises_easy_listen_and_write_definite
           .concat(exercises_easy_listen_and_write_question, exercises_easy_listen_and_write_modal);
         g_practice_all = new Practice({

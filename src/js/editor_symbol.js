@@ -9,9 +9,9 @@ class EditorSymbol {
     #elProgressBar = null;
     #elProgressText = null;
 
-    constructor({callback, suffix_id=null}) {
+    constructor({callback}) {
         this.#callback = callback;
-        this.#id = this.#id + `_${suffix_id}`;
+        this.#id = this.#id + `_${crypto.randomUUID()}`;
     }
     attachCallback(callback_practice){
         this.#callback_practice = callback_practice;

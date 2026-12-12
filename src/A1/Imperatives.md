@@ -270,7 +270,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralOrder, suffix_id: 'order'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralOrder});
 
         g_practice_order = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_order'), 
@@ -282,7 +282,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralWish, suffix_id: 'wish'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralWish});
 
         g_practice_wish = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_wish'), 
@@ -294,7 +294,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  } 
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralInstructions, suffix_id: 'instructions'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralInstructions});
 
         g_practice_instructions = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_instructions'), 
@@ -306,7 +306,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralProposals, suffix_id: 'proposals'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralProposals});
 
         g_practice_proposals = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_proposals'), 
@@ -318,7 +318,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralWarnings, suffix_id: 'warnings'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralWarnings});
 
         g_practice_warnings = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_warnings'), 
@@ -330,7 +330,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralPhrasalVerbs, suffix_id: 'phrasal_verbs'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralPhrasalVerbs});
 
         g_practice_phrasal_verbs = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_phrasal_verbs'), 
@@ -342,7 +342,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  } 
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll, suffix_id: 'all'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll});
         let mix1 = exercises_easy_listen_and_write_order
           .concat(exercises_easy_listen_and_write_wish, exercises_easy_listen_and_write_instructions);
         let mix2 = exercises_easy_listen_and_write_proposals.concat(exercises_easy_listen_and_write_warnings, 

@@ -313,7 +313,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralConjAdv, suffix_id: 'conj_adv'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralConjAdv});
 
         g_practice_conj_adv = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_conj_adv'), 
@@ -325,7 +325,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralCoordConj, suffix_id: 'coord_conj'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralCoordConj});
 
         g_practice_coord_conj = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_coord_conj'), 
@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralSubConj, suffix_id: 'sub_conj'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralSubConj});
 
         g_practice_sub_conj = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_sub_conj'), 
@@ -349,7 +349,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll, suffix_id: 'all'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll});
         const exercises_easy_listen_and_write_all = exercises_easy_listen_and_write_conj_adv
           .concat(exercises_easy_listen_and_write_coord_conj)
           .concat(exercises_easy_listen_and_write_sub_conj);

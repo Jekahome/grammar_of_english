@@ -791,7 +791,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         // <div id="control_general_irregular_verbs_short"></div>
         // <div id="listen_and_write_irregular_verbs_short"></div>
 
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbsShort, suffix_id: 'irregular_verbs_short'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbsShort});
         g_practice_irregular_verbs_short = new PracticeIrregularVerbs({
             el_listen_and_write: document.getElementById('listen_and_write_irregular_verbs_short'), 
             el_exercise_control: document.getElementById('control_general_irregular_verbs_short'), 
@@ -802,7 +802,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbsSentence, suffix_id: 'irregular_verbs_sentence'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbsSentence});
      
         g_practice_irregular_verbs_sentence = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_irregular_verbs_sentence'), 
@@ -814,7 +814,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbs, suffix_id: 'irregular_verbs'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregularVerbs});
      
         g_practice_irregular_verbs = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_irregular_verbs'), 

@@ -747,7 +747,7 @@ document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
     {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll, suffix_id: 'all_exercises'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll});
       
         g_practice_all = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_all_exercises'), 
@@ -758,7 +758,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_all.genExercisesListenAndWrite();
     }
     {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralPhrasalVerbs, suffix_id: 'phrasal_verbs'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralPhrasalVerbs});
       
         g_practice_phrasal_verbs = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_phrasal_verbs'), 

@@ -507,7 +507,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralItis, suffix_id: 'it_is'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralItis});
 
         g_practice_it_is = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_it_is'), 
@@ -519,7 +519,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralTime, suffix_id: 'time'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralTime});
 
         g_practice_time = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_time'), 
@@ -531,7 +531,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralDate, suffix_id: 'date'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralDate});
 
         g_practice_date = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_date'), 
@@ -543,7 +543,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralDistance, suffix_id: 'distance'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralDistance});
 
         g_practice_distance = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_distance'), 
@@ -555,7 +555,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralWeather, suffix_id: 'weather'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralWeather});
 
         g_practice_weather = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_weather'), 
@@ -567,7 +567,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  } 
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralView, suffix_id: 'view'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralView});
 
         g_practice_view = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_view'), 
@@ -579,7 +579,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAdjective, suffix_id: 'adjective'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAdjective});
 
         g_practice_adjective = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_adjective'), 
@@ -591,7 +591,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }   
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralTogether, suffix_id: 'together'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralTogether});
         
         let mix1 = exercises_easy_listen_and_write_it_is
           .concat(exercises_easy_listen_and_write_time, exercises_easy_listen_and_write_date);

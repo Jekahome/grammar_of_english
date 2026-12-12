@@ -384,7 +384,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralMany, suffix_id: 'many'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralMany});
 
         g_practice_many = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_many'), 
@@ -395,7 +395,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_many.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralFew, suffix_id: 'few'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralFew});
 
         g_practice_few = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_few'), 
@@ -406,7 +406,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_few.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralSome, suffix_id: 'some'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralSome});
 
         g_practice_some = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_some'), 
@@ -417,7 +417,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_some.genExercisesListenAndWrite();
  }
   {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralQuantifiers, suffix_id: 'quantifiers'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralQuantifiers});
         const exercises_easy_listen_and_write_quantifiers = exercises_easy_listen_and_write_many
           .concat(exercises_easy_listen_and_write_few, exercises_easy_listen_and_write_some);
         g_practice_quantifiers = new Practice({

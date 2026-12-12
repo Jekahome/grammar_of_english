@@ -326,7 +326,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralMarkers, suffix_id: 'markers'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralMarkers});
 
         g_practice_markers = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_markers'), 
@@ -337,7 +337,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_markers.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregular, suffix_id: 'irregular'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregular});
 
         g_practice_irregular = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_irregular'), 
@@ -348,7 +348,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_irregular.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralQuestion, suffix_id: 'question'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralQuestion});
 
         g_practice_question = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_question'), 
@@ -359,7 +359,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_question.genExercisesListenAndWrite();
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll, suffix_id: 'all'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll});
         const exercises_easy_listen_and_write_all = exercises_easy_listen_and_write_markers
           .concat(exercises_easy_listen_and_write_irregular)
           .concat(exercises_easy_listen_and_write_question);

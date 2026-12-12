@@ -479,7 +479,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         await window.globalScriptReady; 
  
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThere, suffix_id: 'there'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThere});
 
         g_practice = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_there'), 
@@ -491,7 +491,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThere2, suffix_id: 'there2'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThere2});
 
         g_practice2 = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_there2'), 
@@ -503,7 +503,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThereAnswer, suffix_id: 'there_answer'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThereAnswer});
 
         g_practice_answer = new Practice({
             el_listen_and_write: document.getElementById('listen_and_write_there_answer'), 
@@ -515,7 +515,7 @@ document.addEventListener('DOMContentLoaded', async () => {
      
  }
  {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThereAll, suffix_id: 'there_all_exercises'});
+        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThereAll});
         const exercises_easy_listen_and_write_there_all_exercises = exercises_easy_listen_and_write_there
           .concat(exercises_easy_listen_and_write_there2, exercises_easy_listen_and_write_there_answer);
         g_practice_there_all_exercises = new Practice({
