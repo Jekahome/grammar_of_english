@@ -656,7 +656,7 @@
 
 ---
 
-<h2>Practice progress</h2>
+<h2>Your progress</h2>
 <div id="practice_statistics"></div>
 
 <script>
