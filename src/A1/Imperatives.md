@@ -162,11 +162,7 @@
 <h2>Your progress</h2>
 <div id="practice_statistics"></div>
 
-
-
  
- 
-
 <script>   
 const exercises_imperatives_everyday = [
     ["Close the window before you leave.", "Закрой окно перед уходом."],

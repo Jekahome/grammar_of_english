@@ -1,1349 +1,608 @@
-# Simple Adjectives (Простые прилагательные)
-Прилагательные в английском языке используются для описания существительных (состояния подлежащего) и отвечают на вопросы "какой?", "какая?", "какие?" и "какое?".
-Простые прилагательные помогают дать общую характеристику предметам, людям или явлениям.
+# Adjectives and Degrees of Comparison (прилагательные и степени сравнения)
 
->  книга "Кратчайший путь к устной речи на английском языке Литвинов П.П." стр. 177
+Прилагательные описывают людей, предметы, места и их состояния, отвечают на вопросы "какой?", "какая?", "какие?" и "какое?": *big* — большой, *happy* — счастливый, *cold* — холодный.
 
-#### Примеры простых прилагательных
-* big – большой
-* small – маленький
-* old – старый
-* young – молодой
-* beautiful – красивый
-* ugly – уродливый
-* happy – счастливый
-* sad – грустный
+## 1. Using adjectives (употребление прилагательных)
 
-<h2>Exercise: listen and write: Simple Adjectives</h2>
-<div id="control_general_simple"></div>
-<div id="listen_and_write_simple"></div>
+### Position of adjectives
 
----
+Прилагательное обычно стоит перед существительным или после глагола be, когда описывает подлежащее. Оно не изменяется по родам и числам.
 
-#### Место прилагательных в предложении
-В английском языке прилагательные обычно стоят перед существительными, которые они описывают.
-Например:
+- *A young man / a young woman / two young women.* — Молодой мужчина / молодая женщина / две молодые женщины.
+- *I bought a new phone.* — Я купил новый телефон.
+- *My new phone is expensive.* — Мой новый телефон дорогой.
+- *These rooms are small.* — Эти комнаты маленькие.
 
-* A big house – большой дом
-* A small car – маленькая машина
-* An old man – старый мужчина
-* A beautiful flower – красивый цветок
-
-
-
-#### Прилагательные после глагола "to be"
-Прилагательные также могут использоваться после глагола "to be", когда они описывают состояние или характеристику подлежащего:
-
-* The house is big. – Дом большой.
-* The car is small. – Машина маленькая.
-* The man is old. – Мужчина старый.
-* The flowers are beautiful. – Цветы красивые.
-
-<h2>Exercise: listen and write: Simple Adjectives (state of the subject)</h2>
-<div id="control_general_state_subject"></div>
-<div id="listen_and_write_state_subject"></div>
-
----
-
-#### Такой же как: `as + basic adjective + as`
-
-* This car is **as fast as** that one. – Эта машина такая же быстрая, как и та.
-* My brother is **as tall as** me. – Мой брат такой же высокий, как и я.
-* A train is **as fast as** a sports car. – Поезд такой же быстрый, как и спортивная машина.
-* This watch is **as expensive as** a small car. – Эти часы такие же дорогие, как и маленькая машина.
-
-<h2>Exercise: listen and write: Simple Adjectives (as)</h2>
-<div id="control_general_as"></div>
-<div id="listen_and_write_as"></div>
-
----
-
-## Прилагательные в positive adjective (базовое значение) и comparative (сравнительных) и superlative (превосходных) степенях
-Простые прилагательные могут изменяться для сравнения. Чтобы образовать сравнительную или превосходную степень прилагательных, обычно добавляются суффиксы в зависимости от количества слогов в слове.
-
-**Возможные формы прилагательных**:
-
-* `tall (высокий) -> taller than/less tall than (выше) -> the tallest (самый высокий)`
-
-* `happy (счастливый) -> happier than/less happy than (счастливее) -> the happiest (самый счастливый)`
-
-* `cold (холодный) –> colder than/less cold than –> the coldest`
- 
-* `beautiful (красивый) –> more beautiful than/less beautiful than –> the most beautiful`
-
-* `big (большой) –> bigger than/less big than (больше) –> the biggest (самый большой)`
-
-* `good (хороший) –> better/less good than –> best`
-
- 
- 
-
-### 1. Positive/Basic adjective (базовое значение) 
-* My brother is **tall**. – Мой брат высокий.
-* She is a very **happy** person. – Она очень счастливый человек.
-* I have a **cold**. – Я простужен.
-* The sunset is **beautiful**. – Закат красивый.
-* The elephant is **big**. – Слон большой.
-* This pizza is **good**. — Эта пицца хорошая.
-
-### 2. Comparative adjective (сравнительное значение)
-В сравнительной степени (Comparative) можно не ставить союз **than** (чем), если то, с чем производится сравнение, понятно из контекста.
-
-**“Более … чем”**:
-
-1. "than" используется только тогда, когда мы сравниваем два объекта:
-* My brother is **taller than** me. – Мой брат выше, чем я.
-* She is **happier than** her sister. – Она счастливее, чем ее сестра.
-* Yesterday was **colder than** today. – Вчера было холоднее, чем сегодня.
-* This painting is **more beautiful than** the landscape. – Эта картина красивее, чем пейзаж.
-* My suitcase is **bigger than** yours. – Мой чемодан больше, чем твой.
-* This pizza is **better than** yesterday’s. — Эта пицца лучше, чем вчерашняя.
-
-2. "than" не используется если второй объект очевиден из контекста:
-* My brother is **taller** in the morning. – Мой брат выше по утрам.
-* She is **happier** now that she has a new job. – Она счастливее теперь, когда у нее новая работа.
-* It was **colder** yesterday, after sunset. – Вчера было холоднее, после заката. 
-* This painting looks **more beautiful** in the dark. – Эта картина красивее смотрится в темноте.
-* My suitcase is **bigger** when it's full. – Мой чемодан больше, когда полный вещей.
- 
-<h2>Exercise: listen and write: Simple Adjectives (than)</h2>
-<div id="control_general_than"></div>
-<div id="listen_and_write_than"></div>
-
----
-
-**“Менее … чем”**:
-
-> Конструкция less + прилагательное используется в основном с длинными прилагательными (из двух и более слогов), например: `less important, less interesting, less beautiful`.
-> 
-> Для коротких прилагательных (односложных) часто используется противоположное по смыслу прилагательное с `more`:
-> 
-> Вместо `less easy` часто говорят `more difficult`.
-> 
-> Вместо `less big` часто говорят `more small`.
-> 
-> 
-> Для выражение `less little` – "менее меньше" есть уже готовое слово `less` – "меньше"
-> 
-> Для выражение `less elder` – "менее страрее" есть уже готовое слово `younger` – "моложе"
-> 
-> My car is **younger than** yours. – Моя машина моложе твоей.
-> 
-> My car is **less old than** yours. (предложение не ошибка, но звучит "тяжело" — как будто мы специально избегаем нормальной формы.)
- 
-
-1. "than" используется только тогда, когда мы сравниваем два объекта:
-* My brother is **less tall than** my father. — Мой брат ниже (менее высокий), чем мой отец.
-  * My brother is shorter than my father. — Мой брат ниже, чем мой отец. (звучит более естественно)
-* She is **less happy than** before. — Она менее счастлива, чем раньше.
-* It is **less cold than** yesterday. — Сегодня менее холодно, чем вчера.
-* The sunset is l**ess beautiful than** yesterday. — Закат менее красивый, чем вчера.
-* The elephant is **less big than** I expected. — Слон оказался не таким большим, как я ожидал.
-* This pizza is **less good than** yesterday’s. — Эта пицца менее вкусная, чем вчерашняя.
-
-1. "than" не используется если второй объект очевиден из контекста:
-* My brother is **less tall** today because he is slouching. — Мой брат выглядит менее высоким сегодня, потому что сутулится.
-* She is **less happy** today. — Сегодня она менее счастлива.
-* It is **less cold** this morning. — Сегодня утром менее холодно.
-* The sunset is **less beautiful** today. — Сегодня закат менее красивый.
-* The elephant is **less big** in real life. — В жизни слон не такой большой.
-* This pizza is **less good** today. — Сегодня пицца не такая вкусная.
-
-<h2>Exercise: listen and write: Simple Adjectives (less)</h2>
-<div id="control_general_less"></div>
-<div id="listen_and_write_less"></div>
-
----
-
-### 3. Superlative adjective (превосходная степень)
-
-Слово "than" не используется с превосходной степенью, потому что она уже подразумевает выделение одного объекта "the" среди всех остальных.
-* He is **the tallest** player on the team. – Он самый высокий игрок в команде.
-* This was **the happiest** day of my life. – Это был самый счастливый день в моей жизни.
-* January is **the coldest** month of the year. – Январь — самый холодный месяц в году.
-* That gown was **the most beautiful** dress I've ever seen. – То платье было самым красивым платьем, которое я когда-либо видел.
-* The whale is **the biggest** animal in the world. – Кит — самое большое животное в мире.
-* This pizza is **the best** in the city. — Это лучшая пицца в городе.
-
-
-## 1. Прилагательные с одним слогом преобразуется добавлением суффикса `-er` или `-r` и для superlative `-est`
-
-tall – высокий:
-* Базовое значение (Basic adjective): My brother is **tall**. – Мой брат высокий.
-* Сравнительная (Comparative -er) **“Более … чем”**: 
-  * My brother is **taller** in the morning. – Мой брат выше по утрам. (сравниваемое очевидно из контекста)
-  * My brother is **taller than** me. – Мой брат выше, чем я. (явно сравниваем два объекта)
-* Сравнительная (Comparative) **“Менее … чем”**: 
-  * My brother is **less tall than** my father. — Мой брат ниже (менее высокий), чем мой отец.
-  * My brother is **less tall** today because he is slouching. — Мой брат выглядит менее высоким сегодня, потому что сутулится.
-* Превосходная (Superlative -est): He is **the tallest** player on the team. – Он самый высокий игрок в команде.
-
-fast – высокий:
-* (Basic adjective): A train is **fast**.  – Поезд быстрый.
-* (Comparative -er) **“Более … чем”**: 
-  * The train goes **faster** downhill. – Поезд едет быстрее с горки. (сравниваемое очевидно из контекста)
-  * A train is **faster than** a car. – Поезд быстрее, чем машина. (явно сравниваем два объекта)
-* (Superlative -est): This plane is **the fastest** in the world. – Этот самолёт самый быстрый в мире.
-
-cold – холодный:
-* (Basic adjective): Yesterday was **cold**. – Вчера было холодно.
-* (Comparative -er) **“Более … чем”**: 
-  * It was **colder** yesterday, after sunset. – Вчера было холоднее, после заката. (сравниваемое очевидно из контекста)
-  * Yesterday was **colder than** today. – Вчера было холоднее, чем сегодня. (явно сравниваем два объекта)
-* Сравнительная (Comparative) **“Менее … чем”**: 
-  * It is **less cold than** yesterday. — Сегодня менее холодно, чем вчера.
-  * It is **less cold** this morning. — Сегодня утром менее холодно.
-* (Superlative -est): January is **the coldest** month of the year. – Январь — самый холодный месяц в году. 
-
-small – маленький:
-* (Basic adjective): My apartment is **small**. – Моя квартира маленькая.
-* (Comparative -er) **“Более … чем”**: 
-  * My new apartment is **smaller**, after the renovation. — Моя новая квартира меньше, после ремонта. (сравниваемое очевидно из контекста)
-  * My new apartment is **smaller than** the old one. — Моя новая квартира меньше, чем старая. (явно сравниваем два объекта)
-* (Superlative -est): The kitten is **the smallest** animal on the farm. — Котёнок — самое маленькое животное на ферме.
-
-rich – богатый:
-* (Basic adjective): She is **rich**. – Она богатая.
-* (Comparative -er) **“Более … чем”**: 
-  * She became **richer** after she won the lottery. — Она стала богаче после того, как выиграла в лотерею. (сравниваемое очевидно из контекста)
-  * She is **richer than** her friend. — Она богаче, чем её подруга. (явно сравниваем два объекта) 
-* (Superlative -est): He is **the richest** man in the city. — Он самый богатый человек в городе.
-
-
-## 2. Прилагательные с двумя слогами с окончанием `-y` (преобразуется в `-ier` / `-iest`)
-
-happy – счастливый
-* (Basic adjective): She is a very **happy** person. – Она очень **счастливый** человек.
-* (Comparative -ier) **“Более … чем”**: 
-   * She is **happier** now that she has a new job. – Она **счастливее** теперь, когда у нее новая работа. (сравниваемое очевидно из контекста)
-   * She is **happier than** her sister. – Она **счастливее, чем** ее сестра. (явно сравниваем двух людей)
-* Сравнительная (Comparative) **“Менее … чем”**: 
-   * She is **less happy than** before. — Она менее счастлива, чем раньше.
-   * She is **less happy** today. — Сегодня она менее счастлива.
-* (Superlative -iest): This was **the happiest** day of my life. – Это был **самый счастливый** день в моей жизни.
-
-easy – легкий, простой
-* (Basic adjective): This test is **easy**. – Этот тест **легкий**.
-* (Comparative -ier) **“Более … чем”**: 
-    * Math is **easier** for me than physics. – Математика **легче** для меня, чем физика. (сравниваемое очевидно из контекста)
-    * This question is **easier than** the last one. – Этот вопрос **легче, чем** предыдущий. (явно сравниваем два вопроса)
-* (Superlative -iest): This is **the easiest** route to the city center. – Это **самый легкий** маршрут до центра города.
-
-heavy – тяжелый
-* (Basic adjective): The box is quite **heavy**. – Коробка довольно **тяжелая**.
-* (Comparative -ier) **“Более … чем”**: 
-    * This bag is **heavier** than I expected. – Эта сумка **тяжелее**, чем я ожидал. (сравниваемое очевидно из контекста)
-    * Lead is **heavier than** wood. – Свинец **тяжелее, чем** дерево. (явно сравниваем два вещества)
-* (Superlative -iest): The vault holds **the heaviest** door in the building. – В хранилище **самая тяжелая** дверь в здании.
-
- 
-## 3. Прилагательные с двумя и более слогами преобразуется добавлением слова `more` + than и `most`
-
-Для этих прилагательных мы используем:
-* Сравнительная степень: **more + adjective** (вместо суффикса **-er**)
-* Превосходная степень: **most + adjective** (вместо суффикса **-est**)
- 
-boring (скучный) – 2 слога:
-* (Basic adjective): The lecture was **boring**. – Лекция была скучной. 
-* (Comparative *more*) **“Более … чем”**: his lecture is **more boring than** the previous one. – Эта лекция скучнее предыдущей.
-* (Superlative *most*): That was **the most boring** movie I've ever seen. – Это был самый скучный фильм, который я когда-либо видел
-
-beautiful (красивый) — 3 слога:
-* (Basic adjective): The sunset is **beautiful**. – Закат красивый.
-* (Comparative *more*) **“Более … чем”**: 
-  * This painting is **more beautiful than** the landscape. – Эта картина красивее, чем пейзаж. (явно сравниваем два объекта)
-  * This painting looks **more beautiful** in the dark. – Эта картина красивее смотрится в темноте. (сравниваемое очевидно из контекста)
-* Сравнительная (Comparative) **“Менее … чем”**: 
-  * The sunset is l**ess beautiful than** yesterday. — Закат менее красивый, чем вчера.
-  * The sunset is **less beautiful** today. — Сегодня закат менее красивый.
-* (Superlative *most*): That gown was **the most beautiful** dress I've ever seen. – То платье было самым красивым платьем, которое я когда-либо видел.
- 
-expensive (дорогой) — 3 слога:
-* (Basic adjective): Buying a house is very **expensive**. – Покупка дома очень дорогая.
-* (Comparative *more*) **“Более … чем”**: 
-  * Diamonds are **more expensive than** gold. – Алмазы дороже, чем золото. (явно сравниваем два объекта)
-  * Diamonds are **more expensive** after restoration. – Бриллианты дороже после реставрации. (сравниваемое очевидно из контекста)
-* (Superlative *most*): This is **the most expensive** watch in the shop. – Это самые дорогие часы в магазине.
- 
-difficult (трудный, сложный) — 3 слога:
-* (Basic adjective): The exam was incredibly **difficult**. – Экзамен был невероятно трудным.
-* (Comparative *more*) **“Более … чем”**: 
-  * Learning German is **more difficult** for him **than** learning Spanish. – Изучение немецкого труднее для него, чем изучение испанского.
-* (Superlative *most*): This chapter is **the most difficult** part of the book. – Эта глава – самая трудная часть книги.
-
-expensive (дорогой) – 3 слога:
-* (Basic adjective): This watch is **expensive**. – Это часы дорогие. 
-* (Comparative *more*) **“Более … чем”**: 
-  * This car is **more expensive than** that one. – Эта машина дороже той.
-* (Superlative *most*): This is **the most expensive** restaurant in town. – Это самый дорогой ресторан в городе.
-
-
-## 4. Прилагательные с удвоением конечной согласной (CVC) т.е. заканчивающиеся на одну гласную и одну согласную, удваивают последнюю букву
-
-Это правило применяется к прилагательным, имеющим структуру: **Согласная + Гласная + Согласная** (CVC-структура).
-
-big – большой:
-* (Basic adjective): The elephant is **big**. – Слон большой.
-* (Comparative, удваиваем **-g**) **“Более … чем”**: 
-  * My suitcase is **bigger than** yours. – Мой чемодан больше, чем твой. (явно сравниваем два объекта)
-  * My suitcase is **bigger** when it's full. – Мой чемодан больше, когда полный вещей. (сравниваемое очевидно из контекста)
-* (Comparative) **“Менее … чем”**:
-  * The elephant is **less big than** I expected. — Слон оказался не таким большим, как я ожидал.
-  * The elephant is **less big** in real life. — В жизни слон не такой большой.
-* (Superlative, удваиваем **-g**): The whale is **the biggest** animal in the world. – Кит — самое большое животное в мире.
- 
-hot – горячий:
-* (Basic adjective): The soup is very **hot**. – Суп очень горячий.
-* (Comparative, удваиваем **-t**) **“Более … чем”**: 
-  * Summer in Spain is **hotter than** summer in Germany. – Лето в Испании жарче, чем лето в Германии. (явно сравниваем два объекта)
-* (Superlative, удваиваем **-t**): August is usually **the hottest** month of the year. – Август обычно самый жаркий месяц в году.
- 
-thin – тонкий, худой:
-* (Basic adjective): The ice on the pond is **thin**. – Лед на пруду тонкий.
-* (Comparative, удваиваем **-n**) **“Более … чем”**: 
-  * This book is **thinner than** that magazine. – Эта книга тоньше, чем тот журнал. (явно сравниваем два объекта)
-* (Superlative, удваиваем **-n**): He is **the thinnest** person I know. – Он самый худой человек, которого я знаю.
-
-<h2>Exercise: listen and write: Simple Adjectives (forms)</h2>
-<div id="control_general_forms"></div>
-<div id="listen_and_write_forms"></div>
-
----
-
-## Неправильные формы (Irregular Adjectives)
-Эти прилагательные не следуют стандартным правилам добавления **-er/-est** или **more/most**, а имеют совершенно уникальные формы для сравнительной и превосходной степени.
-
-| **Positive (обычная форма)**   | **Comparative (сравнительная)** | **Superlative (превосходная)** | **Перевод**                                               |
-| ------------------------------ | ------------------------------- | ------------------------------ | --------------------------------------------------------- |
-| good                           | better                          | best                           | хороший → лучше → лучший                                  |
-| bad                            | worse                           | worst                          | плохой → хуже → худший                                    |
-| far                            | farther / further               | farthest / furthest            | дальний → дальше → самый дальний                          |
-| little                         | less                            | least                          | маленький / немного → меньше → наименьший                 |
-| much / many                    | more                            | most                           | много → больше → больше всего                             |
-| old                            | older / elder                   | oldest / eldest                | старый → старше → самый старый *(elder/eldest — о людях)* |
-| well *(в значении “здоровый”)* | better                          | best                           | здоровый → лучше → самый здоровый                         |
-| late                           | later                           | latest                         | поздний → позже → самый поздний                           |
-| near                           | nearer                          | nearest                        | близкий → ближе → самый близкий                           |
-
-
-**1. good – better – best**
-* (Basic adjective): This pizza is **good**. — Эта пицца хорошая.
-* (Comparative) **“Более … чем”**: This pizza is **better** than yesterday’s. — Эта пицца лучше, чем вчерашняя.
-* (Comparative) **“Менее … чем”**: This pizza is **less good than** yesterday’s. — Эта пицца менее вкусная, чем вчерашняя.
-* (Comparative) **“Менее … чем”**: This pizza is **less good** today. — Сегодня пицца не такая вкусная.
-* (Superlative): This pizza is the **best** in the city. — Это лучшая пицца в городе.
-
-**2. bad – worse – worst**
-* (Basic adjective): The weather is **bad** today. — Сегодня плохая погода.
-* (Comparative) **“Более … чем”**: The weather is **worse** than yesterday. — Погода хуже, чем вчера.
-* (Comparative) **“Менее … чем”**: This movie is **less bad than** the last one. — Этот фильм менее плохой, чем прошлый.
-* (Comparative) **“Менее … чем”**: The weather is **less bad** today. — Сегодня погода не такая плохая.
-* (Superlative): This is the **worst** day of the week. — Это худший день недели.
-
-
-**3. far – farther/further – farthest/furthest**
-
-(оба варианта правильны, **farther** чаще про расстояние, **further** — в переносном смысле)
-
-* (Basic adjective): The park is **far** from my house. — Парк далеко от моего дома.
-* (Comparative) **“Более … чем”**: The zoo is **farther** than the park. — Зоопарк дальше, чем парк.
-* (Comparative) **“Менее … чем”**: The park is less far than the beach. — Парк не так далеко, как пляж.
-* (Comparative) **“Менее … чем”**: The shop is less far from here. — Магазин не так далеко отсюда.
-* (Superlative): The desert is the **farthest** place from here. — Пустыня — самое далёкое место отсюда.
-
-
-**4. little – less – least**
-* (Basic adjective): I have **little** time. — У меня мало времени.
-* (Comparative) **“Более … чем”**: I have **less** time than you. — У меня меньше времени, чем у тебя.
-* (Comparative) **“Менее … чем”**: The house is less little than I thought. — Дом оказался не таким маленьким, как я думал.
-* (Comparative) **“Менее … чем”**: The cat is less little now; it has grown. — Кот теперь не такой маленький, он вырос.
-* (Superlative): I have the **least** time of all. — У меня меньше всего времени.
-
-**5. much / many – more – most**
-* (Basic adjective): I have **many** books. — У меня много книг.
-* (Comparative) **“Более … чем”**: She has **more** books than me. — У неё больше книг, чем у меня.
-* (Comparative) **“Менее … чем”**: I have less money today. — У меня меньше денег сегодня.
-* (Superlative): He has the **most** books. — У него больше всего книг.
-
-*(или с much)*
-
-* (Basic adjective): There is **much** snow today. — Сегодня много снега.
-* (Comparative) **“Более … чем”**: There is **more** snow than yesterday. — Сегодня снега больше, чем вчера.
-* (Superlative): This is the **most** snow this year. — Это больше всего снега в этом году.
-
-Почему не говорят “less much”?
-
-Потому что слово much уже само выражает идею “много”, а “less” делает её отрицательной (“не так много”), поэтому less само по себе заменяет “less much”.
-
-
-**6. old – older/elder – oldest/eldest**
-* (Basic adjective): My dog is **old**. — Моя собака старая.
-* (Comparative) **“Более … чем”**: My cat is **older** than my dog. — Моя кошка старше моей собаки.
-* (Comparative) **“Менее … чем”**: My car is less old than yours. — Моя машина не такая старая, как твоя.
-* (Comparative) **“Менее … чем”**: My phone is less old now after repair. — Мой телефон теперь не такой старый (после ремонта).
-* (Superlative): My grandfather is the **oldest** in the family. — Мой дедушка самый старший в семье.
-
-*(elder/eldest — о людях, в семье)*
-
-* (Comparative) **“Более … чем”**: My **elder** brother lives in Canada. — Мой старший брат живёт в Канаде.
-* (Superlative): He is the **eldest** son. — Он старший сын.
- 
-**7. well (здоровый) – better – best**
-* (Basic adjective): I feel **well** today. — Я чувствую себя хорошо.
-* (Comparative) **“Более … чем”**: I feel **better** than yesterday. — Я чувствую себя лучше, чем вчера.
-* (Comparative) **“Менее … чем”**: She feels less well than yesterday. — Она чувствует себя хуже, чем вчера.
-* (Comparative) **“Менее … чем”**: She feels less well today. — Сегодня она чувствует себя не так хорошо.
-* (Superlative): I feel the **best** this week. — Сегодня я чувствую себя лучше всего за неделю.
-
-**8. late – later – latest**
-* (Basic adjective): I am **late** for school. — Я опоздал в школу.
-* (Comparative) **“Более … чем”**: I came **later** than my friend. — Я пришёл позже, чем мой друг.
-* (Comparative) **“Менее … чем”**: I came less late than last time. — Я пришёл не так поздно, как в прошлый раз.
-* (Comparative) **“Менее … чем”**: I was less late today. — Сегодня я опоздал меньше.
-* (Superlative): This is the **latest** bus. — Это самый поздний автобус.
-
-**9. near – nearer – nearest**
-* (Basic adjective): The shop is **near** my house. — Магазин рядом с моим домом.
-* (Comparative) **“Более … чем”**: The school is **nearer** than the park. — Школа ближе, чем парк.
-* (Comparative) **“Менее … чем”**: The station is less near than the bus stop. — Станция не так близко, как автобусная остановка.
-* (Comparative) **“Менее … чем”**: The school is less near than I thought. — Школа оказалась не так близко, как я думал.
-* (Superlative): This is the **nearest** hospital. — Это ближайшая больница.
-
-<h2>Exercise: listen and write: Simple Adjectives (irregular)</h2>
-<div id="control_general_irregular"></div>
-<div id="listen_and_write_irregular"></div>
-
----
- 
-
-<h2>Exercise: listen and write: Simple Adjectives (all exercises)</h2>
-<div id="control_general_all"></div>
+Определители ставятся перед прилагательным: *my new bag, this new bag, two new bags, some new bags*. Вспомним правило a/an: *an old house*, но *a beautiful old house*.
+
+Несколько прилагательных могут описывать один предмет. Оценка обычно предшествует размеру, возрасту или цвету; размер обычно предшествует цвету.
+
+- *A beautiful old house.* — Красивый старый дом.
+- *A small black bag.* — Маленькая чёрная сумка.
+- *A nice wooden table.* — Красивый деревянный стол.
+- *A long red dress.* — Длинное красное платье.
+
+Как мы уже изучали в Quantifiers, после someone, something, anything и подобных слов прилагательное ставится после них: *something cold, anyone new, somewhere quiet*.
+
+### Adjectives after verbs
+
+Не только be, но и некоторые другие глаголы могут связывать подлежащее с его характеристикой.
+
+- *You look tired.* — Ты выглядишь уставшим.
+- *I feel better today.* — Сегодня я чувствую себя лучше.
+- *That sounds interesting.* — Звучит интересно.
+- *The soup tastes good.* — Суп вкусный.
+- *The flowers smell nice.* — Цветы приятно пахнут.
+- *It's getting dark.* — Темнеет.
+- *He became famous.* — Он стал известным.
+
+В этих примерах прилагательное описывает подлежащее, а не способ выполнения действия: *She looks happy* — она выглядит счастливой; *She smiles happily* — она радостно улыбается.
+
+Для обычного состояния используем *I'm happy now*, а не механически Present Continuous с being. Форма *You're being rude* описывает поведение в данный момент; подробнее изучим её позднее.
+
+### Degree of a quality (степень выраженности признака)
+
+- *A little cold.* — Немного холодно.
+- *Quite cold.* — Довольно холодно.
+- *Very cold / really cold.* — Очень холодно.
+- *Too cold.* — Слишком холодно.
+- *Warm enough.* — Достаточно тепло.
+
+Вспомним из Quantifiers: too ставится перед прилагательным, enough — после него: *The bag is too heavy. The room isn't warm enough.*
+
+### Adjectives ending in -ed and -ing
+
+В таких парах форма на -ed описывает испытываемое чувство, а форма на -ing — то, что его вызывает. Человек тоже может вызывать чувство у других: *a boring person* — скучный человек.
+
+- *I'm bored. The film is boring.* — Мне скучно. Фильм скучный.
+- *She's interested in music. Music is interesting.* — Она интересуется музыкой. Музыка интересная.
+- *We're excited about the trip. It's an exciting trip.* — Мы с радостью ждём поездку. Это увлекательная поездка.
+- *I'm tired. It was a tiring day.* — Я устал. День был утомительным.
+- *He was surprised. The news was surprising.* — Он был удивлён. Новость была неожиданной.
+
+<h2>Exercise: listen and write (Describing people and things)</h2>
+<div id="control_adjectives_description"></div>
+<div id="listen_and_write_adjectives_description"></div>
+
+## 2. Degrees of comparison (степени сравнения)
+
+У прилагательных, обозначающих признаки, которые можно сравнивать, есть три формы: обычная (positive), сравнительная (comparative) и превосходная (superlative).
+
+| Positive | Comparative | Superlative |
+| --- | --- | --- |
+| tall | taller | tallest |
+| nice | nicer | nicest |
+| big | bigger | biggest |
+| happy | happier | happiest |
+| expensive | more expensive | most expensive |
+| good | better | best |
+| bad | worse | worst |
+| far | farther / further | farthest / furthest |
+
+### Forming comparative and superlative adjectives
+
+Короткие прилагательные обычно получают -er и -est: *short — shorter — shortest*.
+
+- Если слово заканчивается на -e, добавляем -r / -st: *large — larger — largest*.
+- У коротких прилагательных с одной гласной буквой перед конечной согласной она часто удваивается: *hot — hotter — hottest; thin — thinner — thinnest*. Не удваиваем её в *cheap — cheaper* или *fast — faster*.
+- Если двухсложное прилагательное заканчивается на согласную + y, меняем y на i: *easy — easier — easiest; busy — busier — busiest*.
+- С большинством длинных прилагательных используем more / most: *interesting — more interesting — most interesting*.
+
+У некоторых двухсложных прилагательных употребляются формы с -er/-est: *simple — simpler — simplest; quiet — quieter — quietest; clever — cleverer — cleverest*. Для ряда слов возможны оба способа, например *cleverer / more clever*.
+
+Не соединяем два способа: *more expensive*, а не *more expensiver*; *bigger*, а не *more bigger*.
+
+Good, bad и far имеют особые формы (см. таблицу). Farther и further оба подходят для физического расстояния. Для возраста обычно используем *older / oldest*. В семье также встречаются *my elder brother, the eldest child*. Для самочувствия: *I feel well — I feel better*.
+
+## 3. Making comparisons (сравнительная степень)
+
+### Comparative + than
+
+Than (чем) указывает, с кем или с чем сравниваем.
+
+- *My room is bigger than yours.* — Моя комната больше твоей.
+- *This book is more interesting than that one.* — Эта книга интереснее той.
+- *She's older than me.* — Она старше меня.
+- *It was colder yesterday than today.* — Вчера было холоднее, чем сегодня.
+
+Если сравнение понятно из контекста, than не требуется. Сравнительная форма может стоять и перед существительным.
+
+- *I feel better today.* — Сегодня я чувствую себя лучше.
+- *We need a bigger table.* — Нам нужен стол побольше.
+- *Do you have anything cheaper?* — У вас есть что-нибудь подешевле?
+
+### Much / a lot / a little + comparative
+
+- *Much bigger / a lot bigger.* — Намного больше.
+- *A little warmer / a bit warmer.* — Немного теплее.
+
+Используем *very big*, но *much bigger*, а не *very bigger*.
+
+### Less + adjective
+
+Less означает «менее». Особенно естественно употребляется с длинными прилагательными.
+
+- *This hotel is less expensive than that one.* — Этот отель дешевле того.
+- *The street is less crowded in the morning.* — Утром на улице меньше людей.
+- *I'm less tired today.* — Сегодня я меньше устал.
+
+С короткими прилагательными часто естественнее противоположное слово: *smaller* вместо *less big*, *shorter* вместо *less tall*, *warmer* вместо *less cold*. Это предпочтение, а не строгий запрет на less.
+
+### Comparing quantities (сравнение количества)
+
+Продолжаем тему Quantifiers: many/much → more → most; few → fewer → fewest; little → less → least.
+
+- *We need more chairs and more water.* — Нам нужно больше стульев и воды.
+- *There are fewer people here today.* — Сегодня здесь меньше людей.
+- *I have less time than you.* — У меня меньше времени, чем у тебя.
+
+Fewer обычно используется с исчисляемыми существительными во множественном числе, less — с неисчисляемыми. Для размера используем *a smaller house*, для количества — *less money*.
+
+<h2>Exercise: listen and write (Comparatives)</h2>
+<div id="control_adjectives_comparatives"></div>
+<div id="listen_and_write_adjectives_comparatives"></div>
+
+## 4. Comparing equal and unequal qualities (сравнение признаков)
+
+### As + adjective + as
+
+Для одинаковой степени признака используем обычную форму прилагательного между двумя as. В отрицании — not as ... as.
+
+- *My bag is as heavy as yours.* — Моя сумка такая же тяжёлая, как твоя.
+- *Is your sister as tall as you?* — Твоя сестра такого же роста, как ты?
+- *This hotel isn't as expensive as that one.* — Этот отель не такой дорогой, как тот.
+
+Сравни: *faster than* — быстрее, чем; *as fast as* — такой же быстрый, как; *not as fast as* — не такой быстрый, как.
+
+### The same as / different from / similar to
+
+- *My bag is the same as yours.* — У меня такая же сумка, как у тебя.
+- *This room is different from mine.* — Эта комната отличается от моей.
+- *Your coat is similar to mine.* — Твоё пальто похоже на моё.
+
+<h2>Exercise: listen and write (Comparing qualities)</h2>
+<div id="control_adjectives_qualities"></div>
+<div id="listen_and_write_adjectives_qualities"></div>
+
+## 5. Using superlatives (превосходная степень)
+
+Превосходная степень выделяет предмет или человека по признаку среди рассматриваемой группы. Обычно используем the перед превосходной формой.
+
+- *This is the cheapest phone in the shop.* — Это самый дешёвый телефон в магазине.
+- *She's the youngest in her family.* — Она самая младшая в семье.
+- *Which of these three bags is the lightest?* — Какая из этих трёх сумок самая лёгкая?
+- *It's the most interesting of these books.* — Это самая интересная из этих книг.
+
+Для места или группы часто используем in, для явно перечисленных предметов — of: *the tallest in the class; the tallest of the three boys*.
+
+Притяжательное слово заменяет the: *my best friend, her biggest problem*. Если существительное опущено, the в некоторых контекстах тоже может отсутствовать: *Which is cheapest?*
+
+Вспомним конструкции с of и порядковые числительные:
+
+- *One of the best shops in town.* — Один из лучших магазинов в городе. После one of существительное стоит во множественном числе.
+- *The second largest room.* — Вторая по величине комната.
+- *He has the most books.* — У него больше всего книг.
+- *She has the fewest mistakes.* — У неё меньше всего ошибок.
+- *We have the least time.* — У нас меньше всего времени.
+
+<h2>Exercise: listen and write (Superlatives)</h2>
+<div id="control_adjectives_superlatives"></div>
+<div id="listen_and_write_adjectives_superlatives"></div>
+
+## Summary
+
+- *A small bag / the bag is small / it looks small.*
+- Прилагательные не изменяются по числам и родам.
+- *Very small / too small / small enough.*
+- *Smaller than / more expensive than / less expensive than.*
+- *As small as / not as small as.*
+- *The smallest / the most expensive / my best friend.*
+- *Good — better — best; bad — worse — worst.*
+
+<h2>Exercise: listen and write (all exercises)</h2>
+<div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
- 
+<h2>Exercise: correct and incorrect sentences</h2>
+<div id="correct_incorrect"></div>
 
+---
+
+<h2>Your progress</h2>
+<div id="practice_statistics"></div>
+
+  
 <script>   
 
-const exercises_easy_listen_and_write_simple = [
-    ["I am happy today.", "Я сегодня счастлив."],
-    ["I am not happy today.", "Я сегодня не счастлив."],
-    ["Am I happy today?", "Я сегодня счастлив?"],
-    
-    ["I am happier than my friend today.", "Я сегодня счастливее своего друга."],
-    ["I am not happier than my friend today.", "Я сегодня не счастливее своего друга."],
-    ["Am I happier than my friend today?", "Я сегодня счастливее своего друга?"],
-    
-    ["I am the happiest in my class today.", "Сегодня я самый счастливый в классе."],
-    ["I am not the happiest in my class today.", "Сегодня я не самый счастливый в классе."],
-    ["Am I the happiest in my class today?", "Сегодня я самый счастливый в классе?"],
-    
-    ["I was happy yesterday.", "Вчера я был счастлив."],
-    ["I was not happy yesterday.", "Вчера я не был счастлив."],
-    ["Was I happy yesterday?", "Вчера я был счастлив?"],
-    
-    ["I was happier than my friend yesterday.", "Вчера я был счастливее своего друга."],
-    ["I was not happier than my friend yesterday.", "Вчера я не был счастливее своего друга."],
-    ["Was I happier than my friend yesterday?", "Вчера я был счастливее своего друга?"],
-    
-    ["I was the happiest person yesterday.", "Вчера я был самым счастливым человеком."],
-    ["I was not the happiest person yesterday.", "Вчера я не был самым счастливым человеком."],
-    ["Was I the happiest person yesterday?", "Вчера я был самым счастливым человеком?"],
-    
-    ["I will be happy tomorrow.", "Завтра я буду счастлив."],
-    ["I will not be happy tomorrow.", "Завтра я не буду счастлив."],
-    ["Will I be happy tomorrow?", "Завтра я буду счастлив?"],
-
-    ["I will be happier than my friend tomorrow.", "Завтра я буду счастливее своего друга."],
-    ["I will not be happier than my friend tomorrow.", "Завтра я не буду счастливее своего друга."],
-    ["Will I be happier than my friend tomorrow?", "Завтра я буду счастливее своего друга?"],
-    
-    ["I will be the happiest person at the party.", "Завтра я буду самым счастливым человеком на вечеринке."],
-    ["I will not be the happiest person at the party.", "Завтра я не буду самым счастливым человеком на вечеринке."],
-    ["Will I be the happiest person at the party?", "Завтра я буду самым счастливым человеком на вечеринке?"],
-
-    ["I am being happy now.", "Сейчас я счастлив."],
-    ["I am not being happy now.", "Сейчас я не счастлив."],
-    ["Am I being happy now?", "Сейчас я счастлив?"],
-    
-    ["I am being happier than my friend now.", "Сейчас я счастливее своего друга."],
-    ["I am not being happier than my friend now.", "Сейчас я не счастливее своего друга."],
-    ["Am I being happier than my friend now?", "Сейчас я счастливее своего друга?"],
-    
-    ["I am the happiest now.", "Сейчас я самый счастливый."],
-    ["I am not the happiest now.", "Сейчас я не самый счастливый."],
-    ["Am I the happiest now?", "Сейчас я самый счастливый?"],
-
-    ["I am strong today.", "Я сегодня сильный."],
-    ["I am not strong today.", "Я сегодня не сильный."],
-    ["Am I strong today?", "Я сегодня сильный?"],
-    
-    ["I am stronger than my friend today.", "Сегодня я сильнее своего друга."],
-    ["I am not stronger than my friend today.", "Сегодня я не сильнее своего друга."],
-    ["Am I stronger than my friend today?", "Сегодня я сильнее своего друга?"],
-    
-    ["I am the strongest in my class today.", "Сегодня я самый сильный в классе."],
-    ["I am not the strongest in my class today.", "Сегодня я не самый сильный в классе."],
-    ["Am I the strongest in my class today?", "Сегодня я самый сильный в классе?"],
-    
-    ["I was strong yesterday.", "Вчера я был сильным."],
-    ["I was not strong yesterday.", "Вчера я не был сильным."],
-    ["Was I strong yesterday?", "Вчера я был сильным?"],
-    
-    ["I was stronger than my friend yesterday.", "Вчера я был сильнее своего друга."],
-    ["I was not stronger than my friend yesterday.", "Вчера я не был сильнее своего друга."],
-    ["Was I stronger than my friend yesterday?", "Вчера я был сильнее своего друга?"],
-    
-    ["I was the strongest person yesterday.", "Вчера я был самым сильным."],
-    ["I was not the strongest person yesterday.", "Вчера я не был самым сильным."],
-    ["Was I the strongest person yesterday?", "Вчера я был самым сильным?"],
-    
-    ["I will be strong tomorrow.", "Завтра я буду сильным."],
-    ["I will not be strong tomorrow.", "Завтра я не буду сильным."],
-    ["Will I be strong tomorrow?", "Завтра я буду сильным?"],
-    
-    ["I will be stronger than my friend tomorrow.", "Завтра я буду сильнее своего друга."],
-    ["I will not be stronger than my friend tomorrow.", "Завтра я не буду сильнее своего друга."],
-    ["Will I be stronger than my friend tomorrow?", "Завтра я буду сильнее своего друга?"],
-    
-    ["I will be the strongest at the gym.", "Я буду самым сильным в спортзале."],
-    ["I will not be the strongest at the gym.", "Я не буду самым сильным в спортзале."],
-    ["Will I be the strongest at the gym?", "Я буду самым сильным в спортзале?"],
-    
-    ["I am being strong now.", "Сейчас я сильный."],
-    ["I am not being strong now.", "Сейчас я не сильный."],
-    ["Am I being strong now?", "Сейчас я сильный?"],
-    
-    ["I am being stronger than my friend now.", "Сейчас я сильнее своего друга."],
-    ["I am not being stronger than my friend now.", "Сейчас я не сильнее своего друга."],
-    ["Am I being stronger than my friend now?", "Сейчас я сильнее своего друга?"],
-    
-    ["I am the strongest now.", "Сейчас я самый сильный."],
-    ["I am not the strongest now.", "Сейчас я не самый сильный."],
-    ["Am I the strongest now?", "Сейчас я самый сильный?"],
-
-    ["I am new here.", "Я новый здесь."],
-    ["I am not new here.", "Я не новый здесь."],
-    ["Am I new here?", "Я новый здесь?"],
-    
-    ["I am newer than my friend.", "Я новее, чем мой друг."],
-    ["I am not newer than my friend.", "Я не новее, чем мой друг."],
-    ["Am I newer than my friend?", "Я новее, чем мой друг?"],
-    
-    ["I am the newest student.", "Я самый новый студент."],
-    ["I am not the newest student.", "Я не самый новый студент."],
-    ["Am I the newest student?", "Я самый новый студент?"],
-    
-    ["I was new yesterday.", "Вчера я был новым."],
-    ["I was not new yesterday.", "Вчера я не был новым."],
-    ["Was I new yesterday?", "Вчера я был новым?"],
-    
-    ["I was newer than my classmate.", "Я был новее, чем мой одноклассник."],
-    ["I was not newer than my classmate.", "Я не был новее, чем мой одноклассник."],
-    ["Was I newer than my classmate?", "Я был новее, чем мой одноклассник?"],
-    
-    ["I was the newest in the team.", "Я был самым новым в команде."],
-    ["I was not the newest in the team.", "Я не был самым новым в команде."],
-    ["Was I the newest in the team?", "Я был самым новым в команде?"],
-    
-    ["I will be new tomorrow.", "Завтра я буду новым."],
-    ["I will not be new tomorrow.", "Завтра я не буду новым."],
-    ["Will I be new tomorrow?", "Завтра я буду новым?"],
-    
-    ["I will be newer than others.", "Я буду новее других."],
-    ["I will not be newer than others.", "Я не буду новее других."],
-    ["Will I be newer than others?", "Я буду новее других?"],
-    
-    ["I will be the newest employee.", "Я буду самым новым сотрудником."],
-    ["I will not be the newest employee.", "Я не буду самым новым сотрудником."],
-    ["Will I be the newest employee?", "Я буду самым новым сотрудником?"],
-    
-    ["I am being new now.", "Сейчас я новый."],
-    ["I am not being new now.", "Сейчас я не новый."],
-    ["Am I being new now?", "Сейчас я новый?"],
-    
-    ["I am being newer than before.", "Сейчас я новее, чем раньше."],
-    ["I am not being newer than before.", "Сейчас я не новее, чем раньше."],
-    ["Am I being newer than before?", "Сейчас я новее, чем раньше?"],
-    
-    ["I am the newest now.", "Сейчас я самый новый."],
-    ["I am not the newest now.", "Сейчас я не самый новый."],
-    ["Am I the newest now?", "Сейчас я самый новый?"],
-    ["I am good today.", "Я хороший сегодня."],
-    ["I am not good today.", "Я не хороший сегодня."],
-    ["Am I good today?", "Я хороший сегодня?"],
-    
-    ["I am better than my friend.", "Я лучше своего друга."],
-    ["I am not better than my friend.", "Я не лучше своего друга."],
-    ["Am I better than my friend?", "Я лучше своего друга?"],
-    
-    ["I am the best in my group.", "Я лучший в своей группе."],
-    ["I am not the best in my group.", "Я не лучший в своей группе."],
-    ["Am I the best in my group?", "Я лучший в своей группе?"],
-    
-    ["I was good yesterday.", "Вчера я был хорошим."],
-    ["I was not good yesterday.", "Вчера я не был хорошим."],
-    ["Was I good yesterday?", "Вчера я был хорошим?"],
-    
-    ["I was better than before.", "Я был лучше, чем раньше."],
-    ["I was not better than before.", "Я не был лучше, чем раньше."],
-    ["Was I better than before?", "Я был лучше, чем раньше?"],
-    
-    ["I was the best in the team.", "Я был лучшим в команде."],
-    ["I was not the best in the team.", "Я не был лучшим в команде."],
-    ["Was I the best in the team?", "Я был лучшим в команде?"],
-    
-    ["I will be good tomorrow.", "Завтра я буду хорошим."],
-    ["I will not be good tomorrow.", "Завтра я не буду хорошим."],
-    ["Will I be good tomorrow?", "Завтра я буду хорошим?"],
-    
-    ["I will be better than my friend.", "Я буду лучше своего друга."],
-    ["I will not be better than my friend.", "Я не буду лучше своего друга."],
-    ["Will I be better than my friend?", "Я буду лучше своего друга?"],
-    
-    ["I will be the best player.", "Я буду лучшим игроком."],
-    ["I will not be the best player.", "Я не буду лучшим игроком."],
-    ["Will I be the best player?", "Я буду лучшим игроком?"],
-    
-    ["I am being good now.", "Сейчас я хороший."],
-    ["I am not being good now.", "Сейчас я не хороший."],
-    ["Am I being good now?", "Сейчас я хороший?"],
-    
-    ["I am being better now.", "Сейчас я лучше."],
-    ["I am not being better now.", "Сейчас я не лучше."],
-    ["Am I being better now?", "Сейчас я лучше?"],
-    
-    ["I am the best now.", "Сейчас я лучший."],
-    ["I am not the best now.", "Сейчас я не лучший."],
-    ["Am I the best now?", "Сейчас я лучший?"],
-
-    ["I am the only student here.", "Я единственный ученик здесь."],
-    ["I am not the only student here.", "Я не единственный ученик здесь."],
-    ["Am I the only student here?", "Я единственный ученик здесь?"],
-
-    ["I like autumn days.", "Мне нравятся осенние дни."],
-    ["I don’t like autumn days.", "Мне не нравятся осенние дни."],
-    ["Do I like autumn days?", "Мне нравятся осенние дни?"],
-
-    ["I am old now.", "Я старый теперь."],
-    ["I am not old now.", "Я не старый теперь."],
-    ["Am I old now?", "Я старый теперь?"],
-    
-    ["I am older than my brother.", "Я старше своего брата."],
-    ["I am not older than my brother.", "Я не старше своего брата."],
-    ["Am I older than my brother?", "Я старше своего брата?"],
-    
-    ["I am the oldest in my family.", "Я самый старший в семье."],
-    ["I am not the oldest in my family.", "Я не самый старший в семье."],
-    ["Am I the oldest in my family?", "Я самый старший в семье?"],
-
-    ["I am great today.", "Я замечательный сегодня."],
-    ["I am not great today.", "Я не замечательный сегодня."],
-    ["Am I great today?", "Я замечательный сегодня?"],
-    
-    ["I am greater than before.", "Я лучше, чем раньше."],
-    ["I am not greater than before.", "Я не лучше, чем раньше."],
-    ["Am I greater than before?", "Я лучше, чем раньше?"],
-    
-    ["I am the greatest person here.", "Я самый замечательный человек здесь."],
-    ["I am not the greatest person here.", "Я не самый замечательный человек здесь."],
-    ["Am I the greatest person here?", "Я самый замечательный человек здесь?"],
-
-    ["I am big today.", "Я большой сегодня."],
-    ["I am not big today.", "Я не большой сегодня."],
-    ["Am I big today?", "Я большой сегодня?"],
-    
-    ["I am bigger than my friend.", "Я больше своего друга."],
-    ["I am not bigger than my friend.", "Я не больше своего друга."],
-    ["Am I bigger than my friend?", "Я больше своего друга?"],
-    
-    ["I am the biggest in the group.", "Я самый большой в группе."],
-    ["I am not the biggest in the group.", "Я не самый большой в группе."],
-    ["Am I the biggest in the group?", "Я самый большой в группе?"],
-
-    ["I am the first student.", "Я первый ученик."],
-    ["I am not the first student.", "Я не первый ученик."],
-    ["Am I the first student?", "Я первый ученик?"],
-    
-    ["I was the first yesterday.", "Вчера я был первым."],
-    ["I was not the first yesterday.", "Вчера я не был первым."],
-    ["Was I the first yesterday?", "Вчера я был первым?"],
-    
-    ["I will be the first tomorrow.", "Завтра я буду первым."],
-    ["I will not be the first tomorrow.", "Завтра я не буду первым."],
-    ["Will I be the first tomorrow?", "Завтра я буду первым?"],
-    
-    ["I am being the first now.", "Сейчас я первый."],
-    ["I am not being the first now.", "Сейчас я не первый."],
-    ["Am I being the first now?", "Сейчас я первый?"],
-
+const exercises_adjectives_description = [
+    ["I need a clean shirt.", "Мне нужна чистая рубашка."],
+    ["She has two black cats.", "У неё два чёрных кота."],
+    ["We live in a small white house.", "Мы живём в маленьком белом доме."],
+    ["Is that your new bike?", "Это твой новый велосипед?"],
+    ["He bought an expensive watch.", "Он купил дорогие часы."],
+    ["There are some empty seats near the door.", "Возле двери есть свободные места."],
+    ["Both rooms are bright and warm.", "Обе комнаты светлые и тёплые."],
+    ["My shoes aren't dry yet.", "Моя обувь ещё не высохла."],
+    ["Why are the children so quiet?", "Почему дети такие тихие?"],
+    ["The shop was closed yesterday.", "Вчера магазин был закрыт."],
+    ["Will the water be warm enough?", "Вода будет достаточно тёплой?"],
+    ["You look tired today.", "Ты сегодня выглядишь уставшим."],
+    ["Your new dress looks lovely.", "Твоё новое платье прекрасно выглядит."],
+    ["Do you feel cold?", "Тебе холодно?"],
+    ["I don't feel well today.", "Я сегодня плохо себя чувствую."],
+    ["That sounds like a good idea.", "Звучит как хорошая идея."],
+    ["The soup smells wonderful.", "Суп замечательно пахнет."],
+    ["This milk tastes strange.", "У этого молока странный вкус."],
+    ["It's getting late. Let's go home.", "Становится поздно. Давай пойдём домой."],
+    ["The room is getting warmer.", "В комнате становится теплее."],
+    ["He became famous last year.", "Он стал известным в прошлом году."],
+    ["Please bring me something cold.", "Принеси мне что-нибудь холодное, пожалуйста."],
+    ["Let's go somewhere quiet.", "Давай пойдём куда-нибудь в тихое место."],
+    ["Did you meet anyone interesting?", "Ты встретил кого-нибудь интересного?"],
+    ["The bag is too heavy for me.", "Сумка слишком тяжёлая для меня."],
+    ["This table isn't big enough for six people.", "Этот стол недостаточно большой для шести человек."],
+    ["It's quite warm outside.", "На улице довольно тепло."],
+    ["I'm a little hungry.", "Я немного голоден."],
+    ["The book is really interesting.", "Книга очень интересная."],
+    ["Don't be rude to the waiter.", "Не груби официанту."],
+    ["I'm bored. Let's play a game.", "Мне скучно. Давай поиграем."],
+    ["The lesson wasn't boring at all.", "Урок совсем не был скучным."],
+    ["Are you interested in art?", "Ты интересуешься искусством?"],
+    ["It was an exciting game.", "Это была увлекательная игра."],
+    ["The children are excited about the party.", "Дети с радостью ждут вечеринку."],
+    ["I'm tired after a long day.", "Я устал после долгого дня."],
+    ["It was a tiring walk.", "Это была утомительная прогулка."],
+    ["She was surprised by the news.", "Она была удивлена новостью."],
+    ["That's surprising news.", "Это неожиданная новость."],
+    ["He has a nice old wooden chair.", "У него красивый старый деревянный стул."],
+    ["I want a long blue skirt.", "Я хочу длинную синюю юбку."],
+    ["It is easy to find a cheap hotel here.", "Здесь легко найти недорогой отель."],
+    ["The food was good, but the coffee tasted bad.", "Еда была хорошей, но кофе был невкусным."],
+    ["Be careful! The floor is wet.", "Осторожно! Пол мокрый."]
 ];
-const exercises_easy_listen_and_write_state_subject = [
-    ["The cat is happy.", "Кот счастлив."],
-    ["The book is interesting.", "Книга интересная."],
-    ["My bag is heavy.", "Моя сумка тяжелая."],
-    
-    ["Is the cat happy?", "Кот счастлив?"],
-    ["Is the book interesting?", "Книга интересная?"],
-    ["Is your bag heavy?", "Твоя сумка тяжелая?"],
-    
-    ["The cat is not (isn't) happy.", "Кот не счастлив."],
-    ["The book is not (isn't) interesting.", "Книга не интересная."],
-    ["My bag is not (isn't) heavy.", "Моя сумка не тяжелая."],
-    
-    ["He was tired yesterday.", "Он был уставшим вчера."],
-    ["The test was easy.", "Тест был легким."],
-    ["We were late.", "Мы опоздали."],
-    
-    ["Was he tired yesterday?", "Он был уставшим вчера?"],
-    ["Was the test easy?", "Тест был легким?"],
-    ["Were you late?", "Вы опоздали?"],
-    
-    ["He was not tired.", "Он не был уставшим."],
-    ["The test was not easy.", "Тест не был легким."],
-    ["We were not late.", "Мы не опоздали."],
-    
-    ["The weather will be good tomorrow.", "Погода будет хорошей завтра."],
-    ["She will be happy to see you.", "Она будет рада тебя видеть."],
-    ["It will be cold in the evening.", "Вечером будет холодно."],
-    
-    ["Will the weather be good tomorrow?", "Погода будет хорошей завтра?"],
-    ["Will she be happy?", "Она будет счастлива?"],
-    ["Will it be cold?", "Будет холодно?"],
-    
-    ["The weather will not be good.", "Погода не будет хорошей."],
-    ["She will not be happy.", "Она не будет счастлива."],
-    ["It will not be cold.", "Не будет холодно."],
-    
-    ["You are being quiet today.", "Ты сегодня ведешь себя тихо."],
-    ["He is being bad.", "Он плохо себя ведет (дурачится)."],
-    ["Is he being bad again?", "Он снова плохо себя ведет?"],
-    ["The children are being good.", "Дети ведут себя хорошо."],
-    
-    ["Why are you being so quiet?", "Почему ты такой тихий?"],
-    ["Are the children being good?", "Дети хорошо себя ведут?"],
-    
-    ["You are not being helpful.", "Ты не помогаешь (не проявляешь помощь)."],
-    ["He is not being serious.", "Он несерьезно относится."],
-    ["They are not being friendly.", "Они недружелюбны (сейчас)."],
-    
-    ["This book is more interesting than that one.", "Эта книга интереснее, чем та."],
-    ["My brother is taller than me.", "Мой брат выше меня."],
-    ["The test was easier than I thought.", "Тест был легче, чем я думал."],
-    ["Today is colder than yesterday.", "Сегодня холоднее, чем вчера."],
-    
-    ["This is the most interesting book in the library.", "Это самая интересная книга в библиотеке."],
-    ["He is the tallest boy in the class.", "Он самый высокий мальчик в классе."],
-    ["It was the easiest question.", "Это был самый легкий вопрос."],
-    ["January is the coldest month.", "Январь – самый холодный месяц."],
 
-];
-const exercises_easy_listen_and_write_as = [
-    ["My bag is as heavy as your bag.", "Моя сумка такая же тяжелая, как твоя."],
-    ["He is as tall as his brother.", "Он такой же высокий, как его брат."],
-    ["This book is as interesting as that film.", "Эта книга такая же интересная, как тот фильм."],
-    
-    ["This exercise is not as difficult as that one.", "Это упражнение не такое сложное, как то."],
-    ["I am not as happy as you.", "Я не такой счастливый, как ты."],
-    ["The coffee is not as hot as the tea.", "Кофе не такой горячий, как чай."],
-    
-    ["Is your sister as old as you?", "Твоя сестра такого же возраста, как ты?"],
-    ["Is this street as long as that street?", "Эта улица такая же длинная, как та улица?"],
-    ["Are you as tired as me?", "Ты такой же уставший, как я?"],
-    
-    ["Our house is as big as their house.", "Наш дом такой же большой, как их дом."],
-    ["This apple is not as big as that one.", "Это яблоко не такое большое, как то."],
-    
-    ["My room is as small as your room.", "Моя комната такая же маленькая, как твоя."],
-    ["Your idea is as good as my idea.", "Твоя идея такая же хорошая, как моя."],
-    
-    ["English is as easy as Spanish for me.", "Английский для меня такой же легкий, как испанский."],
-    ["The water is as cold as ice.", "Вода такая же холодная, как лёд."],
-    
-    ["I am as happy as you.", "Я такой же счастливый, как ты."],
-    ["He is as sad as she is.", "Он такой же грустный, как она."],
-];
-const exercises_easy_listen_and_write_less = [
-    ["This book is less interesting than that one.", "Эта книга менее интересная, чем та."],
-    ["My job is less difficult than her job.", "Моя работа менее сложная, чем ее работа."],
-    ["He is less famous than his brother.", "Он менее известный, чем его брат."],
-    
-    ["I am less tired today.", "Сегодня я менее уставший."],
-    ["This street is less crowded in the morning.", "Эта улица менее многолюдная утром."],
-    
-    ["The test was less easy than I thought.", "Тест был менее легким, чем я думал."],
-    ["The movie was less exciting than the book.", "Фильм был менее захватывающим, чем книга."],
-    ["She was less happy in her old job.", "Она была менее счастлива на своей старой работе."],
-    ["The weather was less cold yesterday.", "Вчера погода была менее холодной."],
-    ["His answer was less polite this time.", "На этот раз его ответ был менее вежливым."],
-    
-    ["The new software will be less hard.", "Новое программное обеспечение будет менее трудным (менее сложным)."],
-    ["I hope the next lesson will be less boring.", "Надеюсь, следующий урок будет менее скучным."],
-    ["Your new work will be less important.", "Ваша новая работа будет менее важной."],
-    ["It will be less windy tomorrow.", "Завтра будет менее ветрено."],
-    ["This method will be less expensive.", "Этот метод будет менее затратным."],
-    
-    ["Why are you being less helpful today?", "Почему ты сегодня менее полезный? (ведешь себя менее помогающе)"],
-    ["He is being less careful than usual.", "Он ведет себя менее осторожно, чем обычно."],
-    ["The children are being less noisy now.", "Сейчас дети ведут себя менее шумно."],
-    ["She is being less friendly to her colleagues.", "Она стала менее дружелюбной с коллегами."],
-    ["You are being less nice with me.", "Ты становишься менее милым (добрым/приятным) со мной."],
-];
-const exercises_easy_listen_and_write_than = [
-    ["He is taller than his sister.", "Он выше, чем его сестра."],
-    ["The new building is much taller.", "Новое здание намного выше."],
-
-    ["My house is bigger than yours.", "Мой дом больше, чем твой."],
-    ["We need a bigger table.", "Нам нужен стол побольше."],
-
-    ["This train is faster than the bus.", "Этот поезд быстрее, чем автобус."],
-    ["You should drive faster.", "Тебе следует ехать быстрее."],
-
-    ["Her presentation was better than mine.", "Её презентация была лучше, чем моя."],
-    ["I feel better today.", "Я чувствую себя лучше сегодня."],
-
-    ["This article is more interesting than the previous one.", "Эта статья интереснее, чем предыдущая."],
-    ["Can you tell us something more interesting?", "Ты можешь рассказать нам что-то поинтереснее?"],
-
-    ["A taxi is more expensive than the metro.", "Такси дороже, чем метро."],
-    ["We chose the more expensive option.", "Мы выбрали более дорогой вариант."],
-
-    ["The traffic jam was worse than yesterday.", "Пробка была хуже, чем вчера."],
-    ["It started raining, and the situation became worse.", "Пошёл дождь, и ситуация стала хуже."],
-
-    ["Their offer is cheaper than our initial quote.", "Их предложение дешевле, чем наша первоначальная смета."],
+const exercises_adjectives_comparatives = [
+    ["This box is bigger than that one.", "Эта коробка больше той."],
+    ["My sister is taller than me.", "Моя сестра выше меня."],
+    ["Your phone is newer than mine.", "Твой телефон новее моего."],
+    ["We need a larger kitchen.", "Нам нужна кухня побольше."],
+    ["The tea is hotter than the coffee.", "Чай горячее кофе."],
+    ["This blanket is thinner than yours.", "Это одеяло тоньше твоего."],
+    ["The red bag is heavier than the blue one.", "Красная сумка тяжелее синей."],
+    ["This question is easier than the last one.", "Этот вопрос легче предыдущего."],
+    ["She looks happier today.", "Сегодня она выглядит счастливее."],
+    ["The shop is busier on Fridays.", "По пятницам в магазине больше покупателей."],
+    ["My new job is more interesting than my old one.", "Моя новая работа интереснее прежней."],
+    ["Is the train more expensive than the bus?", "Поезд дороже автобуса?"],
+    ["This chair is more comfortable than that one.", "Этот стул удобнее того."],
+    ["We need a more beautiful picture for this room.", "Нам нужна более красивая картина для этой комнаты."],
+    ["The second exercise was more difficult.", "Второе упражнение было сложнее."],
+    ["This hotel is less expensive than ours.", "Этот отель дешевле нашего."],
+    ["The park is less crowded in the morning.", "Утром в парке меньше людей."],
+    ["I'm less worried now.", "Теперь я меньше волнуюсь."],
+    ["The film was less interesting than the book.", "Фильм был менее интересным, чем книга."],
+    ["This street is much quieter at night.", "Ночью на этой улице намного тише."],
+    ["My room is a lot smaller than yours.", "Моя комната намного меньше твоей."],
+    ["It's a little colder today.", "Сегодня немного холоднее."],
+    ["Can I have a bit more water?", "Можно мне ещё немного воды?"],
     ["Do you have anything cheaper?", "У вас есть что-нибудь подешевле?"],
-
-    ["This jacket is nicer than the blue one.", "Эта куртка лучше, чем синяя."],
-    ["The weather is much nicer today.", "Погода сегодня намного лучше."],
-
-    ["We arrived later than the others.", "Мы приехали позже, чем остальные."],
-    ["Let's meet later this week.", "Давай встретимся позже на этой неделе."],
-
-    ["My hair is shorter than yours now.", "Мои волосы теперь короче, чем твои."],
-    ["I'm looking for a shorter route.", "Я ищу маршрут покороче."],
-
-    ["The library is quieter than the hall.", "Библиотека тише, чем зал."],
-    ["Please speak a little quieter.", "Пожалуйста, говорите немного тише."],
-
-    ["This game is easier than the first one.", "Эта игра легче, чем первая."],
-    ["They made the task much easier.", "Они сделали задание гораздо проще."],
-
-    ["Eating fruit is healthier than eating candy.", "Есть фрукты полезнее, чем есть конфеты."],
-    ["She looks a lot healthier now.", "Она выглядит сейчас намного здоровее."],
-
-    ["My dog is cleverer than the neighbor's cat.", "Моя собака умнее, чем соседская кошка."],
-    ["He always has a more clever answer.", "У него всегда есть более умный ответ."],
-
-    ["Your phone is newer than mine.", "Твой телефон новее, чем мой."],
-    ["I want a newer model.", "Я хочу модель поновее."],
-
-    ["The kitchen is warmer than the bedroom.", "Кухня теплее, чем спальня."],
-    ["We need something warmer for the winter.", "Нам нужно что-то потеплее для зимы."],
-
-    ["He is kinder than I thought.", "Он добрее, чем я думал."],
-    ["Try to be a bit kinder.", "Постарайся быть подобрее."],
-
-    ["The music is louder than the TV.", "Музыка громче, чем телевизор."],
-    ["Can you make it louder?", "Можешь сделать погромче?"],
-
-    ["This month is busier than the last one.", "Этот месяц загруженнее, чем прошлый."],
-    ["I'll call you when I am less busy.", "Я позвоню тебе, когда буду менее занят."],
-
-    ["My coffee is hotter than yours.", "Мой кофе горячее, чем твой."],
-    ["Be careful, the oven is much hotter.", "Будь осторожен, духовка намного горячее."],
-
-    ["The blue bag is heavier than the red one.", "Синяя сумка тяжелее, чем красная."],
-    ["I don't need a heavier coat.", "Мне не нужно более тяжелое пальто."],
-
-    ["This park is closer than the beach.", "Этот парк ближе, чем пляж."],
-    ["The second stop is closer.", "Вторая остановка ближе."],
-
-    ["His answer was simpler than the teacher's.", "Его ответ был проще, чем ответ учителя."],
-    ["I prefer a simpler design.", "Я предпочитаю более простой дизайн."],
-
-    ["Our journey was shorter than theirs.", "Наше путешествие было короче, чем их."],
-    ["Let's take a shorter break.", "Давай сделаем перерыв покороче."],
-
-    ["The small car is slower than the big one.", "Маленькая машина медленнее, чем большая."],
-    ["We can't go slower.", "Мы не можем ехать медленнее."],
-
-    ["The bed is softer than the sofa.", "Кровать мягче, чем диван."],
-    ["I want a softer pillow.", "Я хочу подушку помягче."],
+    ["I feel much better now.", "Теперь я чувствую себя намного лучше."],
+    ["The weather was worse yesterday.", "Вчера погода была хуже."],
+    ["Is the airport farther than the station?", "Аэропорт дальше вокзала?"],
+    ["The beach is further from here than the park.", "Пляж дальше отсюда, чем парк."],
+    ["My older brother lives in France.", "Мой старший брат живёт во Франции."],
+    ["Her car is newer than his.", "Её машина новее его машины."],
+    ["This is a simpler way to do it.", "Это более простой способ сделать это."],
+    ["The road is narrower here.", "Здесь дорога уже."],
+    ["Your answer is more useful than mine.", "Твой ответ полезнее моего."],
+    ["We need more time to finish.", "Нам нужно больше времени, чтобы закончить."],
+    ["There were fewer buses yesterday.", "Вчера было меньше автобусов."],
+    ["I drink less coffee now.", "Теперь я пью меньше кофе."],
+    ["She has more books than I do.", "У неё больше книг, чем у меня."],
+    ["There is less noise in this room.", "В этой комнате меньше шума."],
+    ["It will be warmer tomorrow.", "Завтра будет теплее."],
+    ["Let's find a shorter way home.", "Давай найдём более короткую дорогу домой."],
+    ["You should be more careful.", "Тебе следует быть осторожнее."],
+    ["Is it getting easier to read in English?", "Становится легче читать по-английски?"],
+    ["The green apples are sweeter than the red ones.", "Зелёные яблоки слаще красных."],
+    ["This bed is softer than the sofa.", "Эта кровать мягче дивана."]
 ];
-const exercises_easy_listen_and_write_irregular = [
-  ["This book is good, but that one is better. The third book is the best.", "Эта книга хорошая, но та – лучше. Третья книга – самая лучшая."],
-    ["His answer was good, her answer was better, but my answer was the best.", "Его ответ был хорошим, ее ответ был лучше, но мой ответ был самым лучшим."],
-    ["I think the weather will be good tomorrow. I hope Friday will be better. And Saturday will be the best day of the week.", "Думаю, завтра погода будет хорошей. Надеюсь, в пятницу будет лучше. А суббота будет самым лучшим днем недели."],
-    ["His performance is good now, but it's getting better with every game. Soon it will be the best in the team.", "Его игра сейчас хорошая, но она становится лучше с каждой игрой. Скоро она станет самой лучшей в команде."],
 
-    ["The situation is bad. Yesterday it was worse. This is the worst day of my life.", "Ситуация плохая. Вчера она была хуже. Это самый худший день в моей жизни."],
-    ["The movie was bad, the popcorn was worse, but the sound was the worst.", "Фильм был плохим, попкорн был хуже, но звук был самым худшим."],
-    ["If you don't study, your grades will be bad. Without practice, they will be worse. And that will be the worst scenario.", "Если ты не будешь учиться, твои оценки будут плохими. Без практики они будут хуже. И это будет самый худший сценарий."],
-    ["His cough is bad today, and it's getting worse. Soon he will feel the worst.", "Его кашель сегодня плохой, и он становится хуже. Скоро он почувствует себя самым худшим образом."],
-
-    ["The park is far. The forest is farther. The mountain is the farthest.", "Парк далеко. Лес дальше. Гора – самая дальняя."],
-    ["His house was far, but her house was further. The school was the farthest.", "Его дом был далеко, но ее дом был дальше. Школа была самой дальней."],
-    ["We will walk to a far point. Then to a farther one. Our goal is the farthest point on the map.", "Мы дойдем до далекой точки. Потом до более дальней. Наша цель – самая дальняя точка на карте."],
-    ["He is walking further and further away. Soon he will be at the farthest point.", "Он идет все дальше и дальше. Скоро он будет в самой дальней точке."],
-
-    ["I have little time. You have less time. He has the least time.", "У меня мало времени. У тебя меньше времени. У него меньше всего времени."],
-    ["There was little sugar. There was less milk. There was the least water.", "Сахарa было мало. Молока было меньше. Воды было меньше всего."],
-    ["Tomorrow we will have little work. On Friday less. On Sunday the least work.", "Завтра у нас будет мало работы. В пятницу – меньше. В воскресенье – меньше всего работы."],
-    ["Our energy is becoming less and less. Soon we will have the least amount of energy.", "Нашей энергии становится все меньше и меньше. Скоро у нас будет наименьшее количество энергии."],
-
-    ["I have many books. She has more books. He has the most books.", "У меня много книг. У нее больше книг. У него больше всего книг."],
-    ["He spent much money. I spent more money. You spent the most money.", "Он потратил много денег. Я потратил больше денег. Ты потратил больше всего денег."],
-    ["We need more time. They will need even more. You will need the most time.", "Нам нужно больше времени. Им понадобится еще больше. Тебе понадобится больше всего времени."],
-    ["He is asking more questions now. Soon he will ask the most questions.", "Сейчас он задает больше вопросов. Скоро он задаст больше всего вопросов."],
-
-    ["This house is old. That house is older. It is the oldest house in the city.", "Этот дом старый. Тот дом старше. Это самый старый дом в городе."],
-    ["My brother was older than me. My sister was the eldest in our family.", "Мой брат был старше меня. Моя сестра была самой старшей в нашей семье."],
-    ["This computer will be old in a year. Your phone will be older. My tablet will be the oldest.", "Этот компьютер будет старым через год. Твой телефон будет старше. Мой планшет будет самым старым."],
-    ["As time passes, our car is getting older. Soon it will be the oldest on our street.", "С течением времени наша машина становится старше. Скоро она будет самой старой на нашей улице."],
-
-    ["I feel well today. She feels better. He feels the best.", "Сегодня я чувствую себя хорошо. Она чувствует себя лучше. Он чувствует себя лучше всех."],
-    ["Yesterday he was well. In the evening he felt better. By night he felt the best.", "Вчера он чувствовал себя хорошо. Вечером он почувствовал себя лучше. К ночи он чувствовал себя лучше всего."],
-    ["After the medicine, you will feel well. After rest, you will feel better. After the holiday, you will feel the best.", "После лекарства ты будешь чувствовать себя хорошо. После отдыха ты будешь чувствовать себя лучше. После отпуска ты будешь чувствовать себя лучше всего."],
-    ["The friend is getting better now. Soon he will be the best he has ever been.", "Другу сейчас становится лучше. Скоро он будет чувствовать себя лучше, чем когда-либо."],
-
-    ["This train is late. The next one is later. The last train is the latest.", "Этот поезд опаздывает. Следующий будет позже. Последний поезд – самый поздний."],
-    ["His reply was late. Her reply was later. Your reply was the latest.", "Его ответ был поздним. Ее ответ был еще более поздним. Твой ответ был самым поздним."],
-    ["The meeting will be late. The dinner will be later. The party will be the latest event.", "Встреча будет поздней. Ужин будет еще позже. Вечеринка будет самым поздним мероприятием."],
-    ["He is coming home later and later. Soon he will come at the latest possible time.", "Он приходит домой все позже и позже. Скоро он будет приходить в самое позднее возможное время."],
-
-    ["The bus stop is near. The metro is nearer. That shop is the nearest.", "Автобусная остановка близко. Метро ближе. Тот магазин – самый близкий."],
-    ["We were near the park. They were nearer to the center. You were at the nearest point to the finish.", "Мы были близко к парку. Они были ближе к центру. Ты был в самой близкой точке к финишу."],
-    ["We will stay near the city. They will stay nearer to the airport. I will stay at the nearest hotel.", "Мы остановимся недалеко от города. Они остановятся ближе к аэропорту. Я остановлюсь в ближайшем отеле."],
-    ["As we walk, the building is getting nearer. Soon we will reach the nearest entrance.", "Пока мы идем, здание становится ближе. Скоро мы достигнем ближайшего входа."],
+const exercises_adjectives_qualities = [
+    ["My coat is as warm as yours.", "Моё пальто такое же тёплое, как твоё."],
+    ["This box is as heavy as that one.", "Эта коробка такая же тяжёлая, как та."],
+    ["Is your brother as tall as you?", "Твой брат такого же роста, как ты?"],
+    ["The kitchen isn't as bright as the living room.", "Кухня не такая светлая, как гостиная."],
+    ["The bus isn't as fast as the train.", "Автобус не такой быстрый, как поезд."],
+    ["This book is as interesting as the first one.", "Эта книга такая же интересная, как первая."],
+    ["The water is as cold as ice.", "Вода холодная как лёд."],
+    ["Are these shoes as comfortable as those?", "Эти туфли такие же удобные, как те?"],
+    ["The red dress is not as expensive as the blue one.", "Красное платье не такое дорогое, как синее."],
+    ["I'm not as tired as I was yesterday.", "Я не так устал, как вчера."],
+    ["She is as friendly as her sister.", "Она такая же дружелюбная, как её сестра."],
+    ["My room isn't as big as his.", "Моя комната не такая большая, как его."],
+    ["Will the test be as difficult as the last one?", "Тест будет таким же сложным, как предыдущий?"],
+    ["The soup was as good as usual.", "Суп был таким же вкусным, как обычно."],
+    ["This chair isn't as soft as that one.", "Этот стул не такой мягкий, как тот."],
+    ["The two bags are the same size.", "Обе сумки одинакового размера."],
+    ["My phone is the same as yours.", "Мой телефон такой же, как твой."],
+    ["Is this colour the same as that one?", "Этот цвет такой же, как тот?"],
+    ["Her answer was different from mine.", "Её ответ отличался от моего."],
+    ["These pictures are very similar to each other.", "Эти картины очень похожи друг на друга."],
+    ["Your house looks similar to ours.", "Твой дом похож на наш."],
+    ["This street is different from the one near my house.", "Эта улица отличается от той, что рядом с моим домом."],
+    ["We have the same teacher.", "У нас один и тот же учитель."],
+    ["The new game isn't as exciting as the old one.", "Новая игра не такая увлекательная, как старая."],
+    ["It isn't as cold today as it was last night.", "Сегодня не так холодно, как прошлой ночью."],
+    ["This room is just as clean as the other one.", "Эта комната такая же чистая, как другая."],
+    ["Is the small cake as sweet as the big one?", "Маленький торт такой же сладкий, как большой?"],
+    ["The second hotel was almost as nice as the first.", "Второй отель был почти таким же хорошим, как первый."]
 ];
-const exercises_easy_listen_and_write_forms = [
-    ["He is strong.", "Он сильный."],
-    ["His brother is stronger.", "Его брат сильнее."],
-    ["My father is the strongest.", "Мой папа самый сильный."],
 
-    ["This is a new phone.", "Это новый телефон."],
-    ["That phone is newer.", "Тот телефон новее."],
-    ["His phone is the newest.", "Его телефон самый новый."],
-
-    ["The movie is good.", "Фильм хороший."],
-    ["The book is better.", "Книга лучше."],
-    ["This play is the best.", "Эта пьеса самая лучшая."],
-
-    ["She is an only child.", "Она единственный ребенок в семье."],
-    ["We love autumn colours.", "Мы любим осенние цвета."],
-
-    ["This is an old car.", "Это старая машина."],
-    ["That car is older.", "Та машина старше."],
-    ["His car is the oldest.", "Его машина самая старая."],
-
-    ["It was a great day.", "Это был отличный день."],
-    ["It was a greater success.", "Это был больший успех."],
-    ["It was the greatest gift.", "Это был величайший подарок."],
-
-    ["I have a big bag.", "У меня большая сумка."],
-    ["You have a bigger bag.", "У тебя сумка больше."],
-    ["He has the biggest bag.", "У него самая большая сумка."],
-
-    ["This is my first job.", "Это моя первая работа."],
-    ["This is my second coffee.", "Это мой второй кофе."],
-    ["This is my third call.", "Это мой третий звонок."],
-
-    ["He is American.", "Он американец."],
-    ["This is my last question.", "Это мой последний вопрос."],
-
-    ["I have a small room.", "У меня маленькая комната."],
-    ["You have a smaller room.", "У тебя комната меньше."],
-    ["He has the smallest room.", "У него самая маленькая комната."],
-
-    ["They are different.", "Они разные."],
-    ["They are more different.", "Они более разные."],
-    ["They are the most different.", "Они самые разные."],
-
-    ["She is young.", "Она молодая."],
-    ["She is younger.", "Она моложе."],
-    ["She is the youngest.", "Она самая молодая."],
-
-    ["This is a long street.", "Это длинная улица."],
-    ["That is a longer road.", "Это более длинная дорога."],
-    ["This is the longest river.", "Это самая длинная река."],
-
-    ["I have a black jacket.", "У меня черная куртка."],
-
-    ["We have little time.", "У нас мало времени."],
-    ["We have less time.", "У нас меньше времени."],
-    ["We have the least time.", "У нас меньше всего времени."],
-
-    ["English is important.", "Английский важен."],
-    ["Math is more important.", "Математика важнее."],
-    ["Science is the most important.", "Наука самая важная."],
-
-    ["The weather is bad.", "Погода плохая."],
-    ["The news is worse.", "Новости хуже."],
-    ["This is the worst day.", "Это самый плохой день."],
-
-    ["She has a white dress.", "У нее белое платье."],
-    ["This is the best option.", "Это лучший вариант."],
-    ["Your answer is right.", "Твой ответ правильный."],
-
-    ["I am early.", "Я рано."],
-    ["He is earlier.", "Он раньше."],
-    ["She is the earliest.", "Она самая ранняя."],
-
-    ["It is possible.", "Это возможно."],
-    ["It is more possible.", "Это более возможно."],
-    ["It is the most possible.", "Это наиболее возможно."],
-
-    ["This is an economic problem.", "Это экономическая проблема."],
-
-    ["The bed is hard.", "Кровать жесткая."],
-    ["The floor is harder.", "Пол жестче."],
-    ["The stone is the hardest.", "Камень самый жесткий."],
-
-    ["He is persistent.", "Он настойчивый."],
-    ["She is more persistent.", "Она более настойчивая."],
-    ["You are the most persistent.", "Ты самый настойчивый."],
-
-    ["The task is easy.", "Задание легкое."],
-    ["The test is easier.", "Тест легче."],
-    ["The game is the easiest.", "Игра самая легкая."],
-
-    ["The door is open.", "Дверь открыта."],
-
-    ["The car is fast.", "Машина быстрая."],
-    ["The train is faster.", "Поезд быстрее."],
-    ["The plane is the fastest.", "Самолет самый быстрый."],
-
-    ["The question is difficult.", "Вопрос трудный."],
-    ["The exercise is more difficult.", "Упражнение труднее."],
-    ["The exam is the most difficult.", "Экзамен самый трудный."],
-
-    ["I have a red apple.", "У меня красное яблоко."],
-
-    ["The rope is short.", "Веревка короткая."],
-    ["The string is shorter.", "Нить короче."],
-    ["The finger is the shortest.", "Палец самый короткий."],
-
-    ["Your answer is wrong.", "Твой ответ неправильный."],
-    ["This is a spatial task.", "Это пространственная задача."],
-
-    ["I feel fine.", "Я чувствую себя хорошо."],
-    ["She feels finer.", "Она чувствует себя лучше."],
-    ["He feels the finest.", "Он чувствует себя лучше всех."],
-
-    ["I have other plans.", "У меня другие планы."],
-
-    ["He is a poor man.", "Он бедный человек."],
-    ["He is poorer.", "Он беднее."],
-    ["He is the poorest.", "Он самый бедный."],
-
-    ["The tea is hot.", "Чай горячий."],
-    ["The coffee is hotter.", "Кофе горячее."],
-    ["The soup is the hottest.", "Суп самый горячий."],
-
-    ["He is happy.", "Он счастлив."],
-    ["She is happier.", "Она счастливее."],
-    ["I am the happiest.", "Я самый счастливый."],
-
-    ["I am ready.", "Я готов."],
-    ["Turn left.", "Поверни налево."],
-    ["This is a standard procedure.", "Это стандартная процедура."],
-    ["The sky is blue.", "Небо голубое."],
-    ["It's OK.", "Все в порядке."],
-    ["The shop is close.", "Магазин близко."],
-    ["It is a democratic country.", "Это демократическая страна."],
-
-    ["The water is cold.", "Вода холодная."],
-    ["The juice is colder.", "Сок холоднее."],
-    ["The ice cream is the coldest.", "Мороженое самое холодное."],
-
-    ["She is nice.", "Она приятная."],
-    ["He is nicer.", "Он приятнее."],
-    ["You are the nicest.", "Ты самый приятный."],
-
-    ["The grass is green.", "Трава зеленая."],
-    ["I want more juice.", "Я хочу еще сока."],
-    ["This is one example.", "Это один пример."],
-    ["It's my own room.", "Это моя собственная комната."],
-    ["We have the same bag.", "У нас одинаковая сумка."],
-
-    ["I am well.", "Я здоров."],
-    ["He is better.", "Он здоровее."],
-    ["She is the best.", "Она самая здоровая."],
-
-    ["See you next week.", "Увидимся на следующей неделе."],
-    ["The wall is grey.", "Стена серая."],
-    ["He is in the back row.", "Он в заднем ряду."],
-
-    ["The room is dark.", "Комната темная."],
-    ["The street is darker.", "Улица темнее."],
-    ["The night is the darkest.", "Ночь самая темная."],
-
-    ["She is beautiful.", "Она красивая."],
-    ["Her sister is more beautiful.", "Ее сестра красивее."],
-    ["Her mother is the most beautiful.", "Ее мама самая красивая."],
-
-    ["The book is interesting.", "Книга интересная."],
-    ["The film is more interesting.", "Фильм интереснее."],
-    ["The story is the most interesting.", "История самая интересная."],
-
-    ["This is a key moment.", "Это ключевой момент."],
-    ["It is a safe place.", "Это безопасное место."],
-    ["I am sorry.", "Мне жаль."],
-
-    ["He is quick.", "Он быстрый."],
-    ["She is quicker.", "Она быстрее."],
-    ["You are the quickest.", "Ты самый быстрый."],
-
-    ["The box is light.", "Коробка легкая."],
-    ["The bag is lighter.", "Сумка легче."],
-    ["The feather is the lightest.", "Перо самое легкое."],
-
-    ["The weather is warm.", "Погода теплая."],
-    ["The water is warmer.", "Вода теплее."],
-    ["The room is the warmest.", "Комната самая теплая."],
-
-    ["He is a famous actor.", "Он известный актер."],
-    ["She is more famous.", "Она более известная."],
-    ["You are the most famous.", "Ты самый известный."],
-
-    ["The floor is clean.", "Пол чистый."],
-    ["The table is cleaner.", "Стол чище."],
-    ["The window is the cleanest.", "Окно самое чистое."],
-
-    ["He is tall.", "Он высокий."],
-    ["His father is taller.", "Его папа выше."],
-    ["His brother is the tallest.", "Его брат самый высокий."],
-
-    ["The cake is sweet.", "Торт сладкий."],
-    ["The chocolate is sweeter.", "Шоколад слаще."],
-    ["The honey is the sweetest.", "Мед самый сладкий."],
-
-    ["The pencil is yellow.", "Карандаш желтый."],
-
-    ["The car is expensive.", "Машина дорогая."],
-    ["The watch is more expensive.", "Часы дороже."],
-    ["The painting is the most expensive.", "Картина самая дорогая."],
-
-    ["His shoes are brown.", "Его туфли коричневые."],
-
-    ["The turtle is slow.", "Черепаха медленная."],
-    ["The sloth is slower.", "Ленивец медленнее."],
-    ["The snail is the slowest.", "Улитка самая медленная."],
-
-    ["He is late.", "Он опоздал."],
-    ["She is later.", "Она опоздала больше."],
-    ["I am the latest.", "Я опоздал больше всех."],
-
-    ["The joke is funny.", "Шутка смешная."],
-    ["The story is funnier.", "История смешнее."],
-    ["The comedy is the funniest.", "Комедия самая смешная."],
-
-    ["It is an English tradition.", "Это английская традиция."],
-    ["I am busy.", "Я занят."],
-
-    ["The shirt is cheap.", "Рубашка дешевая."],
-    ["The socks are cheaper.", "Носки дешевле."],
-    ["The pen is the cheapest.", "Ручка самая дешевая."],
-
-    ["It's inside the box.", "Это внутри коробки."],
-    ["It's outside the house.", "Это снаружи дома."],
-
-    ["He is sad.", "Он грустный."],
-    ["She is sadder.", "Она грустнее."],
-    ["I am the saddest.", "Я самый грустный."],
-
-    ["The cat is fat.", "Кот толстый."],
-    ["The dog is fatter.", "Собака толще."],
-    ["The pig is the fattest.", "Свинья самая толстая."],
-
-    ["This is my favorite book.", "Это моя любимая книга."],
-
-    ["The ride is exciting.", "Поездка захватывающая."],
-    ["The film is more exciting.", "Фильм более захватывающий."],
-    ["The adventure is the most exciting.", "Приключение самое захватывающее."],
-
-    ["This is my favourite song.", "Это моя любимая песня."],
-
-    ["I am hungry.", "Я голоден."],
-    ["He is hungrier.", "Он более голоден."],
-    ["She is the hungriest.", "Она самая голодная."],
-
-    ["He is my dear friend.", "Он мой дорогой друг."],
-    ["The children are excited.", "Дети взволнованы."],
-    ["The door is closed.", "Дверь закрыта."],
-
-    ["The lesson is boring.", "Урок скучный."],
-    ["The book is more boring.", "Книга скучнее."],
-    ["The lecture is the most boring.", "Лекция самая скучная."],
-
-    ["She is slim.", "Она стройная."],
-    ["Her sister is slimmer.", "Ее сестра стройнее."],
-    ["Her friend is the slimmest.", "Ее подруга самая стройная."],
-
-    ["He is clever.", "Он умный."],
-    ["She is cleverer.", "Она умнее."],
-    ["You are the cleverest.", "Ты самый умный."],
-
-    ["He is bored.", "Ему скучно."],
-
-    ["The soup is tasty.", "Суп вкусный."],
-    ["The salad is tastier.", "Салат вкуснее."],
-    ["The cake is the tastiest.", "Торт самый вкусный."],
-
-    ["It was fun.", "Это было весело."],
-
-    ["The writer is well-known.", "Писатель хорошо известен."],
-    ["The actor is more well-known.", "Актер более известен."],
-    ["The singer is the most well-known.", "Певец самый известный."],
-
-    ["It is a rainy day.", "Это дождливый день."]
+const exercises_adjectives_superlatives = [
+    ["This is the tallest tree in the garden.", "Это самое высокое дерево в саду."],
+    ["Which room is the largest?", "Какая комната самая большая?"],
+    ["He is the youngest child in the family.", "Он самый младший ребёнок в семье."],
+    ["This is the hottest day of the week.", "Это самый жаркий день недели."],
+    ["That was the funniest part of the film.", "Это была самая смешная часть фильма."],
+    ["Which bag is the heaviest?", "Какая сумка самая тяжёлая?"],
+    ["The smallest box is under the table.", "Самая маленькая коробка под столом."],
+    ["We chose the cheapest hotel.", "Мы выбрали самый дешёвый отель."],
+    ["This is the most comfortable chair in the room.", "Это самый удобный стул в комнате."],
+    ["What's the most expensive thing in this shop?", "Какая вещь в этом магазине самая дорогая?"],
+    ["That was the most difficult question in the test.", "Это был самый сложный вопрос в тесте."],
+    ["The blue one is the nicest of the three dresses.", "Синее платье самое красивое из трёх."],
+    ["This is my best friend.", "Это мой лучший друг."],
+    ["What is your biggest problem?", "Какая у тебя самая большая проблема?"],
+    ["That was the worst meal of the trip.", "Это была худшая еда за всю поездку."],
+    ["Which station is the furthest from here?", "Какая станция дальше всего отсюда?"],
+    ["Where is the nearest pharmacy?", "Где ближайшая аптека?"],
+    ["She's the oldest person in our family.", "Она самая старшая в нашей семье."],
+    ["This is one of the best shops in town.", "Это один из лучших магазинов в городе."],
+    ["It's one of the most interesting books in the library.", "Это одна из самых интересных книг в библиотеке."],
+    ["We live in the second largest city in the country.", "Мы живём во втором по величине городе страны."],
+    ["Which of these buses is the fastest?", "Какой из этих автобусов самый быстрый?"],
+    ["He has the most free time.", "У него больше всего свободного времени."],
+    ["Which class has the fewest students?", "В каком классе меньше всего учеников?"],
+    ["This job takes the least time.", "Эта работа занимает меньше всего времени."],
+    ["Tomorrow will be the busiest day of the month.", "Завтра будет самый загруженный день месяца."],
+    ["Let's take the shortest road to the beach.", "Давай поедем по самой короткой дороге к пляжу."],
+    ["It was the happiest day of my life.", "Это был самый счастливый день моей жизни."],
+    ["She bought the freshest bread in the shop.", "Она купила самый свежий хлеб в магазине."],
+    ["Who is the quietest person in your class?", "Кто самый тихий человек в твоём классе?"],
+    ["The white cup is the lightest of all.", "Белая чашка самая лёгкая из всех."],
+    ["This is the easiest way to get there.", "Это самый простой способ добраться туда."]
+];
+
+const exercises_all = [
+    ...exercises_adjectives_description,
+    ...exercises_adjectives_comparatives,
+    ...exercises_adjectives_qualities,
+    ...exercises_adjectives_superlatives,
 ];
 
 
-let g_practice_simple = null;
-let g_practice_state_subject = null;
-let g_practice_as = null;
-let g_practice_less = null;
-let g_practice_than = null;
-let g_practice_irregular = null;
-let g_practice_forms = null;
+const exercises_adjectives_incorrect = [
+    ["I bought two reds shirts.", "I bought two red shirts.", "Прилагательное не получает окончание множественного числа.", "adjective_number"],
+    ["These bags are heavies.", "These bags are heavy.", "Прилагательное не получает окончание множественного числа.", "adjective_number"],
+    ["We live near three olds houses.", "We live near three old houses.", "Прилагательное не получает окончание множественного числа.", "adjective_number"],
+    ["The children are happies today.", "The children are happy today.", "Прилагательное не получает окончание множественного числа.", "adjective_number"],
+    ["She has some whites shoes.", "She has some white shoes.", "Прилагательное не получает окончание множественного числа.", "adjective_number"],
+    ["I need a towel clean.", "I need a clean towel.", "В обычной именной группе прилагательное стоит перед существительным.", "adjective_position"],
+    ["He bought a phone new yesterday.", "He bought a new phone yesterday.", "В обычной именной группе прилагательное стоит перед существительным.", "adjective_position"],
+    ["She wears a dress long to work.", "She wears a long dress to work.", "В обычной именной группе прилагательное стоит перед существительным.", "adjective_position"],
+    ["We found a room small near the station.", "We found a small room near the station.", "В обычной именной группе прилагательное стоит перед существительным.", "adjective_position"],
+    ["I want cold something to drink.", "I want something cold to drink.", "После something, anything, somewhere и подобных слов прилагательное ставится после них.", "indefinite_position"],
+    ["Let's go quiet somewhere.", "Let's go somewhere quiet.", "После something, anything, somewhere и подобных слов прилагательное ставится после них.", "indefinite_position"],
+    ["Did you see interesting anything?", "Did you see anything interesting?", "После something, anything, somewhere и подобных слов прилагательное ставится после них.", "indefinite_position"],
+    ["We need new someone for the team.", "We need someone new for the team.", "После something, anything, somewhere и подобных слов прилагательное ставится после них.", "indefinite_position"],
+    ["The soup tastes deliciously.", "The soup tastes delicious.", "Здесь глагол связывает подлежащее с его характеристикой, поэтому нужно прилагательное.", "linking_adjective"],
+    ["Your idea sounds wonderfully.", "Your idea sounds wonderful.", "Здесь глагол связывает подлежащее с его характеристикой, поэтому нужно прилагательное.", "linking_adjective"],
+    ["The room became quietly.", "The room became quiet.", "Здесь глагол связывает подлежащее с его характеристикой, поэтому нужно прилагательное.", "linking_adjective"],
+    ["The sky is getting darkly.", "The sky is getting dark.", "Здесь глагол связывает подлежащее с его характеристикой, поэтому нужно прилагательное.", "linking_adjective"],
+    ["The water isn't enough hot.", "The water isn't hot enough.", "Enough ставится после прилагательного.", "enough_order"],
+    ["Is the box enough large?", "Is the box large enough?", "Enough ставится после прилагательного.", "enough_order"],
+    ["My coat is not enough warm.", "My coat is not warm enough.", "Enough ставится после прилагательного.", "enough_order"],
+    ["Are these shoes enough comfortable?", "Are these shoes comfortable enough?", "Enough ставится после прилагательного.", "enough_order"],
+    ["My dog is more bigger than yours.", "My dog is bigger than yours.", "Не соединяем more с формой на -er или неправильной сравнительной формой.", "comparison_double"],
+    ["This room is more warmer.", "This room is warmer.", "Не соединяем more с формой на -er или неправильной сравнительной формой.", "comparison_double"],
+    ["The new test is more easier than the last one.", "The new test is easier than the last one.", "Не соединяем more с формой на -er или неправильной сравнительной формой.", "comparison_double"],
+    ["This film is more better than that one.", "This film is better than that one.", "Не соединяем more с формой на -er или неправильной сравнительной формой.", "comparison_double"],
+    ["The blue bag is more heavier.", "The blue bag is heavier.", "Не соединяем more с формой на -er или неправильной сравнительной формой.", "comparison_double"],
+    ["Today is more colder than yesterday.", "Today is colder than yesterday.", "Не соединяем more с формой на -er или неправильной сравнительной формой.", "comparison_double"],
+    ["This hotel is expensiver than ours.", "This hotel is more expensive than ours.", "С этими длинными прилагательными используем more, а не окончание -er.", "comparison_long"],
+    ["The book is interestinger than the film.", "The book is more interesting than the film.", "С этими длинными прилагательными используем more, а не окончание -er.", "comparison_long"],
+    ["My new chair is comfortabler than the old one.", "My new chair is more comfortable than the old one.", "С этими длинными прилагательными используем more, а не окончание -er.", "comparison_long"],
+    ["The second task is difficulter.", "The second task is more difficult.", "С этими длинными прилагательными используем more, а не окончание -er.", "comparison_long"],
+    ["Your garden is beautifuler than mine.", "Your garden is more beautiful than mine.", "С этими длинными прилагательными используем more, а не окончание -er.", "comparison_long"],
+    ["The food is gooder today.", "The food is better today.", "Good и bad образуют особые формы: better/best и worse/worst.", "irregular_forms"],
+    ["This is the goodest cake in the shop.", "This is the best cake in the shop.", "Good и bad образуют особые формы: better/best и worse/worst.", "irregular_forms"],
+    ["This is the most best seat in the room.", "This is the best seat in the room.", "Good и bad образуют особые формы: better/best и worse/worst.", "irregular_forms"],
+    ["This table is very bigger than mine.", "This table is much bigger than mine.", "Перед сравнительной формой используем much, a lot, a little и т. п., а не very.", "comparative_modifier"],
+    ["The bus is very cheaper today.", "The bus is much cheaper today.", "Перед сравнительной формой используем much, a lot, a little и т. п., а не very.", "comparative_modifier"],
+    ["I feel very better now.", "I feel much better now.", "Перед сравнительной формой используем much, a lot, a little и т. п., а не very.", "comparative_modifier"],
+    ["The new room is very more comfortable.", "The new room is much more comfortable.", "Перед сравнительной формой используем much, a lot, a little и т. п., а не very.", "comparative_modifier"],
+    ["My room is as bigger as yours.", "My room is as big as yours.", "Между as и as используется обычная форма прилагательного.", "as_form"],
+    ["She is as taller as me.", "She is as tall as me.", "Между as и as используется обычная форма прилагательного.", "as_form"],
+    ["The tea is not as hotter as the soup.", "The tea is not as hot as the soup.", "Между as и as используется обычная форма прилагательного.", "as_form"],
+    ["This film is as more interesting as the book.", "This film is as interesting as the book.", "Между as и as используется обычная форма прилагательного.", "as_form"],
+    ["My shoes are as comfortable than yours.", "My shoes are as comfortable as yours.", "Между as и as используется обычная форма прилагательного.", "as_form"],
+    ["The box is as heavy than that one.", "The box is as heavy as that one.", "Между as и as используется обычная форма прилагательного.", "as_form"],
+    ["My bag is the same than yours.", "My bag is the same as yours.", "Используем the same as и similar to.", "same_similar"],
+    ["Her coat is similar as mine.", "Her coat is similar to mine.", "Используем the same as и similar to.", "same_similar"],
+    ["Your answer is the same to mine.", "Your answer is the same as mine.", "Используем the same as и similar to.", "same_similar"],
+    ["This picture is similar than that one.", "This picture is similar to that one.", "Используем the same as и similar to.", "same_similar"],
+    ["This is the most tallest tree in the park.", "This is the tallest tree in the park.", "Не соединяем most с формой на -est или неправильной превосходной формой.", "superlative_double"],
+    ["She is the most youngest child in the family.", "She is the youngest child in the family.", "Не соединяем most с формой на -est или неправильной превосходной формой.", "superlative_double"],
+    ["It was the most funniest story of the evening.", "It was the funniest story of the evening.", "Не соединяем most с формой на -est или неправильной превосходной формой.", "superlative_double"],
+    ["This is the most cheapest phone here.", "This is the cheapest phone here.", "Не соединяем most с формой на -est или неправильной превосходной формой.", "superlative_double"],
+    ["This is the expensivest watch here.", "This is the most expensive watch here.", "С этими длинными прилагательными используем most, а не окончание -est.", "superlative_long"],
+    ["That was the difficultest question.", "That was the most difficult question.", "С этими длинными прилагательными используем most, а не окончание -est.", "superlative_long"],
+    ["It is the interestingest book in the library.", "It is the most interesting book in the library.", "С этими длинными прилагательными используем most, а не окончание -est.", "superlative_long"],
+    ["This is the beautifulest garden in town.", "This is the most beautiful garden in town.", "С этими длинными прилагательными используем most, а не окончание -est.", "superlative_long"],
+    ["This is tallest building in town.", "This is the tallest building in town.", "Перед превосходной формой с существительным здесь нужен the или притяжательное слово, но не оба одновременно.", "superlative_determiner"],
+    ["She is the my best friend.", "She is my best friend.", "Перед превосходной формой с существительным здесь нужен the или притяжательное слово, но не оба одновременно.", "superlative_determiner"],
+    ["That is cheapest hotel near the airport.", "That is the cheapest hotel near the airport.", "Перед превосходной формой с существительным здесь нужен the или притяжательное слово, но не оба одновременно.", "superlative_determiner"],
+    ["This is her the biggest bag.", "This is her biggest bag.", "Перед превосходной формой с существительным здесь нужен the или притяжательное слово, но не оба одновременно.", "superlative_determiner"],
+    ["He bought most expensive phone in the shop.", "He bought the most expensive phone in the shop.", "Перед превосходной формой с существительным здесь нужен the или притяжательное слово, но не оба одновременно.", "superlative_determiner"],
+    ["This is one of the best restaurant in town.", "This is one of the best restaurants in town.", "После one of the + превосходная степень используем существительное во множественном числе.", "one_of_plural"],
+    ["She is one of the youngest student in the class.", "She is one of the youngest students in the class.", "После one of the + превосходная степень используем существительное во множественном числе.", "one_of_plural"],
+    ["It's one of the biggest room in the hotel.", "It's one of the biggest rooms in the hotel.", "После one of the + превосходная степень используем существительное во множественном числе.", "one_of_plural"],
+    ["This is one of the most interesting book here.", "This is one of the most interesting books here.", "После one of the + превосходная степень используем существительное во множественном числе.", "one_of_plural"],
+    ["We need fewer water today.", "We need less water today.", "Fewer используется с исчисляемыми во множественном числе, less — с неисчисляемыми; more не требует окончания -er.", "quantity_comparison"],
+    ["I have fewer time than you.", "I have less time than you.", "Fewer используется с исчисляемыми во множественном числе, less — с неисчисляемыми; more не требует окончания -er.", "quantity_comparison"],
+    ["She has more many books than me.", "She has more books than me.", "Fewer используется с исчисляемыми во множественном числе, less — с неисчисляемыми; more не требует окончания -er.", "quantity_comparison"],
+    ["There is fewer milk in this bottle.", "There is less milk in this bottle.", "Fewer используется с исчисляемыми во множественном числе, less — с неисчисляемыми; more не требует окончания -er.", "quantity_comparison"],
+    ["This car is faster than as mine.", "This car is faster than mine.", "При явном сравнении после сравнительной формы используем than.", "than_form"],
+    ["My room is larger than than yours.", "My room is larger than yours.", "При явном сравнении после сравнительной формы используем than.", "than_form"],
+    ["The red bag is heavier than of the blue one.", "The red bag is heavier than the blue one.", "При явном сравнении после сравнительной формы используем than.", "than_form"],
+    ["The weather is more worse today.", "The weather is worse today.", "Good и bad образуют особые формы: better/best и worse/worst.", "irregular_forms"],
+    ["That was the most worst meal of our trip.", "That was the worst meal of our trip.", "Good и bad образуют особые формы: better/best и worse/worst.", "irregular_forms"],
+    ["My sister very tired today.", "My sister is very tired today.", "Для описания состояния здесь необходим глагол be.", "missing_be"],
+    ["These shoes too small for me.", "These shoes are too small for me.", "Для описания состояния здесь необходим глагол be.", "missing_be"],
+    ["The rooms cold last night.", "The rooms were cold last night.", "Для описания состояния здесь необходим глагол be.", "missing_be"]
+];
+ 
+const adjectives_error_labels = {
+    "adjective_number": "Adjectives: no plural ending",
+    "adjective_position": "Adjective position",
+    "indefinite_position": "Adjectives after indefinite words",
+    "linking_adjective": "Adjectives after linking verbs",
+    "enough_order": "Enough after adjectives",
+    "comparison_double": "Comparative: one formation method",
+    "comparison_long": "Comparatives with more",
+    "irregular_forms": "Irregular comparative and superlative forms",
+    "comparative_modifier": "Comparative modifiers",
+    "than_form": "Comparative + than",
+    "as_form": "As + positive adjective + as",
+    "same_similar": "The same as / similar to",
+    "superlative_double": "Superlative: one formation method",
+    "superlative_long": "Superlatives with most",
+    "superlative_determiner": "Superlative determiners",
+    "one_of_plural": "One of + plural noun",
+    "quantity_comparison": "Comparing quantities",
+    "missing_be": "Adjective predicates: be"
+};
+
 let g_practice_all = null;
-
+let g_practice_adjectives_description = null;
+let g_practice_adjectives_comparatives = null;
+let g_practice_adjectives_qualities = null;
+let g_practice_adjectives_superlatives = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralSimple});
+        {
+              let editor_symbol = new EditorSymbol({callback: checkAnswerAll});
+              
+              g_practice_all = new Practice({
+                  el_listen_and_write: document.getElementById('listen_and_write_all'), 
+                  el_exercise_control: document.getElementById('control_all'), 
+                  exercises_listen_and_write: getRandomMix(exercises_all),
+                  editor_symbol: editor_symbol
+              });
+              g_practice_all.genExercisesListenAndWrite();
+        }
+        {
+              let editor_symbol = new EditorSymbol({callback: checkAnswerDescribing});
+              
+              g_practice_adjectives_description = new Practice({
+                  el_listen_and_write: document.getElementById('listen_and_write_adjectives_description'), 
+                  el_exercise_control: document.getElementById('control_adjectives_description'), 
+                  exercises_listen_and_write: getRandomMix(exercises_adjectives_description, false),
+                  editor_symbol: editor_symbol
+              });
+              g_practice_adjectives_description.genExercisesListenAndWrite();
+        }
+        {
+              let editor_symbol = new EditorSymbol({callback: checkAnswerComparatives});
+              
+              g_practice_adjectives_comparatives = new Practice({
+                  el_listen_and_write: document.getElementById('listen_and_write_adjectives_comparatives'), 
+                  el_exercise_control: document.getElementById('control_adjectives_comparatives'), 
+                  exercises_listen_and_write: getRandomMix(exercises_adjectives_comparatives, false),
+                  editor_symbol: editor_symbol
+              });
+              g_practice_adjectives_comparatives.genExercisesListenAndWrite();
+        }
+        {
+              let editor_symbol = new EditorSymbol({callback: checkAnswerComparingQualities});
+              
+              g_practice_adjectives_qualities = new Practice({
+                  el_listen_and_write: document.getElementById('listen_and_write_adjectives_qualities'), 
+                  el_exercise_control: document.getElementById('control_adjectives_qualities'), 
+                  exercises_listen_and_write: getRandomMix(exercises_adjectives_qualities, false),
+                  editor_symbol: editor_symbol
+              });
+              g_practice_adjectives_qualities.genExercisesListenAndWrite();
+        }
+        {
+              let editor_symbol = new EditorSymbol({callback: checkAnswerSuperlatives});
+              
+              g_practice_adjectives_superlatives = new Practice({
+                  el_listen_and_write: document.getElementById('listen_and_write_adjectives_superlatives'), 
+                  el_exercise_control: document.getElementById('control_adjectives_superlatives'), 
+                  exercises_listen_and_write: getRandomMix(exercises_adjectives_superlatives, false),
+                  editor_symbol: editor_symbol
+              });
+              g_practice_adjectives_superlatives.genExercisesListenAndWrite();
+        }
 
-        g_practice_simple = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_simple'), 
-            el_exercise_control: document.getElementById('control_general_simple'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_simple),
-            editor_symbol: editor_symbol
-        });
-        g_practice_simple.genExercisesListenAndWrite(); 
- }        
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralStateSubject});
 
-        g_practice_state_subject = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_state_subject'), 
-            el_exercise_control: document.getElementById('control_general_state_subject'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_state_subject),
-            editor_symbol: editor_symbol
-        });
-        g_practice_state_subject.genExercisesListenAndWrite(); 
- }        
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAs});
 
-        g_practice_as = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_as'), 
-            el_exercise_control: document.getElementById('control_general_as'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_as),
-            editor_symbol: editor_symbol
-        });
-        g_practice_as.genExercisesListenAndWrite(); 
- }
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralLess});
 
-        g_practice_less = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_less'), 
-            el_exercise_control: document.getElementById('control_general_less'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_less),
-            editor_symbol: editor_symbol
-        });
-        g_practice_less.genExercisesListenAndWrite(); 
- }
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralThan});
 
-        g_practice_than = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_than'), 
-            el_exercise_control: document.getElementById('control_general_than'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_than),
-            editor_symbol: editor_symbol
-        });
-        g_practice_than.genExercisesListenAndWrite();
- }
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralIrregular});
 
-        g_practice_irregular = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_irregular'), 
-            el_exercise_control: document.getElementById('control_general_irregular'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_irregular),
-            editor_symbol: editor_symbol
-        });
-        g_practice_irregular.genExercisesListenAndWrite();
- }
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralForms});
 
-        g_practice_forms = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_forms'), 
-            el_exercise_control: document.getElementById('control_general_forms'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_forms),
-            editor_symbol: editor_symbol
-        });
-        g_practice_forms.genExercisesListenAndWrite();
- }
- {
-        let editor_symbol = new EditorSymbol({callback: checkAnswerGeneralAll});
-        const exercises_easy_listen_and_write_all = exercises_easy_listen_and_write_simple
-          .concat(exercises_easy_listen_and_write_state_subject)
-          .concat(exercises_easy_listen_and_write_as)
-          .concat(exercises_easy_listen_and_write_less)
-          .concat(exercises_easy_listen_and_write_than)
-          .concat(exercises_easy_listen_and_write_irregular)
-          .concat(exercises_easy_listen_and_write_forms);
-        g_practice_all = new Practice({
-            el_listen_and_write: document.getElementById('listen_and_write_all'), 
-            el_exercise_control: document.getElementById('control_general_all'), 
-            exercises_listen_and_write: getRandomMix(exercises_easy_listen_and_write_all),
-            editor_symbol: editor_symbol
-        });
-        g_practice_all.genExercisesListenAndWrite();
- }
- 
+
+
+
+        {
+            g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+                container: document.getElementById('correct_incorrect'),
+                exercises: exercises_adjectives_incorrect,
+                error_labels: adjectives_error_labels
+            });
+        }
+        {
+          const statistics = new PracticeStatistics(
+              document.getElementById('practice_statistics'),
+              [
+                [ "Describing people and things", g_practice_adjectives_description],
+                [ "Comparatives",  g_practice_adjectives_comparatives],
+                [ "Comparing qualities",  g_practice_adjectives_qualities],
+                [ "Superlatives",  g_practice_adjectives_qualities],         
+          
+              ]
+          );
+        } 
     } catch (error) {
         console.error("Error build:", error);
     }
 });
-function checkAnswerGeneralSimple(value){
-    value = g_textNormalize(value);
-    return value==g_practice_simple.getAnswer();
-}
-function checkAnswerGeneralStateSubject(value){
-    value = g_textNormalize(value);
-    return value==g_practice_state_subject.getAnswer();
-}
-function checkAnswerGeneralAs(value){
-    value = g_textNormalize(value);
-    return value==g_practice_as.getAnswer();
-}
-function checkAnswerGeneralLess(value){
-    value = g_textNormalize(value);
-    return value==g_practice_less.getAnswer();
-}
-function checkAnswerGeneralThan(value){
-    value = g_textNormalize(value);
-    return value==g_practice_than.getAnswer();
-}
-function checkAnswerGeneralIrregular(value){
-    value = g_textNormalize(value);
-    return value==g_practice_irregular.getAnswer();
-}
-function checkAnswerGeneralForms(value){
-    value = g_textNormalize(value);
-    return value==g_practice_forms.getAnswer();
-}
-function checkAnswerGeneralAll(value){
+function checkAnswerAll(value){
     value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
+function checkAnswerDescribing(value){
+    value = g_textNormalize(value);
+    return value==g_practice_adjectives_description.getAnswer();
+}
+function checkAnswerComparatives(value){
+    value = g_textNormalize(value);
+    return value==g_practice_adjectives_comparatives.getAnswer();
+}
+function checkAnswerComparingQualities(value){
+    value = g_textNormalize(value);
+    return value==g_practice_adjectives_qualities.getAnswer();
+}
+function checkAnswerSuperlatives(value){
+    value = g_textNormalize(value);
+    return value==g_practice_adjectives_superlatives.getAnswer();
+}
+
+
 </script>   
    
 <style>
