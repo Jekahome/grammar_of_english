@@ -107,3 +107,5 @@
 [Части речи в английском – классификация и употребление](https://yappicorp.com.ua/ru/grammatika-anglijskogo/chasti-rechi-v-anglijskom-klassifikaciya-i-upotreblenie)
 
 [Основные формы глагола в английском языке](https://englishprime.ua/formy-glagola-v-anglijskom-yazyke/)
+
+[test-english.com/basic-word-order-in-english](https://test-english.com/grammar-points/a1/basic-word-order-in-english/)

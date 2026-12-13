@@ -564,7 +564,11 @@
 <h2>Your progress</h2>
 <div id="practice_statistics"></div>
 
+---
 
+[test-english.com/there-is-there-are](https://test-english.com/grammar-points/a1/there-is-there-are/)
+
+[test-english.com/there-it](https://test-english.com/grammar-points/a1/there-it/)
 
 <script>   
 const exercises_there_basic = [

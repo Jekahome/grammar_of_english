@@ -576,6 +576,12 @@ Present Continuous позволяет описывать происходяще�
 <h2>Your progress</h2>
 <div id="practice_statistics"></div> 
 
+---
+
+[test-english.com/present-continuous](https://test-english.com/grammar-points/a1/present-continuous/)
+
+[test-english.com/present-simple-present-continuous](https://test-english.com/grammar-points/a1/present-simple-present-continuous/)
+
 <script>
  
 const exercises_present_continuous_ing_forms = [

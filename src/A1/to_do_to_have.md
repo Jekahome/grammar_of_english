@@ -542,6 +542,10 @@
 <h2>Practice progress</h2>
 <div id="practice_statistics"></div>
 
+---
+
+[test-english.com](https://test-english.com/grammar-points/a1/have-got/)
+
 <script>
  const exercises_do_have_do_main_verb = [
     ["I do my work.", "Я выполняю свою работу."],

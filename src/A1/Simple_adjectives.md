@@ -211,7 +211,14 @@ Fewer обычно используется с исчисляемыми суще
 <h2>Your progress</h2>
 <div id="practice_statistics"></div>
 
-  
+---
+
+[test-english.com/adjectives](https://test-english.com/grammar-points/a1/adjectives/)
+
+[test-english.com/comparative-adjectives](https://test-english.com/grammar-points/a1/comparative-adjectives/)
+
+[test-english.com/superlative-adjectives](https://test-english.com/grammar-points/a1/superlative-adjectives/)
+
 <script>   
 
 const exercises_adjectives_description = [

@@ -469,6 +469,10 @@ Past Simple используется для описания нескольки�
 <h2>Your progress</h2>
 <div id="practice_statistics"></div> 
 
+---
+
+[test-english.com](https://test-english.com/grammar-points/a1/was-were/)
+
 <script>
  
 

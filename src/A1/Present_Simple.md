@@ -566,6 +566,12 @@ Never уже содержит отрицательное значение, по�
 <h2>Your progress</h2>
 <div id="practice_statistics"></div> 
 
+---
+
+[test-english.com/present-simple-forms-of-to-be](https://test-english.com/grammar-points/a1/present-simple-forms-of-to-be/)
+
+[test-english.com/present-simple](https://test-english.com/grammar-points/a1/present-simple/)
+
 <script>
 
   
@@ -1101,6 +1107,7 @@ const exercises_present_simple_incorrect = [
     ["Are she your sister?", "Is she your sister?", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
     ["Is they at work?", "Are they at work?", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
     ["I aren't busy today.", "I'm not busy today.", "Форма be должна соответствовать подлежащему: I am, he/she/it is, you/we/they are. В отрицании с I используется am not.", "incorrect_be_agreement"],
+    ["Is Leo and Sara students?","Are Leo and Sara students?","Два подлежащих, соединённых союзом and, образуют подлежащее во множественном числе, поэтому используется are, а не is.","incorrect_be_agreement"],
 
     // do_with_be
     ["Do you are often tired in the evening?", "Are you often tired in the evening?", "В вопросе с be форма are ставится перед you без do.", "do_with_be"],

@@ -38,86 +38,28 @@
 
 ### Vocabulary (изучаемые глаголы)
 
-**1. wake up — просыпаться**
-
-- *I wake up at six.* — Я просыпаюсь в шесть.
-
-**2. get up — вставать с постели**
-
-- *I get up at seven.* — Я встаю в семь.
-
-**3. sit down — садиться**
-
-- *Sit down next to me.* — Садись рядом со мной.
-
-**4. stand up — вставать**
-
-- *Everyone stood up.* — Все встали.
-
-**5. lie down — ложиться, прилечь**
-
-- *I'm going to lie down.* — Я собираюсь прилечь.
-
-**6. hurry up — торопиться**
-
-- *Hurry up!* — Поторопись!
-
-**7. calm down — успокаиваться**
-
-- *Please calm down.* — Пожалуйста, успокойся.
-
-**8. wash up — мыть посуду (BrE)**
-
-- *We wash up after dinner.* — Мы моем посуду после ужина.
-
-**9. come in — входить**
-
-- *Can I come in?* — Можно войти?
-
-**10. go out — выходить, ходить куда-нибудь**
-
-- *We went out last night.* — Вчера вечером мы выходили из дома.
-
-**11. come back — возвращаться сюда**
-
-- *Come back soon.* — Возвращайся скорее.
-
-**12. go back — возвращаться туда**
-
-- *I'll go back there tomorrow.* — Я вернусь туда завтра.
-
-**13. go away — уходить, уезжать**
-
-- *They went away for the weekend.* — Они уехали на выходные.
-
-**14. come over — приходить в гости**
-
-- *Come over for dinner.* — Приходи на ужин.
-
-**15. take off — взлетать**
-
-- *The plane took off at nine.* — Самолёт взлетел в девять.
-
-**16. grow up — расти, взрослеть**
-
-- *I grew up in a small town.* — Я вырос в маленьком городе.
-
-**17. go on — продолжаться, происходить**
-
-- *The party went on until midnight.* — Вечеринка продолжалась до полуночи.
-- *What is going on?* — Что происходит?
-
-**18. give up — сдаваться**
-
-- *Don't give up!* — Не сдавайся!
-
-**19. look out — берегись, осторожно**
-
-- *Look out! There's a car coming.* — Осторожно! Едет машина.
-
-**20. watch out — берегись, осторожно**
-
-- *Watch out! The floor is wet.* — Осторожно! Пол мокрый.
+| №  | Phrasal verb  | Перевод                      | Пример с переводом                                                                                                |
+| -- | ------------- | ---------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| 1  | **wake up**   | просыпаться                  | *I wake up at six.* — Я просыпаюсь в шесть.                                                                       |
+| 2  | **get up**    | вставать с постели           | *I get up at seven.* — Я встаю в семь.                                                                            |
+| 3  | **sit down**  | садиться                     | *Sit down next to me.* — Садись рядом со мной.                                                                    |
+| 4  | **stand up**  | вставать                     | *Everyone stood up.* — Все встали.                                                                                |
+| 5  | **lie down**  | ложиться, прилечь            | *I'm going to lie down.* — Я собираюсь прилечь.                                                                   |
+| 6  | **hurry up**  | торопиться                   | *Hurry up!* — Поторопись!                                                                                         |
+| 7  | **calm down** | успокаиваться                | *Please calm down.* — Пожалуйста, успокойся.                                                                      |
+| 8  | **wash up**   | мыть посуду (BrE)            | *We wash up after dinner.* — Мы моем посуду после ужина.                                                          |
+| 9  | **come in**   | входить                      | *Can I come in?* — Можно войти?                                                                                   |
+| 10 | **go out**    | выходить, ходить куда-нибудь | *We went out last night.* — Вчера вечером мы выходили из дома.                                                    |
+| 11 | **come back** | возвращаться сюда            | *Come back soon.* — Возвращайся скорее.                                                                           |
+| 12 | **go back**   | возвращаться туда            | *I'll go back there tomorrow.* — Я вернусь туда завтра.                                                           |
+| 13 | **go away**   | уходить, уезжать             | *They went away for the weekend.* — Они уехали на выходные.                                                       |
+| 14 | **come over** | приходить в гости            | *Come over for dinner.* — Приходи на ужин.                                                                        |
+| 15 | **take off**  | взлетать                     | *The plane took off at nine.* — Самолёт взлетел в девять.                                                         |
+| 16 | **grow up**   | расти, взрослеть             | *I grew up in a small town.* — Я вырос в маленьком городе.                                                        |
+| 17 | **go on**     | продолжаться, происходить    | *The party went on until midnight.* — Вечеринка продолжалась до полуночи. <br> *What is going on?* — Что происходит? |
+| 18 | **give up**   | сдаваться                    | *Don't give up!* — Не сдавайся!                                                                                   |
+| 19 | **look out**  | берегись, осторожно          | *Look out! There's a car coming.* — Осторожно! Едет машина.                                                       |
+| 20 | **watch out** | берегись, осторожно          | *Watch out! The floor is wet.* — Осторожно! Пол мокрый.                                                           |
 
 <h2>Exercise: listen and write (Phrasal verbs without an object)</h2>
 <div id="control_phrasal_verbs_intransitive"></div>
@@ -156,127 +98,32 @@
 
 ### Vocabulary (изучаемые глаголы)
 
-**1. put on — надевать**
-
-- *Put on your coat.* — Надень пальто.
-- *Put it on.* — Надень его.
-
-**2. take off — снимать одежду**
-
-- *Take off your shoes.* — Сними обувь.
-- *Take them off.* — Сними её.
-
-**3. try on — примерять**
-
-- *Can I try on this dress?* — Можно примерить это платье?
-- *Can I try it on?* — Можно его примерить?
-
-**4. wake up — будить**
-
-- *Wake up the baby.* — Разбуди малыша.
-- *Wake him up.* — Разбуди его.
-
-**5. clean up — убирать, очищать**
-
-- *Clean up the kitchen.* — Убери кухню.
-- *Clean it up.* — Убери её.
-
-**6. tidy up — приводить в порядок**
-
-- *Tidy up your room.* — Приберись в комнате.
-- *Tidy it up.* — Приберись в ней.
-
-**7. pick up — поднимать, забирать**
-
-- *Pick up your keys.* — Подними ключи.
-- *Pick them up.* — Подними их.
-- *I can pick you up at the station.* — Я могу забрать тебя со станции.
-
-**8. put down — класть, ставить**
-
-- *Put down your phone.* — Положи телефон.
-- *Put it down.* — Положи его.
-
-**9. put away — убирать на место**
-
-- *Put away your toys.* — Убери игрушки.
-- *Put them away.* — Убери их.
-
-**10. take out — вынимать, выносить**
-
-- *Take out the rubbish.* — Вынеси мусор.
-- *Take it out.* — Вынеси его.
-- *She took her phone out of her bag.* — Она достала телефон из сумки.
-
-**11. throw away — выбрасывать**
-
-- *Throw away these boxes.* — Выброси эти коробки.
-- *Throw them away.* — Выброси их.
-
-**12. turn on — включать**
-
-- *Turn on the light.* — Включи свет.
-- *Turn it on.* — Включи его.
-
-**13. turn off — выключать**
-
-- *Turn off the TV.* — Выключи телевизор.
-- *Turn it off.* — Выключи его.
-
-**14. turn up — увеличивать громкость**
-
-- *Turn up the music.* — Сделай музыку громче.
-- *Turn it up.* — Сделай её громче.
-
-**15. turn down — уменьшать громкость**
-
-- *Turn down the radio.* — Сделай радио тише.
-- *Turn it down.* — Сделай его тише.
-
-**16. give back — отдавать обратно**
-
-- *Give back my pen.* — Верни мою ручку.
-- *Give it back.* — Верни её.
-
-**17. bring back — приносить обратно**
-
-- *Bring back the books.* — Принеси книги обратно.
-- *Bring them back.* — Принеси их обратно.
-
-**18. take back — относить обратно, возвращать в магазин**
-
-- *I'll take back this shirt.* — Я верну эту рубашку в магазин.
-- *I'll take it back.* — Я верну её.
-
-**19. fill in / fill out — заполнять форму**
-
-- *Fill in this form.* — Заполни эту форму.
-- *Fill it in. / Fill it out.* — Заполни её.
-
-**20. look up — искать информацию**
-
-- *Look up this word.* — Посмотри это слово в словаре.
-- *Look it up.* — Посмотри его в словаре.
-
-**21. write down — записывать**
-
-- *Write down the address.* — Запиши адрес.
-- *Write it down.* — Запиши его.
-
-**22. call back — перезванивать**
-
-- *I'll call Anna back.* — Я перезвоню Анне.
-- *I'll call her back.* — Я перезвоню ей.
-
-**23. find out — узнавать, выяснять**
-
-- *We need to find out the price.* — Нам нужно узнать цену.
-- *We need to find it out.* — Нам нужно её узнать.
-
-**24. give up — отказываться от привычки**
-
-- *He gave up smoking.* — Он бросил курить.
-- *He gave it up.* — Он бросил это.
+| №  | Phrasal verb           | Перевод               | Пример с переводом                                                                                                                      |
+| -- | ---------------------- | --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| 1  | **put on**             | надевать              | Put on your coat. — Надень пальто. <br> Put it on. — Надень его.                                                                           |
+| 2  | **take off**           | снимать одежду        | Take off your shoes. — Сними обувь. <br> Take them off. — Сними её.                                                                        |
+| 3  | **try on**             | примерять             | Can I try on this dress? — Можно примерить это платье? <br> Can I try it on? — Можно его примерить?                                        |
+| 4  | **wake up**            | будить                | Wake up the baby. — Разбуди малыша. <br> Wake him up. — Разбуди его.                                                                       |
+| 5  | **clean up**           | убирать, очищать      | Clean up the kitchen. — Убери кухню. <br> Clean it up. — Убери её.                                                                         |
+| 6  | **tidy up**            | приводить в порядок   | Tidy up your room. — Приберись в комнате. <br> Tidy it up. — Приберись в ней.                                                              |
+| 7  | **pick up**            | поднимать, забирать   | Pick up your keys. — Подними ключи. <br> Pick them up. — Подними их. <br> I can pick you up at the station. — Я могу забрать тебя со станции. |
+| 8  | **put down**           | класть, ставить       | Put down your phone. — Положи телефон. <br> Put it down. — Положи его.                                                                     |
+| 9  | **put away**           | убирать на место      | Put away your toys. — Убери игрушки. <br> Put them away. — Убери их.                                                                       |
+| 10 | **take out**           | вынимать, выносить    | Take out the rubbish. — Вынеси мусор. <br> Take it out. — Вынеси его. <br> She took her phone out of her bag. — Она достала телефон из сумки. |
+| 11 | **throw away**         | выбрасывать           | Throw away these boxes. — Выброси эти коробки. <br> Throw them away. — Выброси их.                                                         |
+| 12 | **turn on**            | включать              | Turn on the light. — Включи свет. <br> Turn it on. — Включи его.                                                                           |
+| 13 | **turn off**           | выключать             | Turn off the TV. — Выключи телевизор. <br> Turn it off. — Выключи его.                                                                     |
+| 14 | **turn up**            | увеличивать громкость | Turn up the music. — Сделай музыку громче. <br> Turn it up. — Сделай её громче.                                                            |
+| 15 | **turn down**          | уменьшать громкость   | Turn down the radio. — Сделай радио тише. <br> Turn it down. — Сделай его тише.                                                            |
+| 16 | **give back**          | отдавать обратно      | Give back my pen. — Верни мою ручку. <br> Give it back. — Верни её.                                                                        |
+| 17 | **bring back**         | приносить обратно     | Bring back the books. — Принеси книги обратно. <br> Bring them back. — Принеси их обратно.                                                 |
+| 18 | **take back**          | возвращать в магазин  | I'll take back this shirt. — Я верну эту рубашку в магазин. <br> I'll take it back. — Я верну её.                                          |
+| 19 | **fill in <br> fill out** | заполнять форму       | Fill in this form. — Заполни эту форму. <br> Fill it in. <br> Fill it out. — Заполни её.                                                      |
+| 20 | **look up**            | искать информацию     | Look up this word. — Посмотри это слово в словаре. <br> Look it up. — Посмотри его в словаре.                                              |
+| 21 | **write down**         | записывать            | Write down the address. — Запиши адрес. <br> Write it down. — Запиши его.                                                                  |
+| 22 | **call back**          | перезванивать         | I'll call Anna back. — Я перезвоню Анне. <br> I'll call her back. — Я перезвоню ей.                                                        |
+| 23 | **find out**           | узнавать, выяснять    | We need to find out the price. — Нам нужно узнать цену. <br> We need to find it out. — Нам нужно её узнать.                                |
+| 24 | **give up**            | бросать, отказываться | He gave up smoking. — Он бросил курить. <br> He gave it up. — Он бросил это.                                                               |
 
 <h2>Exercise: listen and write (Separable phrasal verbs)</h2>
 <div id="control_phrasal_verbs_separable"></div>
@@ -310,39 +157,15 @@
 
 ### Vocabulary (изучаемые глаголы)
 
-**1. look for — искать**
-
-- *I'm looking for my keys.* — Я ищу ключи.
-- *I'm looking for them.* — Я ищу их.
-
-**2. look after — присматривать, заботиться**
-
-- *She looks after her brother.* — Она присматривает за братом.
-- *She looks after him.* — Она присматривает за ним.
-
-**3. look at — смотреть на**
-
-- *Look at the picture.* — Посмотри на картину.
-- *Look at it.* — Посмотри на неё.
-
-**4. listen to — слушать**
-
-- *Listen to your teacher.* — Послушай учителя.
-- *Listen to him.* — Послушай его.
-
-**5. wait for — ждать**
-
-- *Wait for Anna.* — Подожди Анну.
-- *Wait for her.* — Подожди её.
-
-**6. come from — быть родом из**
-
-- *She comes from Spain.* — Она родом из Испании.
-
-**7. look out for — остерегаться, следить за появлением**
-
-- *Look out for cars.* — Остерегайся машин.
-- *Look out for them.* — Остерегайся их.
+| № | Verb + preposition | Перевод                             | Пример с переводом                                                                                                 |
+| - | ------------------ | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| 1 | **look for**       | искать                              | *I'm looking for my keys.* — Я ищу ключи. <br> *I'm looking for them.* — Я ищу их.                                    |
+| 2 | **look after**     | присматривать, заботиться           | *She looks after her brother.* — Она присматривает за братом. <br> *She looks after him.* — Она присматривает за ним. |
+| 3 | **look at**        | смотреть на                         | *Look at the picture.* — Посмотри на картину. <br> *Look at it.* — Посмотри на неё.                                   |
+| 4 | **listen to**      | слушать                             | *Listen to your teacher.* — Послушай учителя. <br> *Listen to him.* — Послушай его.                                   |
+| 5 | **wait for**       | ждать                               | *Wait for Anna.* — Подожди Анну. <br> *Wait for her.* — Подожди её.                                                   |
+| 6 | **come from**      | быть родом из                       | *She comes from Spain.* — Она родом из Испании.                                                                    |
+| 7 | **look out for**   | остерегаться, следить за появлением | *Look out for cars.* — Остерегайся машин. <br> *Look out for them.* — Остерегайся их.                                 |
 
 <h2>Exercise: listen and write (Inseparable verbs)</h2>
 <div id="control_phrasal_verbs_inseparable"></div>

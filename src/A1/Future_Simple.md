@@ -547,6 +547,12 @@ Requests:
 <h2>Your progress</h2>
 <div id="practice_statistics"></div> 
 
+---
+
+[test-english.com/will-and-shall](https://test-english.com/grammar-points/a1/will-and-shall/)
+
+[test-english.com/be-going-to-plans-predictions](https://test-english.com/grammar-points/a1/be-going-to-plans-predictions/)
+
 <script>
 
 const exercises_future_simple_affirmative = [
