@@ -138,6 +138,12 @@ That young man is wearing brown trousers.
 
 Рисовать в тетради "круг слова", любое слово по уровню, и составлять про него историю (и поискать историю самого слова, почему оно так странно произносится), пример его использования. С какими словами оно чаще всего употребляется и в каком контексте. Начать с глаголов ```to be, have, want, do, go, get, take, make, come, let me``` и модальных глаголов ```can, could, may, might, must, have to```..., а после этих основных связывающих слов, у вас будут слова из адаптивных книг которые часто встречаются и вам трудно их запомнить. Но это должна быть не просто очередная запись, эта запись про **важное** для вас слово, оно теперь часть Вас и вы его любите и пишите про него с любовью и уважением, тогда оно вам запомнится.
 
+```
+I read this in my English class. It has words and pictures. It is a _____. (book)
+I draw with this. It is not a pen. It is a _____. (pencil)
+I take photos with this. It is a _____. (camera)
+```
+
 ### *#5 Picture*
 
 Любая картинка, описывается что на ней: какие предметы, какое действие происходит, ваше мнение по поводу картинки ...
@@ -238,7 +244,9 @@ That young man is wearing brown trousers.
 * **Graded readers** (градуированные книги для чтения) — это книги (оригинальные истории или пересказы классики), написанные или переработанные **под строго заданный уровень** (например, A1, A2, B1 или по количеству слов — 300, 600, 1200 *headwords*). например серии от Penguin Readers, Oxford Bookworms Library и Cambridge English Readers
 
 Аудио/видео которые могут стать для вас Comprehensible Input: 
+* [A0 Listening Tests](https://test-english.com/listening/a0/), и [A1 Listening Tests](https://test-english.com/listening/a1/)
 * просмотр видео [youtube English A1](https://www.youtube.com/results?search_query=English), 
+* [Easy Beginner English Course Lesson 1 | Comprehensible Input](https://www.youtube.com/watch?v=LPjus2Abau0)
 * [English Conversation](https://www.youtube.com/playlist?list=PLzVm1SmjPKc_OnC56MbILOmdXvGV_3kE9)
 * [www.elipublishing.com](https://www.elipublishing.com/catalog?s=eyJzdGFydCI6MCwic3RvcCI6MTgsImF0dHIiOiI0NyJ9)
 * [Slow English](https://www.youtube.com/watch?v=xEf8OYRJtws&list=PLTI5VrQW0CazhyD9Kyj7Srs-S1iT0WIul), 
@@ -725,7 +733,7 @@ Future in the Past
   * исследование мира...
 * [ ] Грамматика, раз ее не надо зубрить/заучивать, но надо понимать, то вместо подстановки верных слов в предложениях, **нужно выбирать из списка причин, то или иное грамматическое правило**, т.е. почему это предложение именно так используется? Какое правило ему соответсвует?
 
-* [ ] Учесть в обучении тесты английского https://www.examenglish.com/, https://test-english.com/ 
+* [ ] Учесть в обучении тесты английского https://test-english.com/exams/a2-key/, https://test-english.com/exams/b1-preliminary/, https://www.examenglish.com/, https://test-english.com/ 
 
 ---
 

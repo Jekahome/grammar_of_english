@@ -219,6 +219,8 @@ Fewer обычно используется с исчисляемыми суще
 
 [test-english.com/superlative-adjectives](https://test-english.com/grammar-points/a1/superlative-adjectives/)
 
+[Adverbs of manner (slowly) or adjectives (slow)?](https://test-english.com/grammar-points/a1/adverbs-manner/)
+
 <script>   
 
 const exercises_adjectives_description = [

@@ -582,6 +582,8 @@ Present Continuous позволяет описывать происходяще�
 
 [test-english.com/present-simple-present-continuous](https://test-english.com/grammar-points/a1/present-simple-present-continuous/)
 
+[Verbs + to + infinitive and verbs + -ing](https://test-english.com/grammar-points/a1/verbs-infinitive-verbs-ing/)
+
 <script>
  
 const exercises_present_continuous_ing_forms = [

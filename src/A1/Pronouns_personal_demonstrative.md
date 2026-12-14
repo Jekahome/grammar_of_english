@@ -559,6 +559,9 @@ Examples:
 </details>
 <br>
 
+[The difference between 'this' and 'it'](https://test-english.com/grammar-points/a1/the-difference-between-this-and-it/)
+ 
+
 ---
 
 # Указательные предложения: This is ..., These are ..., That is ..., Those are ...
@@ -617,7 +620,11 @@ Connected speech: Распознать в речи сочетание слов:
 
 ---
 
-[test-english.com](https://test-english.com/grammar-points/a1/this-that-these-those/)
+[test-english.com/grammar-points/a0](https://test-english.com/grammar-points/a0/)
+
+[test-english.com/Verb to be: He is, she is, it is](https://test-english.com/grammar-points/a0/verb-to-be-he-is-she-is-it-is/)
+
+[test-english.com/this-that-these-those](https://test-english.com/grammar-points/a1/this-that-these-those/)
 
 <script>
 
