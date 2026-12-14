@@ -203,7 +203,7 @@ Fewer обычно используется с исчисляемыми суще
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
-<h2>Exercise: correct and incorrect sentences</h2>
+<h2>Exercise: Correct vs. Incorrect</h2>
 <div id="correct_incorrect"></div>
 
 ---

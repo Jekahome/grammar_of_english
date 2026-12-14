@@ -316,7 +316,7 @@ Wh-questions часто имеют нисходящую интонацию, но
 <div id="control_statement_to_question"></div>
 <div id="listen_and_write_statement_to_question"></div>
 
-<h2>Exercise: correct and incorrect sentences</h2>
+<h2>Exercise: Correct vs. Incorrect</h2>
 <div id="correct_incorrect"></div>
 
 ---
