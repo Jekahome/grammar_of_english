@@ -181,11 +181,11 @@ I take photos with this. It is a _____. (camera)
   * [english-e-reader.net](https://english-e-reader.net/level/starter)
   * [Книги на английском языке с параллельным переводом](https://2books.su/)
 * Видео фильмы, сериалы, мультики, видео на Youtube
-  * [Youtube](https://www.youtube.com/playlist?list=PLRGfOKGDVbwK9fpGUt6RvRnq7GPlt97Jb)
-  * [Youtube](https://www.youtube.com/playlist?list=PLRGfOKGDVbwI70HtdXTABaPqghBaQMOBA)
-  * [Youtube](https://www.youtube.com/playlist?list=PLW8vWfE1ixfdffOuwgtpSCllUFMvKas_d)
-  * [Youtube](https://www.youtube.com/playlist?list=PLdVPxg2JI1Q0MoVCkMFPNxA6_ooIXLNA4)
-  * [Youtube](https://www.youtube.com/@Angloteka_app/playlists)
+  * [Audiobooks - Starter](https://www.youtube.com/playlist?list=PLRGfOKGDVbwK9fpGUt6RvRnq7GPlt97Jb)
+  * [Audiobooks - Elementary](https://www.youtube.com/playlist?list=PLRGfOKGDVbwI70HtdXTABaPqghBaQMOBA)
+  * [English Listening](https://www.youtube.com/playlist?list=PLW8vWfE1ixfdffOuwgtpSCllUFMvKas_d)
+  * [English story level 1 | Salut English](https://www.youtube.com/playlist?list=PLdVPxg2JI1Q0MoVCkMFPNxA6_ooIXLNA4)
+  * [Angloteka](https://www.youtube.com/@Angloteka_app/playlists)
   * [readingcorner](https://readingcorner.uk/ru/library)
  
  
@@ -253,6 +253,7 @@ I take photos with this. It is a _____. (camera)
 * [Easy English](https://www.youtube.com/watch?v=ri2uKTpw4lQ&list=PL5uXqO84WYGuBKdwWMjxYGmF4am771fxS), 
 * [A1 English](https://www.youtube.com/watch?v=hBVequEEoAQ&list=PLv4XgHS4V3TJsIpVSOwhfJ3uexzSCf7QA), 
 * [A1 English Listening Practice](https://www.youtube.com/playlist?list=PLhNRdHEdUQewzYZ0X6gt3x9_CVen_HldI), 
+* [PodEnglish](https://youtube.com/playlist?list=PLc0_DKGuWp_2GK_ZyY81hiV_vdMaUmezE&si=RL8di_KFCp_iVoir)
 * English Comprehensible Input, 
 * сериалов по типу: Friends, [Extra English](https://www.youtube.com/playlist?list=PLdYSWqTrWP2jyqWIdjsATbrb11uN_BMrF), 
 * мультики A1-A2: Finding Nemo, Winnie The Pooh, Up!, Anastasia, Soul, Zootopia, 
@@ -263,6 +264,13 @@ I take photos with this. It is a _____. (camera)
   * [www.daysinlevels.com](https://www.daysinlevels.com/)
 * слушать подкасты [www.leonardoenglish.com](https://www.leonardoenglish.com/free-transcripts) с расшифровкой
 * Shadowing [www.leonardoenglish.com](https://www.leonardoenglish.com/blog/what-is-shadowing) и записывать свою речь
+
+**Сериалы A1**
+* [Extra](https://youtube.com/playlist?list=PLJZxh1ZCIq9KUlr96AUBa4xKgT9MJ-O1_&si=Cdly6x3yD6hgfWcz) 
+* [Living English](https://www.youtube.com/watch?v=j0dt2KDqX60&list=PLqmHbm3J8Fw1JYCdFQpgrEr8adJ3q-JWv)
+* [Jack Stark private detective](https://www.youtube.com/watch?v=iz4C_qnvTgs&list=PL1CCDDA0A5530A1DB&index=1)
+* [Sabrina the Teenage Witch](https://www.youtube.com/@sabrinatheteenagewitch/playlists)
+* [English File Audio](https://youtube.com/playlist?list=PLsFJfFHXs3Gk_WHOVIIz8D5oTf2zMNXjy&si=Lu-8v7r9BGNHedFO)
 
 
 **Найти спикера с понятным произношением:**
