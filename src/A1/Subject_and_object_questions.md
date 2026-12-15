@@ -136,6 +136,10 @@ Will и другие модальные глаголы остаются посл
 | Anna is looking for her keys. | What is Anna looking for? | Что ищет Анна? |
 | Ben spoke about his trip. | What did Ben speak about? | О чём говорил Бен? |
 
+<h2>Exercise: listen and write (Subject and Object questions)</h2>
+<div id="control_core"></div>
+<div id="listen_and_write_core"></div>
+
 ## 4. Subject questions vs Object questions
 
 Сравниваем вопросы с одинаковыми словами, но разной грамматической ролью. Обрати внимание на положение подлежащего и форму глагола.
@@ -184,6 +188,10 @@ Which buses go to the station? — Какие автобусы идут до в�
 
 Вопрос Whose bag is this? спрашивает о принадлежности, а не о том, кто выполняет действие. Не следует автоматически относить все вопросы с whose к Subject questions.
 
+<h2>Exercise: listen and write (Which, Whose, Be and Have)</h2>
+<div id="control_which_whose_be_have"></div>
+<div id="listen_and_write_which_whose_be_have"></div>
+
 ## 5. Negative subject and object questions
 
 В отрицательных вопросах к подлежащему с обычным глаголом в Present Simple и Past Simple используются don't / doesn't / didn't. Они нужны для образования отрицания, а не для перестановки подлежащего.
@@ -206,6 +214,10 @@ Which buses go to the station? — Какие автобусы идут до в�
 | Who didn't call Tom? | Who didn't Tom call? |
 | Who isn't helping Ben? | Who isn't Ben helping? |
 | Who can't help Emma? | Who can't Emma help? |
+
+<h2>Exercise: listen and write (Prepositions and negative questions)</h2>
+<div id="control_prepositions_negative"></div>
+<div id="listen_and_write_prepositions_negative"></div>
 
 ## 6. Natural answers
 
@@ -230,6 +242,10 @@ Me как самостоятельный разговорный ответ до�
 | Who did you call? | Anna. | I called Anna. |
 | What does she drink? | Tea. | She drinks tea. |
 | What are they making? | Dinner. | They're making dinner. |
+
+<h2>Exercise: listen and write (Everyday questions and natural answers)</h2>
+<div id="control_dialogues"></div>
+<div id="listen_and_write_dialogues"></div>
 
 ## 7. Who vs Whom
 
@@ -267,6 +283,10 @@ Me как самостоятельный разговорный ответ до�
 
 Это демонстрация преобразования. В самостоятельной практике будем отдельно указывать часть исходного предложения, к которой нужно задать вопрос.
 
+<h2>Exercise: listen and write (Subject and Object questions — mixed practice)</h2>
+<div id="control_mixed"></div>
+<div id="listen_and_write_mixed"></div>
+
 ## 9. Common mistakes
 
 | Incorrect | Correct |
@@ -303,6 +323,9 @@ Me как самостоятельный разговорный ответ до�
 ---
 
 
+<h2>Exercise: listen and write (Subject and Object questions — mixed review)</h2>
+<div id="control_review"></div>
+<div id="listen_and_write_review"></div>
 
 <h2>Exercise: listen and write (Subject and Object questions)</h2>
 <div id="control_all"></div>
@@ -327,6 +350,11 @@ Me как самостоятельный разговорный ответ до�
 
 <h2>Exercise: Correct vs. Incorrect</h2>
 <div id="correct_incorrect"></div>
+
+---
+
+<h2>Your progress</h2>
+<div id="practice_statistics"></div>
 
 <script>   
 
@@ -539,6 +567,12 @@ const questions_subject_object_error_labels = {
 };
  
 let g_practice_all = null;
+let g_practice_core = null;
+let g_practice_which_whose_be_have = null;
+let g_practice_prepositions_negative = null;
+let g_practice_dialogues = null;
+let g_practice_mixed = null;
+let g_practice_review = null;
 let g_practice_statement_to_question = null; 
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -556,6 +590,72 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_all.genExercisesListenAndWrite();    
         } 
         {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerCore});
+
+            g_practice_core = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_core'),
+                el_exercise_control: document.getElementById('control_core'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_subject_object_core, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_core.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerWhichWhoseBeHave});
+
+            g_practice_which_whose_be_have = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_which_whose_be_have'),
+                el_exercise_control: document.getElementById('control_which_whose_be_have'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_subject_object_which_whose_be_have, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_which_whose_be_have.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerPrepositionsNegative});
+
+            g_practice_prepositions_negative = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_prepositions_negative'),
+                el_exercise_control: document.getElementById('control_prepositions_negative'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_subject_object_prepositions_negative, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_prepositions_negative.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDialogues});
+
+            g_practice_dialogues = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_dialogues'),
+                el_exercise_control: document.getElementById('control_dialogues'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_subject_object_dialogues, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_dialogues.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerMixed});
+
+            g_practice_mixed = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_mixed'),
+                el_exercise_control: document.getElementById('control_mixed'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_subject_object_mixed, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_mixed.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerReview});
+
+            g_practice_review = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_review'),
+                el_exercise_control: document.getElementById('control_review'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_subject_object_review, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_review.genExercisesListenAndWrite();
+        } 
+        {
             let editor_symbol = new EditorSymbol({callback: checkAnswerStatementToQuestion});
 
             g_practice_statement_to_question = new PracticeStatementToQuestion({
@@ -566,13 +666,32 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_statement_to_question.genExercisesListenAndWrite();    
         }  
+ 
 
 
+
+
+
+        {
+            const statistics = new PracticeStatistics(
+                document.getElementById('practice_statistics'),
+                [
+                    ["Subject and Object questions", g_practice_core],
+                    ["Which, Whose, Be and Have", g_practice_which_whose_be_have],
+                    ["Prepositions and negative questions", g_practice_prepositions_negative],
+                    ["Everyday questions and natural answers", g_practice_dialogues],
+                    ["Subject and Object questions — mixed practice", g_practice_mixed],
+                    ["Subject and Object questions — mixed review", g_practice_review],
+                ]
+            );
+        }
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_questions_subject_object_incorrect,
-                error_labels: questions_subject_object_error_labels
+                error_labels: questions_subject_object_error_labels,
+                practice_id: "a1_subject_and_object_questions",
+                practice_title: "Subject and Object questions"
             });
         }    
     } catch (error) {
@@ -583,6 +702,30 @@ document.addEventListener('DOMContentLoaded', async () => {
 function checkAnswerAll(value){
     value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
+}
+function checkAnswerCore(value){
+    value = g_textNormalize(value);
+    return value==g_practice_core.getAnswer();
+}
+function checkAnswerWhichWhoseBeHave(value){
+    value = g_textNormalize(value);
+    return value==g_practice_which_whose_be_have.getAnswer();
+}
+function checkAnswerPrepositionsNegative(value){
+    value = g_textNormalize(value);
+    return value==g_practice_prepositions_negative.getAnswer();
+}
+function checkAnswerDialogues(value){
+    value = g_textNormalize(value);
+    return value==g_practice_dialogues.getAnswer();
+}
+function checkAnswerMixed(value){
+    value = g_textNormalize(value);
+    return value==g_practice_mixed.getAnswer();
+}
+function checkAnswerReview(value){
+    value = g_textNormalize(value);
+    return value==g_practice_review.getAnswer();
 }
 function checkAnswerStatementToQuestion(value){
     value = g_textNormalize(value);

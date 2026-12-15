@@ -255,7 +255,6 @@ I take photos with this. It is a _____. (camera)
 * [A1 English Listening Practice](https://www.youtube.com/playlist?list=PLhNRdHEdUQewzYZ0X6gt3x9_CVen_HldI), 
 * [PodEnglish](https://youtube.com/playlist?list=PLc0_DKGuWp_2GK_ZyY81hiV_vdMaUmezE&si=RL8di_KFCp_iVoir)
 * English Comprehensible Input, 
-* сериалов по типу: Friends, [Extra English](https://www.youtube.com/playlist?list=PLdYSWqTrWP2jyqWIdjsATbrb11uN_BMrF), 
 * мультики A1-A2: Finding Nemo, Winnie The Pooh, Up!, Anastasia, Soul, Zootopia, 
 * [Educational video lessons for toddlers](https://www.youtube.com/results?search_query=Educational+video+lessons+for+toddlers), 
 * простые фильмы: 100 days of Summer. 
@@ -264,9 +263,13 @@ I take photos with this. It is a _____. (camera)
   * [www.daysinlevels.com](https://www.daysinlevels.com/)
 * слушать подкасты [www.leonardoenglish.com](https://www.leonardoenglish.com/free-transcripts) с расшифровкой
 * Shadowing [www.leonardoenglish.com](https://www.leonardoenglish.com/blog/what-is-shadowing) и записывать свою речь
+* [Daily English Conversation. Speaking For Beginners](https://www.youtube.com/playlist?list=PLTyvAtj9OYb2KKitQVFIZ88QBAklElaZr)
+* [Daily English Conversation. English Listening Level 1](https://www.youtube.com/playlist?list=PLTyvAtj9OYb06uksMwjwzTk3P-fp6vPtE)
+* [Learn English with Jessica](https://www.youtube.com/@LearnEnglishwithJessica/playlists)
+* [TFY English](https://www.youtube.com/@Tfyenglish), [www.langly.net](https://www.langly.net/english/browse/beginner)
 
 **Сериалы A1**
-* [Extra](https://youtube.com/playlist?list=PLJZxh1ZCIq9KUlr96AUBa4xKgT9MJ-O1_&si=Cdly6x3yD6hgfWcz) 
+* [Extra](https://youtube.com/playlist?list=PLJZxh1ZCIq9KUlr96AUBa4xKgT9MJ-O1_&si=Cdly6x3yD6hgfWcz), [Extra](https://www.youtube.com/playlist?list=PLdYSWqTrWP2jyqWIdjsATbrb11uN_BMrF)
 * [Living English](https://www.youtube.com/watch?v=j0dt2KDqX60&list=PLqmHbm3J8Fw1JYCdFQpgrEr8adJ3q-JWv)
 * [Jack Stark private detective](https://www.youtube.com/watch?v=iz4C_qnvTgs&list=PL1CCDDA0A5530A1DB&index=1)
 * [Sabrina the Teenage Witch](https://www.youtube.com/@sabrinatheteenagewitch/playlists)

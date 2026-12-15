@@ -969,7 +969,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_there_incorrect,
-                error_labels: there_error_labels
+                error_labels: there_error_labels,
+                practice_id: "a1_there_is_there_are",
+                practice_title: "There is / There are"
             });
         }
         {

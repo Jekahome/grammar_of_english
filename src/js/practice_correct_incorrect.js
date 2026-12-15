@@ -19,9 +19,18 @@ class PracticeCorrectIncorrect {
     #check;
     #list;
     #checked = false;
+    #practice_id;
+    #practice_title;
+    #storageWarning = false;
 
-    constructor({container, exercises = [], error_labels = {}}) {
+    constructor({container, exercises = [], error_labels = {}, practice_id = null, practice_title = null}) {
         if (!container) throw new Error('PracticeCorrectIncorrect: container is required');
+        if (practice_id !== null && (typeof practice_id !== 'string' || !practice_id.trim() ||
+            typeof practice_title !== 'string' || !practice_title.trim())) {
+            throw new Error('PracticeCorrectIncorrect: practice_id and practice_title are required for storage');
+        }
+        this.#practice_id = practice_id;
+        this.#practice_title = practice_title;
         this.#container = container;
         this.#error_labels = {...error_labels};
         for (const [incorrect, correct, explanation, type] of exercises) {
@@ -146,15 +155,20 @@ class PracticeCorrectIncorrect {
     }
 
     buildRow(item) {
+        const icons = {
+            listen: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14v-3a9 9 0 0 1 18 0v3M3 13h3v7H3zM18 13h3v7h-3z"/></svg>',
+            mic: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/></svg>',
+            help: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 9a3 3 0 1 1 4 3c-1 .5-1 1-1 2M12 17h.01"/></svg>'
+        };
         const el = document.createElement('div');
         el.className = 'pci-item';
         el.innerHTML = `<div class="pci-line">
             <input type="checkbox" class="pci-select" aria-label="Sentence is correct">
-            <button type="button" class="pci-listen" title="Listen" aria-label="Listen">${g_icons.listen}</button>
+            <button type="button" class="pci-listen" title="Listen" aria-label="Listen">${icons.listen}</button>
             <textarea class="pci-sentence" rows="2" readonly aria-label="Original sentence"></textarea>
-            <button type="button" class="pci-mic" title="Say" aria-label="Say">${g_icons.mic}</button>
+            <button type="button" class="pci-mic" title="Say" aria-label="Say">${icons.mic}</button>
             <textarea class="pci-answer" rows="2" placeholder="Your answer (optional)" aria-label="Your answer"></textarea>
-            <button type="button" class="pci-help" title="Help" aria-label="Help">${g_icons.help}</button>
+            <button type="button" class="pci-help" title="Help" aria-label="Help">${icons.help}</button>
         </div><div class="pci-message" aria-live="polite"></div>`;
         const q = selector => el.querySelector(selector);
         const row = {item, el, token: `${this.#round}:${item.id}`, checkbox: q('.pci-select'), sentence: q('.pci-sentence'), answer: q('.pci-answer'), mic: q('.pci-mic'), message: q('.pci-message'), help: q('.pci-help'), helped: false};
@@ -168,7 +182,11 @@ class PracticeCorrectIncorrect {
         row.help.addEventListener('click', () => {
             if (!this.#checked && !row.helped) {
                 row.helped = true;
-                if (!this.#completed.has(item.id)) this.#errors.get(item.type).help++;
+                if (!this.#completed.has(item.id)) {
+                    this.#errors.get(item.type).help++;
+                    this.saveErrorStatistics([{type: item.type, attempts: 0, mistakes: 0,
+                        detectionMistakes: 0, correctionMistakes: 0, help: 1}]);
+                }
             }
             this.showMessage(row, 'Help', item.correct, item.explanation || 'Исходное предложение грамматически правильное.');
         });
@@ -227,6 +245,7 @@ class PracticeCorrectIncorrect {
         if (this.#checked) return;
         this.stopMicrophone();
         this.#checked = true;
+        const changes = [];
         for (const row of this.#rows) {
             const item = row.item;
             const selectedCorrectly = row.checkbox.checked === item.valid;
@@ -240,6 +259,9 @@ class PracticeCorrectIncorrect {
                 if (!success) stats.mistakes++;
                 if (!selectedCorrectly) stats.detectionMistakes++;
                 if (!correctionCorrect) stats.correctionMistakes++;
+                changes.push({type: item.type, attempts: 1, mistakes: Number(!success),
+                    detectionMistakes: Number(!selectedCorrectly),
+                    correctionMistakes: Number(!correctionCorrect), help: 0});
             }
             if (pending && success && !row.helped) this.#completed.add(item.id);
             let status = success ? 'Correct!' : !selectedCorrectly ? 'Incorrect selection.' : 'Incorrect answer.';
@@ -252,9 +274,28 @@ class PracticeCorrectIncorrect {
             row.answer.readOnly = true;
             row.mic.disabled = true;
         }
+        this.saveErrorStatistics(changes);
         this.#check.disabled = true;
         this.#next.disabled = this.isCompleted();
         this.updateProgress();
+    }
+
+    saveErrorStatistics(changes) {
+        if (this.#practice_id === null || !changes.length) return;
+        try {
+            GrammarStatisticsStorage.update(this.#practice_id, this.#practice_title,
+                changes.map(row => ({...row, label: Object.hasOwn(this.#error_labels, row.type)
+                    ? this.#error_labels[row.type] : row.type})));
+        } catch (error) {
+            console.error('Cannot save grammar statistics:', error);
+            if (!this.#storageWarning) {
+                this.#storageWarning = true;
+                const warning = document.createElement('p');
+                warning.setAttribute('role', 'alert');
+                warning.textContent = 'Grammar statistics could not be saved. You can continue the practice.';
+                this.#container.append(warning);
+            }
+        }
     }
 
     getStatistics() {
@@ -299,7 +340,7 @@ class PracticeCorrectIncorrect {
         const table = make('table', 'pci-stats-table');
         const thead = table.createTHead();
         const header = thead.insertRow();
-        for (const title of ['Error type', 'Attempts', 'Selection errors', 'Correction errors', 'Help', 'Accuracy']) {
+        for (const title of ['Error type', 'Attempts', 'Mistakes', 'Accuracy']) {
             const cell = make('th', '', title);
             cell.scope = 'col';
             header.append(cell);
@@ -307,7 +348,7 @@ class PracticeCorrectIncorrect {
         const tbody = table.createTBody();
         for (const s of stats) {
             const tr = tbody.insertRow();
-            for (const value of [formatType(s.type), s.attempts, s.detectionMistakes, s.correctionMistakes, s.help]) {
+            for (const value of [formatType(s.type), s.attempts, s.mistakes]) {
                 tr.append(make('td', '', value));
             }
             tr.append(make('td', `pci-accuracy-value pci-level-${level(s.percent)}`,

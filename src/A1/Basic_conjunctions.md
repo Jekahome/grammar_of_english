@@ -478,7 +478,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_conjunctions_incorrect,
-                error_labels: conjunctions_error_labels
+                error_labels: conjunctions_error_labels,
+                practice_id: "a1_basic_conjunctions",
+                practice_title: "Basic Conjunctions and Linking Words"
             });
         }
         {

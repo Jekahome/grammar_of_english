@@ -1352,7 +1352,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_present_simple_incorrect,
-                error_labels: present_simple_error_labels
+                error_labels: present_simple_error_labels,
+                practice_id: "a1_present_simple",
+                practice_title: "Present Simple"
             });
         }
         {

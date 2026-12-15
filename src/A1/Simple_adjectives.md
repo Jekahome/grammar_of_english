@@ -571,7 +571,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_adjectives_incorrect,
-                error_labels: adjectives_error_labels
+                error_labels: adjectives_error_labels,
+                practice_id: "a1_adjectives_and_degrees_of_comparison",
+                practice_title: "Adjectives and Degrees of Comparison"
             });
         }
         {

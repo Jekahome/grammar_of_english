@@ -153,6 +153,10 @@ When запрашивает время в широком смысле. What time
 
 Расширенные конструкции how much, how many, how often, how long и другие изучим на четвёртой странице.
 
+<h2>Exercise: listen and write (Where, When, Why and How)</h2>
+<div id="control_where_when_why_how"></div>
+<div id="listen_and_write_where_when_why_how"></div>
+
 ## 5. What, Who, Which and Whose
 
 ### What — things, actions and information
@@ -210,6 +214,10 @@ What обычно используется, когда выбор открыт; 
 
 Whose можно употребить перед существительным или самостоятельно. Не путай whose (чей) и who's (who is / who has).
 
+<h2>Exercise: listen and write (What, Who, Which and Whose)</h2>
+<div id="control_what_who_which_whose"></div>
+<div id="listen_and_write_what_who_which_whose"></div>
+
 ## 6. Questions ending with a preposition
 
 В обычной разговорной речи предлог часто остаётся в конце вопроса. Он связан с глаголом или выражением и нужен для смысла.
@@ -229,6 +237,10 @@ Whose можно употребить перед существительным 
 
 Не добавляй предлог только потому, что он есть в русском переводе: Who did you call? (Кому ты позвонил?) — call не требует to перед человеком в этой конструкции.
 
+<h2>Exercise: listen and write (Questions ending with a preposition)</h2>
+<div id="control_prepositions"></div>
+<div id="listen_and_write_prepositions"></div>
+
 ## 7. Negative Wh-questions
 
 На A1 наиболее полезны отрицательные вопросы с why и отдельные частотные модели с what и who.
@@ -247,6 +259,10 @@ Why don't we go for a walk? может выражать предложение (
 
 Не нужно механически строить отрицательный вариант каждого вопроса: нейтральное How do you get to work? гораздо полезнее редких контекстных вопросов вроде How don't you get to work?
 
+<h2>Exercise: listen and write (Negative Wh-questions)</h2>
+<div id="control_negative"></div>
+<div id="listen_and_write_negative"></div>
+
 ## 8. Natural answers
 
 В разговоре часто достаточно назвать нужную информацию, не повторяя весь вопрос. Полные ответы тоже правильны и полезны при изучении грамматики.
@@ -260,6 +276,10 @@ Why don't we go for a walk? может выражать предложение (
 | Who did you meet? | My cousin. | I met my cousin. |
 | Whose is this? | Mine. | It's mine. |
 | Why are you late? | Because I missed the bus. | I'm late because I missed the bus. |
+
+<h2>Exercise: listen and write (Everyday questions and natural answers)</h2>
+<div id="control_dialogues"></div>
+<div id="listen_and_write_dialogues"></div>
 
 ## 9. Common mistakes
 
@@ -295,9 +315,9 @@ Wh-questions часто имеют нисходящую интонацию, но
 Для вопросов не к подлежащему основной принцип: вопросительное слово + структура общего вопроса. Убираем запрашиваемую информацию и сохраняем нужные предлоги. На следующей странице научимся различать вопросы к подлежащему и дополнению.
 
 
-<h2>Exercise: listen and write (Wh-questions)</h2>
-<div id="control_all"></div>
-<div id="listen_and_write_all"></div>
+<h2>Exercise: listen and write (Wh-questions — mixed review)</h2>
+<div id="control_review"></div>
+<div id="listen_and_write_review"></div>
 
 <h2>Exercise: statement to question</h2>
 
@@ -318,6 +338,11 @@ Wh-questions часто имеют нисходящую интонацию, но
 
 <h2>Exercise: Correct vs. Incorrect</h2>
 <div id="correct_incorrect"></div>
+
+---
+
+<h2>Your progress</h2>
+<div id="practice_statistics"></div>
 
 ---
 
@@ -540,23 +565,20 @@ const questions_wh_error_labels = {
     "have_got": "Have got questions"
 };
 
-let g_practice_all = null;
+ 
+let g_practice_where_when_why_how = null;
+let g_practice_what_who_which_whose = null;
+let g_practice_prepositions = null;
+let g_practice_negative = null;
+let g_practice_dialogues = null;
+let g_practice_review = null;
 let g_practice_statement_to_question = null; 
+let g_practice_correct_incorrect = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
-        {
-            let editor_symbol = new EditorSymbol({callback: checkAnswerAll});
-
-            g_practice_all = new Practice({
-                el_listen_and_write: document.getElementById('listen_and_write_all'), 
-                el_exercise_control: document.getElementById('control_all'), 
-                exercises_listen_and_write: getRandomMix(exercises_questions_wh_all),
-                editor_symbol: editor_symbol
-            });
-            g_practice_all.genExercisesListenAndWrite();
-        }
+ 
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerStatementToQuestion});
 
@@ -568,6 +590,74 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_statement_to_question.genExercisesListenAndWrite();    
         }  
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerWhereWhenWhyHow});
+
+            g_practice_where_when_why_how = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_where_when_why_how'),
+                el_exercise_control: document.getElementById('control_where_when_why_how'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_wh_where_when_why_how),
+                editor_symbol: editor_symbol
+            });
+            g_practice_where_when_why_how.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerWhatWhoWhichWhose});
+
+            g_practice_what_who_which_whose = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_what_who_which_whose'),
+                el_exercise_control: document.getElementById('control_what_who_which_whose'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_wh_what_who_which_whose),
+                editor_symbol: editor_symbol
+            });
+            g_practice_what_who_which_whose.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerPrepositions});
+
+            g_practice_prepositions = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_prepositions'),
+                el_exercise_control: document.getElementById('control_prepositions'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_wh_prepositions),
+                editor_symbol: editor_symbol
+            });
+            g_practice_prepositions.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerNegative});
+
+            g_practice_negative = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_negative'),
+                el_exercise_control: document.getElementById('control_negative'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_wh_negative),
+                editor_symbol: editor_symbol
+            });
+            g_practice_negative.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDialogues});
+
+            g_practice_dialogues = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_dialogues'),
+                el_exercise_control: document.getElementById('control_dialogues'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_wh_dialogues),
+                editor_symbol: editor_symbol
+            });
+            g_practice_dialogues.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerReview});
+
+            g_practice_review = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_review'),
+                el_exercise_control: document.getElementById('control_review'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_wh_review),
+                editor_symbol: editor_symbol
+            });
+            g_practice_review.genExercisesListenAndWrite();
+        }
+ 
+
 
 
 
@@ -575,22 +665,59 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_questions_wh_incorrect,
-                error_labels: questions_wh_error_labels
+                error_labels: questions_wh_error_labels,
+                practice_id: "a1_wh-questions",
+                practice_title: "Wh-questions"
             });
         }    
+        {
+            const statistics = new PracticeStatistics(
+                document.getElementById('practice_statistics'),
+                [
+                    ["Where, When, Why and How", g_practice_where_when_why_how],
+                    ["What, Who, Which and Whose", g_practice_what_who_which_whose],
+                    ["Questions ending with a preposition", g_practice_prepositions],
+                    ["Negative Wh-questions", g_practice_negative],
+                    ["Everyday questions and natural answers", g_practice_dialogues],
+                    ["Wh-questions — mixed review", g_practice_review],
+                ]
+            );
+        }        
     } catch (error) {
         console.error("Error build:", error);
     }
 });
  
-function checkAnswerAll(value){
-    value = g_textNormalize(value);
-    return value==g_practice_all.getAnswer();
-}
+ 
 function checkAnswerStatementToQuestion(value){
     value = g_textNormalize(value);
     return value==g_practice_statement_to_question.getAnswer();
 }
+function checkAnswerWhereWhenWhyHow(value){
+    value = g_textNormalize(value);
+    return value==g_practice_where_when_why_how.getAnswer();
+}
+function checkAnswerWhatWhoWhichWhose(value){
+    value = g_textNormalize(value);
+    return value==g_practice_what_who_which_whose.getAnswer();
+}
+function checkAnswerPrepositions(value){
+    value = g_textNormalize(value);
+    return value==g_practice_prepositions.getAnswer();
+}
+function checkAnswerNegative(value){
+    value = g_textNormalize(value);
+    return value==g_practice_negative.getAnswer();
+}
+function checkAnswerDialogues(value){
+    value = g_textNormalize(value);
+    return value==g_practice_dialogues.getAnswer();
+}
+function checkAnswerReview(value){
+    value = g_textNormalize(value);
+    return value==g_practice_review.getAnswer();
+}
+ 
 </script>   
    
 <style>

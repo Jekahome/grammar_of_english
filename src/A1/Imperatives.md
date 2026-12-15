@@ -437,7 +437,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_imperatives_incorrect,
-                error_labels: imperatives_error_labels
+                error_labels: imperatives_error_labels,
+                practice_id: "a1_imperatives",
+                practice_title: "Imperatives"
             });
         }
         {

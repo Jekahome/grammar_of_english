@@ -411,7 +411,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_to_be_incorrect,
-                error_labels: to_be_error_labels
+                error_labels: to_be_error_labels,
+                practice_id: "a1_to_be_basic_infinitive",
+                practice_title: "Verb To Be and Basic Infinitive"
             });
         }
         {

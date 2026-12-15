@@ -1307,8 +1307,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_frequency_adverbs.genExercisesListenAndWrite();
         }
-
-        
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerFrequencyExpressions});
              
@@ -1320,7 +1318,6 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_frequency_expressions.genExercisesListenAndWrite();
         }
-
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerEverydayCommunication});
              
@@ -1341,7 +1338,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_frequency_incorrect,
-                error_labels: frequency_error_labels
+                error_labels: frequency_error_labels,
+                practice_id: "a1_adverbs_of_frequency",
+                practice_title: "Adverbs of Frequency"
             });
         }
         {

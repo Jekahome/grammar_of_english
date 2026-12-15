@@ -74,6 +74,10 @@
 | She is going to buy a car. | Is she going to buy a car? | Она собирается купить машину? |
 | They are going to stay here. | Are they going to stay here? | Они собираются остаться здесь? |
 
+<h2>Exercise: listen and write (Questions with Be)</h2>
+<div id="control_be"></div>
+<div id="listen_and_write_be"></div>
+
 ## 3. Questions with Do, Does and Did
 
 ### Present Simple
@@ -114,6 +118,10 @@ Did используется со всеми подлежащими. После 
 | Does he do the shopping? | Он ходит за покупками? |
 | Did she do the dishes? | Она помыла посуду? |
 
+<h2>Exercise: listen and write (Do, Does and Did)</h2>
+<div id="control_do_does_did"></div>
+<div id="listen_and_write_do_does_did"></div>
+
 ## 4. Questions with Will and other modal verbs
 
 `Modal + subject + V1 + ...?`
@@ -132,6 +140,10 @@ Did используется со всеми подлежащими. После 
 | Would you like some tea? | Хотите чаю? |
 
 После модального глагола используем базовую форму: Can she speak? (не speaks), Will he go? (не goes), Should we be quiet? (не should we quiet).
+
+<h2>Exercise: listen and write (Will and modal verbs)</h2>
+<div id="control_modals"></div>
+<div id="listen_and_write_modals"></div>
 
 ## 5. Questions with Have, Have got and Have to
 
@@ -164,6 +176,10 @@ Did используется со всеми подлежащими. После 
 | There will be a meeting. | Will there be a meeting? | Будет встреча? |
 
 В нейтральных вопросах о наличии часто используется any вместо some. Подробнее количество и выбор some / any рассматриваются в теме Quantifiers.
+
+<h2>Exercise: listen and write (Have, Have got, Have to and There is / are)</h2>
+<div id="control_have_there"></div>
+<div id="listen_and_write_have_there"></div>
 
 ## 7. Short answers (краткие ответы)
 
@@ -246,6 +262,10 @@ No, you mustn't означает запрет, а не отсутствие не
 | Won't you come? | Yes, I will. | Я приду. |
 | Won't you come? | No, I won't. | Я не приду. |
 
+<h2>Exercise: listen and write (Negative questions)</h2>
+<div id="control_negative"></div>
+<div id="listen_and_write_negative"></div>
+
 ## 9. From a statement to a question
 
 1. Найди подлежащее и определи грамматическую конструкцию.
@@ -322,10 +342,7 @@ No, you mustn't означает запрет, а не отсутствие не
 <h2>Exercise: Correct vs. Incorrect</h2>
 <div id="correct_incorrect"></div>
 
- 
-
 <script>   
-
 
 const exercises_questions_general_be = [
     ["Are you ready? — Yes, I am.", "Ты готов? — Да."],
@@ -339,6 +356,10 @@ const exercises_questions_general_be = [
     ["Are the children sleeping? — Yes, they are.", "Дети спят? — Да."],
     ["Are you going to buy a bike? — Yes, I am.", "Ты собираешься купить велосипед? — Да."],
     ["Is he going to call us? — No, he isn't.", "Он собирается нам позвонить? — Нет."],
+    ["Am I late? — No, you're not.", "Я опоздал? — Нет."],
+    ["Was she your teacher? — Yes, she was.", "Она была твоей учительницей? — Да."],
+    ["Are you doing the dishes? — Yes, I am.", "Ты моешь посуду? — Да."],
+    ["Are you hungry? — No, I'm not.", "Ты голоден? — Нет."],
 ];
 
 const exercises_questions_general_do_does_did = [
@@ -352,6 +373,7 @@ const exercises_questions_general_do_does_did = [
     ["Did she buy some bread? — Yes, she did.", "Она купила хлеб? — Да."],
     ["Did they go by train? — No, they didn't.", "Они поехали на поезде? — Нет."],
     ["Did he take your keys? — No, he didn't.", "Он взял твои ключи? — Нет."],
+    ["Did you have breakfast? — Yes, I did.", "Ты позавтракал? — Да."],
 ];
 
 const exercises_questions_general_modals = [
@@ -363,9 +385,14 @@ const exercises_questions_general_modals = [
     ["Must I pay now? — No, you don't have to.", "Мне обязательно платить сейчас? — Нет, необязательно."],
     ["May I sit here? — Of course.", "Можно мне здесь сесть? — Конечно."],
     ["Would you like some tea? — Yes, please.", "Хочешь чаю? — Да, пожалуйста."],
+    ["Can you help me with this bag? — Of course.", "Можешь помочь мне с этой сумкой? — Конечно."],
+    ["Could you open the window, please? — Sure.", "Не мог бы ты открыть окно? — Конечно."],
+    ["May I use your phone? — Yes, of course.", "Можно воспользоваться вашим телефоном? — Да, конечно."],
+    ["Would you like to come with us? — I'd love to.", "Хочешь пойти с нами? — С удовольствием."],
+    ["Will you close the door, please? — Sure.", "Закроешь дверь, пожалуйста? — Конечно."],
 ];
 
-const exercises_questions_general_have = [
+const exercises_questions_general_have_there = [
     ["Do you have a passport? — Yes, I do.", "У тебя есть паспорт? — Да."],
     ["Does she have a new phone? — No, she doesn't.", "У неё есть новый телефон? — Нет."],
     ["Have you got a pen? — Yes, I have.", "У тебя есть ручка? — Да."],
@@ -373,14 +400,13 @@ const exercises_questions_general_have = [
     ["Do we have to book a table? — No, we don't.", "Нам нужно забронировать столик? — Нет."],
     ["Does she have to work tonight? — Yes, she does.", "Ей нужно работать сегодня вечером? — Да."],
     ["Did you have to wait? — No, I didn't.", "Тебе пришлось ждать? — Нет."],
-];
-
-const exercises_questions_general_there = [
+    ["Will they have to buy tickets? — Yes, they will.", "Им придётся купить билеты? — Да."],
     ["Is there a bank nearby? — Yes, there is.", "Поблизости есть банк? — Да."],
     ["Are there two beds in the room? — Yes, there are.", "В комнате две кровати? — Да."],
     ["Was there a problem? — No, there wasn't.", "Была проблема? — Нет."],
     ["Were there many people? — Yes, there were.", "Было много людей? — Да."],
     ["Will there be a meeting tomorrow? — Yes, there will.", "Завтра будет собрание? — Да."],
+    ["Is there any milk in the fridge? — No, there isn't.", "В холодильнике есть молоко? — Нет."],
 ];
 
 const exercises_questions_general_negative = [
@@ -391,28 +417,10 @@ const exercises_questions_general_negative = [
     ["Won't they be here tomorrow? — Yes, they will.", "Разве их завтра здесь не будет? — Да, будут."],
     ["Haven't you got a ticket? — No, I haven't.", "Разве у тебя нет билета? — Нет, нет билета."],
     ["Weren't you at home? — Yes, I was.", "Разве тебя не было дома? — Да, был."],
-];
-
-const exercises_questions_general_review = [
-    ["Am I late? — No, you're not.", "Я опоздал? — Нет."],
-    ["Was she your teacher? — Yes, she was.", "Она была твоей учительницей? — Да."],
-    ["Are you doing the dishes? — Yes, I am.", "Ты моешь посуду? — Да."],
-    ["Will they have to buy tickets? — Yes, they will.", "Им придётся купить билеты? — Да."],
     ["Isn't there a lift in this building? — No, there isn't.", "Разве в этом здании нет лифта? — Нет, лифта нет."],
     ["Don't you have to work tomorrow? — No, I don't.", "Разве тебе завтра не нужно работать? — Нет, не нужно."],
     ["Aren't you going to stay here? — Yes, I am.", "Разве ты не собираешься здесь остаться? — Да, собираюсь."],
     ["Couldn't she read at four? — No, she couldn't.", "Разве она не умела читать в четыре года? — Нет, не умела."],
-];
-
-const exercises_questions_general_dialogues = [
-    ["Can you help me with this bag? — Of course.", "Можешь помочь мне с этой сумкой? — Конечно."],
-    ["Could you open the window, please? — Sure.", "Не мог бы ты открыть окно? — Конечно."],
-    ["May I use your phone? — Yes, of course.", "Можно воспользоваться вашим телефоном? — Да, конечно."],
-    ["Would you like to come with us? — I'd love to.", "Хочешь пойти с нами? — С удовольствием."],
-    ["Are you hungry? — No, I'm not.", "Ты голоден? — Нет."],
-    ["Did you have breakfast? — Yes, I did.", "Ты позавтракал? — Да."],
-    ["Will you close the door, please? — Sure.", "Закроешь дверь, пожалуйста? — Конечно."],
-    ["Is there any milk in the fridge? — No, there isn't.", "В холодильнике есть молоко? — Нет."],
     ["Aren't these your glasses? — Yes, they are.", "Разве это не твои очки? — Да, мои."],
     ["Doesn't your sister live here? — No, she doesn't.", "Разве твоя сестра не живёт здесь? — Нет, не живёт."],
 ];
@@ -421,11 +429,8 @@ const exercises_questions_general_all = [
     ...exercises_questions_general_be,
     ...exercises_questions_general_do_does_did,
     ...exercises_questions_general_modals,
-    ...exercises_questions_general_have,
-    ...exercises_questions_general_there,
+    ...exercises_questions_general_have_there,
     ...exercises_questions_general_negative,
-    ...exercises_questions_general_review,
-    ...exercises_questions_general_dialogues,
 ];
 
 // Statement to Question: [statement, target, acceptedQuestions[]]
@@ -554,12 +559,16 @@ const questions_general_error_labels = {
  
 
 let g_practice_all = null;
+let g_practice_be = null;
+let g_practice_do_does_did = null;
+let g_practice_modals = null;
+let g_practice_have_there = null;
+let g_practice_negative = null;
 let g_practice_statement_to_question = null;
 
 document.addEventListener('DOMContentLoaded', async () => {
     try {
         await window.globalScriptReady; 
- 
         {
             let editor_symbol = new EditorSymbol({callback: checkAnswerAll});
 
@@ -582,16 +591,89 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_statement_to_question.genExercisesListenAndWrite();    
         }  
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerBe});
+
+            g_practice_be = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_be'),
+                el_exercise_control: document.getElementById('control_be'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_general_be, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_be.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDoDoesDid});
+
+            g_practice_do_does_did = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_do_does_did'),
+                el_exercise_control: document.getElementById('control_do_does_did'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_general_do_does_did, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_do_does_did.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerModals});
+
+            g_practice_modals = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_modals'),
+                el_exercise_control: document.getElementById('control_modals'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_general_modals, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_modals.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerHaveThere});
+
+            g_practice_have_there = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_have_there'),
+                el_exercise_control: document.getElementById('control_have_there'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_general_have_there, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_have_there.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerNegative});
+
+            g_practice_negative = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_negative'),
+                el_exercise_control: document.getElementById('control_negative'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_general_negative, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_negative.genExercisesListenAndWrite();
+        }
+ 
   
+
+
+
+ 
   
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_questions_general_incorrect,
-                error_labels: questions_general_error_labels
+                error_labels: questions_general_error_labels,
+                practice_id: "a1_yes_no_questions",
+                practice_title: "Yes/No questions (General questions)"
             });
         }
-      
+        {
+          const statistics = new PracticeStatistics(
+              document.getElementById('practice_statistics'),
+              [
+                  ["Questions with Be", g_practice_be],
+                  ["Do, Does and Did", g_practice_do_does_did],
+                  ["Will and modal verbs",  g_practice_modals],
+                  ["Have, Have got, Have to and There is / are",  g_practice_have_there],
+                  ["Negative questions",  g_practice_negative],
+              ]
+          );
+        }   
     } catch (error) {
         console.error("Error build:", error);
     }
@@ -600,6 +682,26 @@ document.addEventListener('DOMContentLoaded', async () => {
 function checkAnswerAll(value){
     value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
+}
+function checkAnswerBe(value){
+    value = g_textNormalize(value);
+    return value==g_practice_be.getAnswer();
+}
+function checkAnswerDoDoesDid(value){
+    value = g_textNormalize(value);
+    return value==g_practice_do_does_did.getAnswer();
+}
+function checkAnswerModals(value){
+    value = g_textNormalize(value);
+    return value==g_practice_modals.getAnswer();
+}
+function checkAnswerHaveThere(value){
+    value = g_textNormalize(value);
+    return value==g_practice_have_there.getAnswer();
+}
+function checkAnswerNegative(value){
+    value = g_textNormalize(value);
+    return value==g_practice_negative.getAnswer();
 }
 function checkAnswerStatementToQuestion(value){
     value = g_textNormalize(value);

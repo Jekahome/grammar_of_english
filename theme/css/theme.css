@@ -284,3 +284,29 @@ body {
 @media (max-width: 600px) {
     .pci .pci-statistics { padding: .85rem; }
 }
+
+
+
+/* personal page */
+.grammar-statistics .gs-toolbar { display:flex; flex-wrap:wrap; gap:.7rem; margin:1rem 0; }
+.grammar-statistics button { font:inherit; font-size: .9em; cursor:pointer; padding:.45em .8em; color:var(--fg); background:var(--sidebar-bg); border:1px solid var(--table-border-color, #888); border-radius:5px; }
+.grammar-statistics button:disabled { opacity:.5; cursor:default; }
+.grammar-statistics .gs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(145px,1fr)); gap: .75rem; }
+.grammar-statistics .gs-metric { display:flex; flex-direction:column; gap:.3rem; padding:.8rem; border:1px solid var(--table-border-color,#888); border-radius:6px; }
+.grammar-statistics .gs-metric span, .grammar-statistics .gs-note, .grammar-statistics .gs-topic-summary { font-size:.85em; }
+.grammar-statistics .gs-metric strong { font-size:1.55em; font-variant-numeric:tabular-nums; }
+.grammar-statistics .gs-practice { border:1px solid var(--table-border-color,#888); border-radius:6px; padding:.85rem; margin:.75rem 0; }
+.grammar-statistics .gs-practice summary { cursor:pointer; }
+.grammar-statistics .gs-topic-summary { display:block; margin:.35em 0 0 1.1em; }
+.grammar-statistics .gs-progress { width:100%; height:.6rem; accent-color:#398765; display:block; margin:.8rem 0; }
+.grammar-statistics .gs-table-wrap { overflow-x:auto; margin-top:.8rem; }
+.grammar-statistics .gs-table { width:100%; font-size:.85em; margin:0; }
+.grammar-statistics .gs-table td { text-align:right; font-variant-numeric:tabular-nums; }
+.grammar-statistics .gs-table tbody th { text-align:left; font-weight:normal; }
+.grammar-statistics .gs-error { color:var(--search-mark-bg,inherit); font-weight:bold; }
+.grammar-statistics .gs-status:empty { display:none; }
+
+.grammar-statistics .gs-revision { border:1px solid var(--table-border-color,#888); border-radius:6px; padding:.85rem; margin:.75rem 0; }
+.grammar-statistics .gs-revision h3 { margin:.2rem 0 .6rem; }
+.grammar-statistics .gs-revision-links { display:flex; flex-wrap:wrap; gap:.5rem 1rem; margin:.7rem 0; }
+.grammar-statistics .gs-revision summary { cursor:pointer; }

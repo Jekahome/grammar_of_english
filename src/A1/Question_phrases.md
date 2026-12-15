@@ -73,6 +73,10 @@ What kind of спрашивает о виде или категории. Which �
 
 One / ones помогает не повторять известное существительное: the red one — красный предмет; the red ones — красные предметы.
 
+<h2>Exercise: listen and write (What and Which)</h2>
+<div id="control_what_which"></div>
+<div id="listen_and_write_what_which"></div>
+
 ## 3. Question phrases with How
 
 How может употребляться самостоятельно («как?»), а также вместе с прилагательными, наречиями и словами much / many. Такие конструкции уточняют, какой именно параметр интересует говорящего.
@@ -163,6 +167,10 @@ How many clothes? в стандартной учебной модели заме
 
 How many tickets? спрашивает число билетов; How much are the tickets? — их цену.
 
+<h2>Exercise: listen and write (Age, quantity and price)</h2>
+<div id="control_age_quantity_price"></div>
+<div id="listen_and_write_age_quantity_price"></div>
+
 ## 5. How long, How often and How far
 
 ### How long — duration and length
@@ -215,6 +223,10 @@ Once — один раз, twice — два раза, three times — три ра
 
 How tall обычно спрашивает о росте человека или высоте вертикального объекта (например, дерева или здания); how high — о высоте, в том числе над землёй. Эти значения могут пересекаться.
 
+<h2>Exercise: listen and write (Duration, frequency, distance and other How questions)</h2>
+<div id="control_duration_frequency_distance_other"></div>
+<div id="listen_and_write_duration_frequency_distance_other"></div>
+
 ## 7. Questions about people, places and things
 
 ### How is ...? vs What is ... like? vs What does ... look like?
@@ -242,6 +254,10 @@ How tall обычно спрашивает о росте человека или
 
 В What is ... like? слово like является частью конструкции описания. В What does ... like? like — смысловой глагол «любить, нравиться». В What does ... look like? используется выражение look like — «выглядеть, быть похожим».
 
+<h2>Exercise: listen and write (Describing people, places and things)</h2>
+<div id="control_descriptions"></div>
+<div id="listen_and_write_descriptions"></div>
+
 ## 8. Alternative questions (вопросы с выбором)
 
 Альтернативный вопрос предлагает выбрать один из вариантов, соединённых or. Для его образования используем уже известные структуры общих и специальных вопросов.
@@ -262,6 +278,10 @@ How tall обычно спрашивает о росте человека или
 Однако вопрос с or может быть обычным Yes/No question, если говорящий спрашивает, подходит ли хотя бы один вариант: Do you have a pen or a pencil? — Yes, I do. Интонация и контекст помогают различить эти ситуации.
 
 При перечислении вариантов часто повышаем интонацию на первом варианте и понижаем на последнем: Tea ↗ or coffee ↘? Это распространённая, но не обязательная для всех ситуаций модель.
+
+<h2>Exercise: listen and write (Alternative questions)</h2>
+<div id="control_alternatives"></div>
+<div id="listen_and_write_alternatives"></div>
 
 ## 9. How about, What about and Why don't we ...?
 
@@ -363,6 +383,10 @@ How tall обычно спрашивает о росте человека или
 
 Готовая фраза Shall we meet at six? — Давай встретимся в шесть? — тоже встречается в разговоре, особенно в британском английском. Пока достаточно её узнавать; полноценную грамматику shall не вводим.
 
+<h2>Exercise: listen and write (Everyday communication and suggestions)</h2>
+<div id="control_dialogues"></div>
+<div id="listen_and_write_dialogues"></div>
+
 ## 11. From a statement to different questions
 
 Исходное предложение: **Emma takes the bus to work every morning at eight.** — Эмма каждое утро в восемь едет на работу на автобусе.
@@ -428,8 +452,11 @@ How tall обычно спрашивает о росте человека или
 
 ---
 
+<h2>Exercise: listen and write (Question phrases — mixed review)</h2>
+<div id="control_review"></div>
+<div id="listen_and_write_review"></div>
 
-<h2>Exercise: listen and write (Question phrases)</h2>
+<h2>Exercise: listen and write (All)</h2>
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
@@ -452,6 +479,11 @@ How tall обычно спрашивает о росте человека или
 
 <h2>Exercise: Correct vs. Incorrect</h2>
 <div id="correct_incorrect"></div>
+
+---
+
+<h2>Your progress</h2>
+<div id="practice_statistics"></div> 
 
 <script>   
 
@@ -685,6 +717,13 @@ const questions_phrases_error_labels = {
 };
  
 let g_practice_all = null;
+let g_practice_what_which = null;
+let g_practice_age_quantity_price = null;
+let g_practice_duration_frequency_distance_other = null;
+let g_practice_descriptions = null;
+let g_practice_alternatives = null;
+let g_practice_dialogues = null;
+let g_practice_review = null;
 let g_practice_statement_to_question = null; 
 
 document.addEventListener('DOMContentLoaded', async () => {
@@ -712,17 +751,110 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_statement_to_question.genExercisesListenAndWrite();    
         }  
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerWhatWhich});
+
+            g_practice_what_which = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_what_which'),
+                el_exercise_control: document.getElementById('control_what_which'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_what_which, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_what_which.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerAgeQuantityPrice});
+
+            g_practice_age_quantity_price = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_age_quantity_price'),
+                el_exercise_control: document.getElementById('control_age_quantity_price'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_age_quantity_price, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_age_quantity_price.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDurationFrequencyDistanceOther});
+
+            g_practice_duration_frequency_distance_other = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_duration_frequency_distance_other'),
+                el_exercise_control: document.getElementById('control_duration_frequency_distance_other'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_duration_frequency_distance_other, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_duration_frequency_distance_other.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDescriptions});
+
+            g_practice_descriptions = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_descriptions'),
+                el_exercise_control: document.getElementById('control_descriptions'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_descriptions, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_descriptions.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerAlternatives});
+
+            g_practice_alternatives = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_alternatives'),
+                el_exercise_control: document.getElementById('control_alternatives'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_alternatives, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_alternatives.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerDialogues});
+
+            g_practice_dialogues = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_dialogues'),
+                el_exercise_control: document.getElementById('control_dialogues'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_dialogues, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_dialogues.genExercisesListenAndWrite();
+        }
+        {
+            let editor_symbol = new EditorSymbol({callback: checkAnswerReview});
+
+            g_practice_review = new Practice({
+                el_listen_and_write: document.getElementById('listen_and_write_review'),
+                el_exercise_control: document.getElementById('control_review'),
+                exercises_listen_and_write: getRandomMix(exercises_questions_phrases_review, false),
+                editor_symbol: editor_symbol
+            });
+            g_practice_review.genExercisesListenAndWrite();
+        }
+ 
      
 
 
 
 
-
+        {
+            const statistics = new PracticeStatistics(
+                document.getElementById('practice_statistics'),
+                [
+                    ["What and Which", g_practice_what_which],
+                    ["Age, quantity and price", g_practice_age_quantity_price],
+                    ["Duration, frequency, distance and other How questions", g_practice_duration_frequency_distance_other],
+                    ["Describing people, places and things", g_practice_descriptions],
+                    ["Alternative questions", g_practice_alternatives],
+                    ["Everyday communication and suggestions", g_practice_dialogues],
+                    ["Question phrases — mixed review", g_practice_review],
+                ]
+            );
+        }
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_questions_phrases_incorrect,
-                error_labels: questions_phrases_error_labels
+                error_labels: questions_phrases_error_labels,
+                practice_id: "a1_question_phrases_and_everyday_communication",
+                practice_title: "Question phrases and everyday communication"
             });
         }      
     } catch (error) {
@@ -734,10 +866,39 @@ function checkAnswerAll(value){
     value = g_textNormalize(value);
     return value==g_practice_all.getAnswer();
 }
+function checkAnswerWhatWhich(value){
+    value = g_textNormalize(value);
+    return value==g_practice_what_which.getAnswer();
+}
+function checkAnswerAgeQuantityPrice(value){
+    value = g_textNormalize(value);
+    return value==g_practice_age_quantity_price.getAnswer();
+}
+function checkAnswerDurationFrequencyDistanceOther(value){
+    value = g_textNormalize(value);
+    return value==g_practice_duration_frequency_distance_other.getAnswer();
+}
+function checkAnswerDescriptions(value){
+    value = g_textNormalize(value);
+    return value==g_practice_descriptions.getAnswer();
+}
+function checkAnswerAlternatives(value){
+    value = g_textNormalize(value);
+    return value==g_practice_alternatives.getAnswer();
+}
+function checkAnswerDialogues(value){
+    value = g_textNormalize(value);
+    return value==g_practice_dialogues.getAnswer();
+}
+function checkAnswerReview(value){
+    value = g_textNormalize(value);
+    return value==g_practice_review.getAnswer();
+}
 function checkAnswerStatementToQuestion(value){
     value = g_textNormalize(value);
     return value==g_practice_statement_to_question.getAnswer();
 }
+ 
 </script>      
      
 

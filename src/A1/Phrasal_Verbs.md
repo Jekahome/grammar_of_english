@@ -563,7 +563,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_phrasal_verbs_incorrect,
-                error_labels: phrasal_verbs_error_labels
+                error_labels: phrasal_verbs_error_labels,
+                practice_id: "a1_phrasal_verbs",
+                practice_title: "Phrasal Verbs"
             });
         }
         {

@@ -429,6 +429,9 @@
 <div id="control_all"></div>
 <div id="listen_and_write_all"></div>
 
+<h2>Exercise: Correct vs. Incorrect</h2>
+<div id="correct_incorrect"></div>
+
 ---
 
 <h2>Your progress</h2>
@@ -808,6 +811,56 @@ const exercises_articles_all = [
     ...exercises_articles_fixed_expressions
 ];
 
+
+const exercises_articles_incorrect = [
+    ["She is teacher.", "She is a teacher.", "Перед исчисляемым существительным в единственном числе в этой конструкции нужен артикль или другой определитель.", "missing_article"],
+    ["I need pen.", "I need a pen.", "Перед исчисляемым существительным в единственном числе в этой конструкции нужен артикль или другой определитель.", "missing_article"],
+    ["He has new bike.", "He has a new bike.", "Перед исчисляемым существительным в единственном числе в этой конструкции нужен артикль или другой определитель.", "missing_article"],
+    ["It is old house.", "It is an old house.", "Перед исчисляемым существительным в единственном числе в этой конструкции нужен артикль или другой определитель.", "missing_article"],
+    ["My sister is nurse.", "My sister is a nurse.", "Перед исчисляемым существительным в единственном числе в этой конструкции нужен артикль или другой определитель.", "missing_article"],
+    ["We bought table yesterday.", "We bought a table yesterday.", "Перед исчисляемым существительным в единственном числе в этой конструкции нужен артикль или другой определитель.", "missing_article"],
+    ["I have a umbrella.", "I have an umbrella.", "Выбор a или an зависит от первого звука следующего слова, а не от буквы.", "a_an"],
+    ["He is an doctor.", "He is a doctor.", "Выбор a или an зависит от первого звука следующего слова, а не от буквы.", "a_an"],
+    ["We need a hour.", "We need an hour.", "Выбор a или an зависит от первого звука следующего слова, а не от буквы.", "a_an"],
+    ["She works at an university.", "She works at a university.", "Выбор a или an зависит от первого звука следующего слова, а не от буквы.", "a_an"],
+    ["It is a interesting book.", "It is an interesting book.", "Выбор a или an зависит от первого звука следующего слова, а не от буквы.", "a_an"],
+    ["This is an very old car.", "This is a very old car.", "Выбор a или an зависит от первого звука следующего слова, а не от буквы.", "a_an"],
+    ["I have a two brothers.", "I have two brothers.", "Артикли a и an употребляются только с исчисляемыми существительными в единственном числе, а не во множественном.", "plural_article"],
+    ["She bought a new shoes.", "She bought new shoes.", "Артикли a и an употребляются только с исчисляемыми существительными в единственном числе, а не во множественном.", "plural_article"],
+    ["We need an eggs for breakfast.", "We need eggs for breakfast.", "Артикли a и an употребляются только с исчисляемыми существительными в единственном числе, а не во множественном.", "plural_article"],
+    ["They are a good friends.", "They are good friends.", "Артикли a и an употребляются только с исчисляемыми существительными в единственном числе, а не во множественном.", "plural_article"],
+    ["I need an information about this hotel.", "I need information about this hotel.", "В этом значении существительное неисчисляемое, поэтому a или an не употребляется.", "uncountable_article"],
+    ["Can you give me an advice?", "Can you give me advice?", "В этом значении существительное неисчисляемое, поэтому a или an не употребляется.", "uncountable_article"],
+    ["We bought a new furniture for our flat.", "We bought new furniture for our flat.", "В этом значении существительное неисчисляемое, поэтому a или an не употребляется.", "uncountable_article"],
+    ["I must do a homework now.", "I must do homework now.", "В этом значении существительное неисчисляемое, поэтому a или an не употребляется.", "uncountable_article"],
+    ["I bought a bag. Bag is blue.", "I bought a bag. The bag is blue.", "Используем the, когда речь идёт об уже известном или однозначно определённом предмете; также в этих конструкциях с порядковыми числительными и превосходной степенью.", "definite_article"],
+    ["He found a key. Key was under his bed.", "He found a key. The key was under his bed.", "Используем the, когда речь идёт об уже известном или однозначно определённом предмете; также в этих конструкциях с порядковыми числительными и превосходной степенью.", "definite_article"],
+    ["Sun is shining today.", "The sun is shining today.", "Используем the, когда речь идёт об уже известном или однозначно определённом предмете; также в этих конструкциях с порядковыми числительными и превосходной степенью.", "definite_article"],
+    ["This is first lesson of our course.", "This is the first lesson of our course.", "Используем the, когда речь идёт об уже известном или однозначно определённом предмете; также в этих конструкциях с порядковыми числительными и превосходной степенью.", "definite_article"],
+    ["She is best student in our class.", "She is the best student in our class.", "Используем the, когда речь идёт об уже известном или однозначно определённом предмете; также в этих конструкциях с порядковыми числительными и превосходной степенью.", "definite_article"],
+    ["My room is on second floor.", "My room is on the second floor.", "Используем the, когда речь идёт об уже известном или однозначно определённом предмете; также в этих конструкциях с порядковыми числительными и превосходной степенью.", "definite_article"],
+    ["I speak the English fluently.", "I speak English fluently.", "В данном устойчивом выражении или названии занятия артикль не употребляется.", "zero_article"],
+    ["She plays the tennis every Sunday.", "She plays tennis every Sunday.", "В данном устойчивом выражении или названии занятия артикль не употребляется.", "zero_article"],
+    ["We are at a home now.", "We are at home now.", "В данном устойчивом выражении или названии занятия артикль не употребляется.", "zero_article"],
+    ["He is at a work now.", "He is at work now.", "В данном устойчивом выражении или названии занятия артикль не употребляется.", "zero_article"],
+    ["The party ends at the midnight.", "The party ends at midnight.", "В данном устойчивом выражении или названии занятия артикль не употребляется.", "zero_article"],
+    ["We go a home after class.", "We go home after class.", "В данном устойчивом выражении или названии занятия артикль не употребляется.", "zero_article"],
+    ["This is the my bag.", "This is my bag.", "Артикль не ставится перед притяжательным или указательным определителем либо перед some в этих сочетаниях.", "other_determiners"],
+    ["I like the this book.", "I like this book.", "Артикль не ставится перед притяжательным или указательным определителем либо перед some в этих сочетаниях.", "other_determiners"],
+    ["Where is the Anna's phone?", "Where is Anna's phone?", "Артикль не ставится перед притяжательным или указательным определителем либо перед some в этих сочетаниях.", "other_determiners"],
+    ["I need a some water.", "I need some water.", "Артикль не ставится перед притяжательным или указательным определителем либо перед some в этих сочетаниях.", "other_determiners"]
+];
+
+const articles_error_labels = {
+    "missing_article": "Missing article",
+    "a_an": "A / An",
+    "plural_article": "A / An with plural nouns",
+    "uncountable_article": "A / An with uncountable nouns",
+    "definite_article": "Definite article",
+    "zero_article": "Zero article",
+    "other_determiners": "Other determiners"
+};
+
 let g_practice_all = null;
 let g_practice_indefinite_article = null;
 let g_practice_a_or_an = null;
@@ -819,7 +872,7 @@ let g_practice_other_determiners = null;
 let g_practice_articles_places = null;
 let g_practice_articles_geography = null;
 let g_practice_articles_fixed_expressions = null;
-
+let g_practice_correct_incorrect = null;
  
 document.addEventListener('DOMContentLoaded', async () => {
     try {
@@ -907,7 +960,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_other_determiners = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_other_determiners'), 
                 el_exercise_control: document.getElementById('control_other_determiners'), 
-                exercises_listen_and_write: getRandomMix(exercises_other_determiners),
+                exercises_listen_and_write: getRandomMix(exercises_other_determiners, false),
                 editor_symbol: editor_symbol
             });
             g_practice_other_determiners.genExercisesListenAndWrite();    
@@ -918,7 +971,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_articles_places = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_articles_places'), 
                 el_exercise_control: document.getElementById('control_articles_places'), 
-                exercises_listen_and_write: getRandomMix(exercises_articles_places),
+                exercises_listen_and_write: getRandomMix(exercises_articles_places, false),
                 editor_symbol: editor_symbol
             });
             g_practice_articles_places.genExercisesListenAndWrite();    
@@ -929,7 +982,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_articles_geography = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_articles_geography'), 
                 el_exercise_control: document.getElementById('control_articles_geography'), 
-                exercises_listen_and_write: getRandomMix(exercises_articles_geography),
+                exercises_listen_and_write: getRandomMix(exercises_articles_geography, false),
                 editor_symbol: editor_symbol
             });
             g_practice_articles_geography.genExercisesListenAndWrite();    
@@ -940,7 +993,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_articles_fixed_expressions = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_fixed_expressions'), 
                 el_exercise_control: document.getElementById('control_fixed_expressions'), 
-                exercises_listen_and_write: getRandomMix(exercises_articles_fixed_expressions),
+                exercises_listen_and_write: getRandomMix(exercises_articles_fixed_expressions, false),
                 editor_symbol: editor_symbol
             });
             g_practice_articles_fixed_expressions.genExercisesListenAndWrite();    
@@ -951,6 +1004,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 
 
 
+        g_practice_correct_incorrect = new PracticeCorrectIncorrect({
+            container: document.getElementById('correct_incorrect'),
+            exercises: exercises_articles_incorrect,
+            error_labels: articles_error_labels,
+            practice_id: "a1_articles",
+            practice_title: "Articles"
+        });
 
         {
           const statistics = new PracticeStatistics(

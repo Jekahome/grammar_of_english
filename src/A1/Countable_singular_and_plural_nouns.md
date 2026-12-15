@@ -1244,7 +1244,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_countable_and_uncountable_meanings = new Practice({
                 el_listen_and_write: document.getElementById('listen_and_write_countable_and_uncountable_meanings'), 
                 el_exercise_control: document.getElementById('control_countable_and_uncountable_meanings'), 
-                exercises_listen_and_write: getRandomMix(exercises_countable_uncountable),
+                exercises_listen_and_write: getRandomMix(exercises_countable_uncountable, false),
                 editor_symbol: editor_symbol
             });
             g_practice_countable_and_uncountable_meanings.genExercisesListenAndWrite();    
@@ -1255,7 +1255,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_nouns_incorrect,
-                error_labels: nouns_error_labels
+                error_labels: nouns_error_labels,
+                practice_id: "a1_singular_and_plural_nouns",
+                practice_title: "Singular and Plural Nouns"
             });
         }
         {

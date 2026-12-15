@@ -400,11 +400,18 @@ document.addEventListener('DOMContentLoaded', async () => {
             });
             g_practice_manner_everyday.genExercisesListenAndWrite();
         }
+
+
+
         g_practice_correct_incorrect = new PracticeCorrectIncorrect({
             container: document.getElementById('correct_incorrect'),
             exercises: exercises_manner_incorrect,
-            error_labels: manner_error_labels
+            error_labels: manner_error_labels,
+                practice_id: "a1_adverbs_of_manner",
+                practice_title: "Adverbs of Manner"
         });
+
+
         const statistics = new PracticeStatistics(
             document.getElementById('practice_statistics'),
             [

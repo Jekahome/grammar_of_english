@@ -1902,7 +1902,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_pronouns_incorrect,
-                error_labels: pronouns_error_labels
+                error_labels: pronouns_error_labels,
+                practice_id: "a1_pronouns",
+                practice_title: "Personal and Demonstrative Pronouns"
             });
         }
         {

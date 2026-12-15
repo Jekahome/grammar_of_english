@@ -803,7 +803,9 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_quantifiers_incorrect,
-                error_labels: quantifiers_error_labels
+                error_labels: quantifiers_error_labels,
+                practice_id: "a1_quantifiers_and_indefinite_words",
+                practice_title: "Quantifiers and Indefinite words"
             });
         }
         {
