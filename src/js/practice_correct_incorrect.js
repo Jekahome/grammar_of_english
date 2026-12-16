@@ -22,6 +22,12 @@ class PracticeCorrectIncorrect {
     #practice_id;
     #practice_title;
     #storageWarning = false;
+    #accessId = null;
+    #accessKeys = [];
+    #accessBlocked = false;
+    #revision = false;
+    #repeat;
+    #accessWarning = null;
 
     constructor({container, exercises = [], error_labels = {}, practice_id = null, practice_title = null}) {
         if (!container) throw new Error('PracticeCorrectIncorrect: container is required');
@@ -51,9 +57,28 @@ class PracticeCorrectIncorrect {
         if (new Set(this.#items.map(item => item.group)).size < 4) {
             throw new Error('At least four distinct correct sentences are required');
         }
+        if (typeof GrammarAccess !== 'undefined') {
+            this.#accessId = GrammarAccess.resolvePractice(this.#practice_id);
+            if (this.#accessId && !GrammarAccess.canOpen(this.#accessId)) {
+                this.#accessBlocked = true;
+                this.#container.textContent = 'Complete the previous grammar lesson first.';
+                return;
+            }
+            if (this.#accessId) {
+                this.#accessKeys = GrammarAccess.exerciseKeys(this.#items);
+            }
+        }
         this.#editor_voice = new EditorVoice({callback: (result, id) => this.recognition(result, id)});
         this.buildInterface();
-        this.nextSentence();
+        this.#saveCourseProgress();
+        if (this.isCompleted()) {
+            this.#check.disabled = true;
+            this.#next.disabled = true;
+            this.#list.textContent = 'Completed. You can practise again whenever you want.';
+            this.updateProgress();
+        } else {
+            this.nextSentence();
+        }
     }
 
     buildInterface() {
@@ -65,6 +90,7 @@ class PracticeCorrectIncorrect {
                 <div class="pci-buttons">
                     <button type="button" class="pci-next">Next</button>
                     <button type="button" class="pci-check">Check</button>
+                    <button type="button" class="pci-course-repeat" hidden>Practice again</button>
                 </div>
                 <div class="practice-progress">
                     <div class="practice-progress-track"><div class="practice-progress-bar"></div></div>
@@ -76,6 +102,7 @@ class PracticeCorrectIncorrect {
         this.#list = root.querySelector('.pci-list');
         this.#next = root.querySelector('.pci-next');
         this.#check = root.querySelector('.pci-check');
+        this.#repeat = root.querySelector('.pci-course-repeat');
         this.#progress = root.querySelector('.practice-progress-bar');
         this.#progressText = root.querySelector('.practice-progress-text');
         this.#errorTable = root.querySelector('.pci-statistics');
@@ -85,6 +112,14 @@ class PracticeCorrectIncorrect {
         });
         this.#next.addEventListener('click', () => this.nextSentence());
         this.#check.addEventListener('click', () => this.checkAnswers());
+        this.#repeat.addEventListener('click', () => {
+            if (!this.isCompleted()) return;
+            // Retry an unsuccessful storage write before starting optional revision.
+            if (!this.#revision && !this.#saveCourseProgress()) return;
+            this.#revision = true;
+            this.#completed.clear();
+            this.nextSentence();
+        });
     }
 
     shuffle(items) {
@@ -142,7 +177,7 @@ class PracticeCorrectIncorrect {
     }
 
     nextSentence() {
-        if (this.isCompleted()) return;
+        if (this.#accessBlocked || this.isCompleted()) return;
         this.stopMicrophone();
         this.#round++;
         this.#checked = false;
@@ -238,7 +273,8 @@ class PracticeCorrectIncorrect {
     }
 
     checkAnswers() {
-        if (this.#checked) return;
+        if (this.#accessBlocked || this.#checked || this.isCompleted()) return;
+        if (this.#accessId && !GrammarAccess.canOpen(this.#accessId)) return;
         this.stopMicrophone();
         this.#checked = true;
         const changes = [];
@@ -271,9 +307,36 @@ class PracticeCorrectIncorrect {
             row.mic.disabled = true;
         }
         this.saveErrorStatistics(changes);
+        if (!this.#revision) this.#saveCourseProgress();
         this.#check.disabled = true;
         this.#next.disabled = this.isCompleted();
         this.updateProgress();
+    }
+
+    #saveCourseProgress() {
+        if (!this.#accessId || this.#revision) return true;
+        try {
+            const keys = GrammarAccess.saveProgress(this.#accessId, this.#accessKeys,
+                [...this.#completed].map(id => this.#accessKeys[id]));
+            const saved = new Set(keys);
+            for (const item of this.#items) {
+                if (saved.has(this.#accessKeys[item.id])) this.#completed.add(item.id);
+            }
+            this.#accessWarning?.remove();
+            this.#accessWarning = null;
+            return true;
+        } catch (error) {
+            console.error('Cannot save course progress:', error);
+            // During construction buildInterface() will replace the container.
+            // Show the warning afterwards (and on failed Check).
+            if (this.#list && !this.#accessWarning) {
+                this.#accessWarning = document.createElement('p');
+                this.#accessWarning.setAttribute('role', 'alert');
+                this.#accessWarning.textContent = 'Course progress could not be saved. Check browser storage. The next lesson cannot unlock until progress is saved.';
+                this.#container.append(this.#accessWarning);
+            }
+            return false;
+        }
     }
 
     saveErrorStatistics(changes) {
@@ -375,6 +438,8 @@ class PracticeCorrectIncorrect {
 
     updateProgress() {
         const {total, completed, percent} = this.getStatistics();
+        if (this.#accessBlocked || !this.#progress) return;
+        this.#repeat.hidden = !this.#accessId || !this.isCompleted();
         this.#progress.style.width = `${percent}%`;
         this.#progressText.textContent = `${percent}% (${completed}/${total})`;
         this.renderErrorStatistics();
