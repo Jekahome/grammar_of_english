@@ -277,9 +277,12 @@ I take photos with this. It is a _____. (camera)
 * [Sabrina the Teenage Witch](https://www.youtube.com/@sabrinatheteenagewitch/playlists)
 * [English File Audio](https://youtube.com/playlist?list=PLsFJfFHXs3Gk_WHOVIIz8D5oTf2zMNXjy&si=Lu-8v7r9BGNHedFO)
 
+**AI, text to speach**
+* [Google AI Studio (модель для работы с аудио TTS)](https://aistudio.google.com/generate-speech?model=gemini-3.8-flash-tts)
+* [www.naturalreaders.com](https://www.naturalreaders.com/online/)
+* [ttsreader.com](https://ttsreader.com/player/)
 
 **Найти спикера с понятным произношением:**
-
 * [www.spreaker.com](https://www.spreaker.com/episode/how-the-moon-became-beautiful-beginner--69602534)
 * [Rachel's English](https://www.youtube.com/@rachelsenglish/playlists)
 * [English Learning for Curious Minds — подкаст, созданный Leonardo English](https://www.leonardoenglish.com/podcasts)
