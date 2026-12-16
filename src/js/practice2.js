@@ -375,6 +375,10 @@ class Practice2 {
 
         this.#completed.add(this.current_index_sentence);
 
+        if (typeof DailyActivity !== "undefined") {
+            DailyActivity.addGrammar();
+        }
+
         this.updateProgress();
     }
 

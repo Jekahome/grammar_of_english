@@ -118,9 +118,26 @@ class PracticeYourPlans {
 
     setRecognition(recognition, question_number){
         const answer = this.#el_exercise_control.querySelector(`#answer-${question_number}-${this.#el_exercise_control.id}`);
-        if (answer) answer.value = recognition;
+        if (answer) {
+            answer.value = recognition;
+            this.#checkActivity();
+        }
     }
    
+    #checkActivity() {
+        const example = this.#exercises_listen_and_write[this.#index_listen_and_write];
+        if (!example || typeof DailyActivity === 'undefined') return;
+
+        for (let n = 1; n <= 5; n++) {
+            const field = this.#el_exercise_control.querySelector(
+                `#answer-${n}-${this.#el_exercise_control.id}`
+            );
+            if (!field || !field.value.trim()) return;
+        }
+
+        DailyActivity.addPlan(example[0]);
+    }
+
     genExercisesListenAndWrite(){
         this.#records.forEach(record => record.destroy());
         this.#records = [];
@@ -216,6 +233,7 @@ class PracticeYourPlans {
             this.micOn(e.target, null, 1);
         });
         this.#el_exercise_control.querySelector(`#answer-1-${this.#el_exercise_control.id}`).addEventListener('input', function(e) {
+            this.#checkActivity();
         }.bind(this));
         this.#el_exercise_control.querySelector(`#answer-1-${this.#el_exercise_control.id}`).addEventListener('paste', function(e) {
             e.preventDefault();
@@ -240,6 +258,7 @@ class PracticeYourPlans {
             this.micOn(e.target, null, 2);
         });
         this.#el_exercise_control.querySelector(`#answer-2-${this.#el_exercise_control.id}`).addEventListener('input', function(e) {
+            this.#checkActivity();
         }.bind(this));
         this.#el_exercise_control.querySelector(`#answer-2-${this.#el_exercise_control.id}`).addEventListener('paste', function(e) {
             e.preventDefault();
@@ -264,6 +283,7 @@ class PracticeYourPlans {
             this.micOn(e.target, null, 3);
         });
         this.#el_exercise_control.querySelector(`#answer-3-${this.#el_exercise_control.id}`).addEventListener('input', function(e) {
+            this.#checkActivity();
         }.bind(this));
         this.#el_exercise_control.querySelector(`#answer-3-${this.#el_exercise_control.id}`).addEventListener('paste', function(e) {
             e.preventDefault();
@@ -288,6 +308,7 @@ class PracticeYourPlans {
             this.micOn(e.target, null, 4);
         });
         this.#el_exercise_control.querySelector(`#answer-4-${this.#el_exercise_control.id}`).addEventListener('input', function(e) {
+            this.#checkActivity();
         }.bind(this));
         this.#el_exercise_control.querySelector(`#answer-4-${this.#el_exercise_control.id}`).addEventListener('paste', function(e) {
             e.preventDefault();
@@ -311,6 +332,7 @@ class PracticeYourPlans {
             this.micOn(e.target, null, 5);
         });
         this.#el_exercise_control.querySelector(`#answer-5-${this.#el_exercise_control.id}`).addEventListener('input', function(e) {
+            this.#checkActivity();
         }.bind(this));
         this.#el_exercise_control.querySelector(`#answer-5-${this.#el_exercise_control.id}`).addEventListener('paste', function(e) {
             e.preventDefault();
@@ -350,8 +372,4 @@ class PracticeYourPlans {
     nextWord(){
         this.genExercisesListenAndWrite();
     }
-
- 
- 
 }
-

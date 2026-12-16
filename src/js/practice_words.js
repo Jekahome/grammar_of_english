@@ -385,6 +385,11 @@ class PracticeWords {
             if (e.target.value === origin) {
                 e.target.classList.add('on');
                 this.#results[this.#index_listen_and_write] += 1;
+                if (typeof DailyActivity !== "undefined") {
+                    DailyActivity.addWord(
+                        this.to_en ? "en_to_ru" : "ru_to_en"
+                    );
+                }
             } else {
                 e.target.classList.add('error');
                 this.#results[this.#index_listen_and_write] -= 1;

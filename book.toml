@@ -40,7 +40,8 @@ additional-js = [
     "src/js/practice_correct_incorrect.js",
     "src/js/grammar_statistics_storage.js",
     "src/js/grammar_statistics.js",
-    "src/js/grammar_statistics_analyzer.js"
+    "src/js/grammar_statistics_analyzer.js",
+    "src/js/daily_activity.js"
     
 ]
 

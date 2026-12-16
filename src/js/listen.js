@@ -1,5 +1,5 @@
 'use strict';
- 
+
 class Listen { 
     #subsDiv = null;
     #audio = null;
@@ -19,6 +19,10 @@ class Listen {
     #editor_voice = null;
     recognition_timer = null;
     #record = null;
+    #activityBook = '';
+    #activityRecording = false;
+    #activitySpeech = null;
+    #activityToken = 0;
     static #microphoneInitialized = false;
     #savedRecordings = new Map();
     #downloadBtn = null;
@@ -39,6 +43,7 @@ class Listen {
         // TODO: ссылка на папку local_audio должна быть в папке генерации mdbook т.е. в /book    
         // ln -sfn ../../grammar_of_english_audio src/local_audio
         
+        this.#activityBook = path_sub;
         const audio = `${url}${path_audio}`;
         const subtitles = (isGithub ? '/grammar_of_english' : '') + path_sub;
 
@@ -74,10 +79,14 @@ class Listen {
         this.#audio.addEventListener('timeupdate', () => this.update());
         this.#audio.addEventListener('seeked', () => {
             const t = this.#audio.currentTime;
+            const current = this.subs[this.index];
+            if (this.#mode === 'manual' && current && this.#audio.paused &&
+                Math.abs(t - current.end) < 0.001) return;
             const newIndex = this.subs.findIndex(
                 s => t >= s.start && t < s.end
             );
             if (newIndex !== -1) {
+                if (newIndex !== this.index) this.#resetRecognition();
                 this.index = newIndex;
                 this.updateBody();
             }
@@ -85,21 +94,87 @@ class Listen {
     }
 
     recognition(recognition, id=null) {
-        if (this.recognition_timer) {
-            clearTimeout(this.recognition_timer);
-        }
+        const speech = this.#activitySpeech;
+        if (!speech || !this.#activityRecording ||
+            speech.index !== this.index ||
+            typeof recognition !== 'string' || !recognition.trim()) return;
+
+        // EditorVoice may return its own ID or no ID at all.
+        // Reject stale IDs belonging to our own recognition sessions.
+        if (typeof id === 'string' && id.startsWith('listen-activity-') &&
+            id !== speech.token) return;
+
+        clearTimeout(this.recognition_timer);
         this.recognition_timer = setTimeout(() => {
-            this.setRecognition(recognition);
             this.recognition_timer = null;
+            if (this.#activitySpeech !== speech || !this.#activityRecording ||
+                speech.index !== this.index) return;
+            this.setRecognition(recognition);
         }, 500);
     }
 
     setRecognition(recognition) {
-        document.getElementById('listen-manual-input-record').value = recognition;
+        if (!this.#manualInputRecord || !this.#activityRecording ||
+            !this.subs[this.index]) return;
+
+        this.#manualInputRecord.value = recognition;
+        this.#checkSubtitleAnswer();
+    }
+
+    #normalizeSubtitleAnswer(text) {
+        return g_textNormalize(String(text)
+            .replace(/[‘’]/g, "'")
+            .replace(/[“”]/g, '"')
+            .replace(/\s+/g, ' ')
+            .trim());
+    }
+
+    #checkSubtitleAnswer() {
+        const field = this.#manualInputRecord;
+        const sub = this.subs[this.index];
+        if (!field) return false;
+
+        let correct = false;
+        if (this.#activityRecording && sub) {
+            // Remove WebVTT markup and decode HTML entities.
+            const decoder = document.createElement('textarea');
+            decoder.innerHTML = sub.text.replace(/<[^>]*>/g, '');
+            const expected = this.#normalizeSubtitleAnswer(decoder.value);
+            const actual = this.#normalizeSubtitleAnswer(field.value);
+            correct = Boolean(expected) && expected === actual;
+        }
+
+        field.style.backgroundColor = correct ? 'rgba(46, 160, 67, 0.18)' : '';
+        field.style.borderColor = correct ? '#2ea043' : '';
+
+        if (correct && typeof DailyActivity !== 'undefined') {
+            DailyActivity.addSubtitle(this.#activityBook, this.index);
+        }
+        return correct;
+    }
+
+    #resetRecognition() {
+        this.#activitySpeech = null;
+        clearTimeout(this.recognition_timer);
+        this.recognition_timer = null;
+        if (this.#manualInputRecord) {
+            this.#manualInputRecord.value = '';
+            this.#manualInputRecord.style.backgroundColor = '';
+            this.#manualInputRecord.style.borderColor = '';
+        }
     }
 
     micOn(micEl, id) {
         // Audio is recorded independently and stops automatically after silence.
+        if (this.#activityRecording && !this.#record.discardRecording && this.subs[this.index]) {
+            if (!this.#activitySpeech || this.#activitySpeech.index !== this.index) {
+                this.#resetRecognition();
+                this.#activitySpeech = {index: this.index, token: `listen-activity-${++this.#activityToken}`};
+            }
+            id = this.#activitySpeech.token;
+        } else {
+            this.#resetRecognition();
+        }
         this.#record.start();
         this.#editor_voice.micOn(micEl, id);
     }
@@ -108,6 +183,9 @@ class Listen {
         this.subs = await this.parseVTT(url);
         this.wordsLevel = getAllWordsLevels(this.textRaw);
         this.page = -1; // Сброс страницы при новой загрузке
+        if (this.#activityRecording && this.index === -1 && this.subs.length) {
+            this.index = 0;
+        }
         this.drawPage();
     }
  
@@ -408,6 +486,8 @@ class Listen {
 
         listen_mode_auto.addEventListener('change', (e) => {
             if (e.target.checked) { 
+                this.#activityRecording = false;
+                this.#resetRecognition();
                 this.#mode = "auto"; 
                 this.#manualBtnNext.style.display = 'none'; 
                 this.#manualBtnRepeat.style.display = 'none'; 
@@ -421,7 +501,9 @@ class Listen {
             }
         });
         listen_mode_manual.addEventListener('change', (e) => {
-            if (e.target.checked) { 
+            if (e.target.checked) {
+                this.#activityRecording = false;
+                this.#resetRecognition(); 
                 this.#mode = "manual"; 
                 this.#manualBtnNext.style.display = ''; 
                 this.#manualBtnRepeat.style.display = ''; 
@@ -440,8 +522,16 @@ class Listen {
             }
         });
         listen_mode_manual_record.addEventListener('change', (e) => {
-            if (e.target.checked) { 
-                this.#mode = "manual"; 
+            if (e.target.checked) {
+                this.#activityRecording = true;
+                this.#resetRecognition();
+                this.#mode = "manual";
+                if (this.index === -1 && this.subs.length) {
+                    const t = this.#audio.currentTime;
+                    const current = this.subs.findIndex(sub => t >= sub.start && t < sub.end);
+                    this.index = current === -1 ? 0 : current;
+                    this.updateBody();
+                } 
                 this.#manualBtnNext.style.display = ''; 
                 this.#manualBtnRepeat.style.display = ''; 
                 this.#manualBtnReplay.style.display = '';
@@ -470,8 +560,10 @@ class Listen {
                     record.discardRecording = true;
                     button.click();
                     setTimeout(() => {
-                        button.click();
-                        record.stop();
+                        if (this.#record === record && this.#activityRecording) {
+                            button.click();
+                            record.stop();
+                        }
                         record.discardRecording = false;
                     }, 500);
                 }
@@ -491,6 +583,7 @@ class Listen {
         manualBtnRepeat.style.display = 'none';
         manualBtnRepeat.addEventListener('click', () => {
             if (!this.subs.length) return;
+            this.#resetRecognition();
 
             if (this.#record) {
                 this.#record.destroy();
@@ -555,6 +648,7 @@ class Listen {
         manualBtnNext.style.display = 'none';
         manualBtnNext.addEventListener('click', () => {
             if (!this.subs.length) return;
+            this.#resetRecognition();
 
             if (this.#record) {
                 this.#record.destroy();
@@ -658,6 +752,13 @@ class Listen {
         manualInputRecord.style.display = 'none';
         container.appendChild(manualInputRecord);
         this.#manualInputRecord = manualInputRecord;
+        manualInputRecord.addEventListener('input', () => {
+            // Manual input supersedes any pending recognition result.
+            this.#activitySpeech = null;
+            clearTimeout(this.recognition_timer);
+            this.recognition_timer = null;
+            this.#checkSubtitleAnswer();
+        });
 
         //===========================================
         const styleTag = document.createElement('style');
@@ -934,9 +1035,3 @@ class Listen {
         });
     }
 }
-
-
-
-
-
-

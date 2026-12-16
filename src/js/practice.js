@@ -178,7 +178,14 @@ class Practice {
             return;
         }
 
+        if (this.#completed.has(this.#index_listen_and_write)) return;
+
         this.#completed.add(this.#index_listen_and_write);
+
+        if (typeof DailyActivity !== "undefined") {
+            DailyActivity.addGrammar();
+        }
+
         this.updateProgress();
     }
 

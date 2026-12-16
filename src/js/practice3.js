@@ -4,6 +4,7 @@ class Practice3 {
     #editor_voice = null;
     #editor_symbol = null;
     #record = null;
+    #activityCredited = false;
     current_index_data = 0;
     current_index_inner_data = 0;
     recognition_timer = null;
@@ -152,6 +153,9 @@ class Practice3 {
         this.#record = new Record(this.el_recorded_audio);
 
         this.check_id++;
+        this.#activityCredited = false;
+        clearTimeout(this.recognition_timer);
+        clearTimeout(this.input_timer);
         this.el_input.value = '';
         this.el_result_list.classList.remove('success-result');
         this.el_result_list.innerHTML = '';
@@ -176,6 +180,7 @@ class Practice3 {
         });
 
         this.el_input.addEventListener('input', () => {
+            const taskVersion = ++this.check_id;
             clearTimeout(this.input_timer);
             clearTimeout(idleTimer);
             clearTimeout(punctuationTimer);
@@ -188,11 +193,11 @@ class Practice3 {
                 if (/[.!?]$/.test(text)) {
                     punctuationTimer = setTimeout(() => {
                         clearTimeout(idleTimer);
-                        this.checkInput(text);
+                        if (taskVersion === this.check_id) this.checkInput(text);
                     }, 500);
                 } else {
                     idleTimer = setTimeout(() => {
-                        this.checkInput(text);
+                        if (taskVersion === this.check_id) this.checkInput(text);
                     }, 1000);
                 }
 
@@ -240,6 +245,10 @@ class Practice3 {
             }else{
                 this.el_result_list.innerHTML = `<li>Successfully</li>`;
                 this.el_result_list.classList.add('success-result');
+                if (!this.#activityCredited) {
+                    this.#activityCredited = true;
+                    if (typeof DailyActivity !== "undefined") DailyActivity.addGrammar();
+                }
                 /*setTimeout(async () => {
                     this.nextSentence();
                 }, 500);*/
