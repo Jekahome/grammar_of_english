@@ -851,6 +851,16 @@ const exercises_present_continuous_incorrect = [
     ["We're writeing invitations.", "We're writing invitations.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
     ["They're comeing downstairs.", "They're coming downstairs.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
     ["I'm giveing the baby a bath.", "I'm giving the baby a bath.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["She's danceing in the kitchen.", "She's dancing in the kitchen.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["I'm hopeing for good weather.", "I'm hoping for good weather.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["He's driveing to work.", "He's driving to work.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["They're haveing lunch now.", "They're having lunch now.", "Перед -ing немая конечная e удаляется.", "ing_final_e"],
+    ["She's closeing the window.", "She's closing the window.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["I'm useing my computer.", "I'm using my computer.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["He's smileing at the camera.", "He's smiling at the camera.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["We're moveing to a new house.", "We're moving to a new house.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["She's bakeing a cake.", "She's baking a cake.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
+    ["The bus is leaveing the station.", "The bus is leaving the station.", "Перед -ing немая конечная e обычно удаляется.", "ing_final_e"],
 
     // -ing: consonant doubling
     ["I'm runing to catch the bus.", "I'm running to catch the bus.", "В этой форме перед -ing последняя согласная удваивается.", "ing_doubling"],
@@ -862,11 +872,31 @@ const exercises_present_continuous_incorrect = [
     // -ing: ie → y
     ["He's lieing on the sofa.", "He's lying on the sofa.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
     ["She's tieing her shoes.", "She's tying her shoes.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["The boy is dieing his hair.", "The boy is dyeing his hair.", "Die превращается в dying, но dyeing — это форма глагола dye (красить). Для правила ie → y используем die → dying.", "ing_ie"],
+    ["I'm vieing for first place.", "I'm vying for first place.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["He is lieing in bed.", "He is lying in bed.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["She's tieing a ribbon around the box.", "She's tying a ribbon around the box.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["The dog is lieing near the door.", "The dog is lying near the door.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["I'm tieing my shoes now.", "I'm tying my shoes now.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["The man is lieing on the grass.", "The man is lying on the grass.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["She is dieing.", "She is dying.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["The plant is dieing without water.", "The plant is dying without water.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
+    ["He is lieing on the floor.", "He is lying on the floor.", "Перед -ing конечное ie заменяется на y.", "ing_ie"],
 
     // -ing: keep y
     ["I'm triing on a jacket.", "I'm trying on a jacket.", "Перед -ing буква y сохраняется.", "ing_y"],
     ["They're studing for a test.", "They're studying for a test.", "Перед -ing буква y сохраняется.", "ing_y"],
     ["We're enjoing the music.", "We're enjoying the music.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["She's plaing the piano.", "She's playing the piano.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["He's cryng because he's sad.", "He's crying because he's sad.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["I'm staing at home today.", "I'm staying at home today.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["They're carring the bags.", "They're carrying the bags.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["He's enjoyng the film.", "He's enjoying the film.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["She's tring to open the door.", "She's trying to open the door.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["We're buing some food.", "We're buying some food.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["He's studing English now.", "He's studying English now.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["The children are plaing in the garden.", "The children are playing in the garden.", "Перед -ing буква y сохраняется.", "ing_y"],
+    ["I'm hurring to catch the bus.", "I'm hurrying to catch the bus.", "Перед -ing буква y сохраняется.", "ing_y"],
 
     // Stative verbs
     ["I am knowing the answer.", "I know the answer.", "В данном значении глагол описывает состояние или свойство, а не происходящее действие. Используется Present Simple.", "stative_verb"],
@@ -1100,6 +1130,16 @@ const exercises_present_continuous_incorrect = [
     ["My dad is drives to the station.", "My dad is driving to the station.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
     ["The cat is sits on the chair.", "The cat is sitting on the chair.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
     ["Tom is plays the guitar.", "Tom is playing the guitar.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["She is writes an email.", "She is writing an email.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["He is watches TV.", "He is watching TV.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["My mum is makes dinner.", "My mum is making dinner.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["The baby is sleeps now.", "The baby is sleeping now.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["Peter is runs in the park.", "Peter is running in the park.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["She is cleans her room.", "She is cleaning her room.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["The dog is eats its food.", "The dog is eating its food.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["He is swims in the pool.", "He is swimming in the pool.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["Anna is studies English.", "Anna is studying English.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"],
+    ["My brother is plays football.", "My brother is playing football.", "После am/is/are в активном Present Continuous используется V-ing, а не форма Present Simple с -s.", "inflected_verb_after_be"]
 ];
 
 const present_continuous_error_labels = {

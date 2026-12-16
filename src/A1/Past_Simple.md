@@ -1098,17 +1098,47 @@ const exercises_past_simple_incorrect = [
     ["I likeed the food at that restaurant.", "I liked the food at that restaurant.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
     ["They arriveed at the hotel at ten.", "They arrived at the hotel at ten.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
     ["He decideed to stay at home.", "He decided to stay at home.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
-
+    ["She danceed at the party.", "She danced at the party.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["I useed my phone to take a photo.", "I used my phone to take a photo.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["He hopeed for good weather.", "He hoped for good weather.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["We moveed to a new house last year.", "We moved to a new house last year.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["She smileed when she saw me.", "She smiled when she saw me.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["They changeed their plans yesterday.", "They changed their plans yesterday.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["He phoneed his friend last night.", "He phoned his friend last night.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["I saveed the file on my computer.", "I saved the file on my computer.", "Если правильный глагол заканчивается на -e, добавляется только -d, а не -ed.", "past_spelling_final_e"],
+    ["We waitted for the bus.", "We waited for the bus.", "Wait не заканчивается на -e, поэтому к нему добавляется полное окончание -ed.", "past_spelling_final_e"],
+    ["She likked the new song.", "She liked the new song.", "Like заканчивается на -e, поэтому добавляется только -d. Конечная согласная k не удваивается.", "past_spelling_final_e"],
+    
     // Past spelling: consonant + y (4)
     ["She studyed English at school.", "She studied English at school.", "После согласной буквы конечная y заменяется на -ied.", "past_spelling_consonant_y"],
     ["I tryed a new dish yesterday.", "I tried a new dish yesterday.", "После согласной буквы конечная y заменяется на -ied.", "past_spelling_consonant_y"],
     ["He carryed my bag upstairs.", "He carried my bag upstairs.", "После согласной буквы конечная y заменяется на -ied.", "past_spelling_consonant_y"],
     ["The baby cryed last night.", "The baby cried last night.", "После согласной буквы конечная y заменяется на -ied.", "past_spelling_consonant_y"],
+    ["She cryed after the film.", "She cried after the film.", "После согласной буквы конечная y заменяется на -ied: cried.", "past_spelling_consonant_y"],
+    ["My father tryed to cook dinner.", "My father tried to cook dinner.", "После согласной буквы конечная y заменяется на -ied: tried.", "past_spelling_consonant_y"],
+    ["We studyed English yesterday.", "We studied English yesterday.", "После согласной буквы конечная y заменяется на -ied: studied.", "past_spelling_consonant_y"],
+    ["He carryed the box to the car.", "He carried the box to the car.", "После согласной буквы конечная y заменяется на -ied: carried.", "past_spelling_consonant_y"],
+    ["I tryed to open the door.", "I tried to open the door.", "После согласной буквы конечная y заменяется на -ied: tried.", "past_spelling_consonant_y"],
+    ["The boy cryed at night.", "The boy cried at night.", "После согласной буквы конечная y заменяется на -ied: cried.", "past_spelling_consonant_y"],
+    ["Anna studyed for her test.", "Anna studied for her test.", "После согласной буквы конечная y заменяется на -ied: studied.", "past_spelling_consonant_y"],
+    ["My mum carryed the bags home.", "My mum carried the bags home.", "После согласной буквы конечная y заменяется на -ied: carried.", "past_spelling_consonant_y"],
+    ["They tryed a new restaurant.", "They tried a new restaurant.", "После согласной буквы конечная y заменяется на -ied: tried.", "past_spelling_consonant_y"],
+    ["The little girl cryed for her mum.", "The little girl cried for her mum.", "После согласной буквы конечная y заменяется на -ied: cried.", "past_spelling_consonant_y"],
 
     // Past spelling: vowel + y (3)
     ["We plaied cards after lunch.", "We played cards after lunch.", "После гласной буквы конечная y сохраняется, добавляется -ed.", "past_spelling_vowel_y"],
     ["I enjoied the concert.", "I enjoyed the concert.", "После гласной буквы конечная y сохраняется, добавляется -ed.", "past_spelling_vowel_y"],
     ["They staied with friends in Paris.", "They stayed with friends in Paris.", "После гласной буквы конечная y сохраняется, добавляется -ed.", "past_spelling_vowel_y"],
+    ["She plaied tennis yesterday.", "She played tennis yesterday.", "После гласной буквы конечная y сохраняется, добавляется -ed: played.", "past_spelling_vowel_y"],
+    ["He enjoied his holiday.", "He enjoyed his holiday.", "После гласной буквы конечная y сохраняется, добавляется -ed: enjoyed.", "past_spelling_vowel_y"],
+    ["We staied at a hotel last night.", "We stayed at a hotel last night.", "После гласной буквы конечная y сохраняется, добавляется -ed: stayed.", "past_spelling_vowel_y"],
+    ["I plaied football with my friends.", "I played football with my friends.", "После гласной буквы конечная y сохраняется, добавляется -ed: played.", "past_spelling_vowel_y"],
+    ["My parents enjoied the film.", "My parents enjoyed the film.", "После гласной буквы конечная y сохраняется, добавляется -ed: enjoyed.", "past_spelling_vowel_y"],
+    ["Tom staied at home on Sunday.", "Tom stayed at home on Sunday.", "После гласной буквы конечная y сохраняется, добавляется -ed: stayed.", "past_spelling_vowel_y"],
+    ["They plaied games after school.", "They played games after school.", "После гласной буквы конечная y сохраняется, добавляется -ed: played.", "past_spelling_vowel_y"],
+    ["Anna enjoied the party.", "Anna enjoyed the party.", "После гласной буквы конечная y сохраняется, добавляется -ed: enjoyed.", "past_spelling_vowel_y"],
+    ["We staied with my uncle last week.", "We stayed with my uncle last week.", "После гласной буквы конечная y сохраняется, добавляется -ed: stayed.", "past_spelling_vowel_y"],
+    ["I enjoied the music at the party.", "I enjoyed the music at the party.", "После гласной буквы конечная y сохраняется, добавляется -ed: enjoyed.", "past_spelling_vowel_y"],
 
     // Past spelling: consonant doubling (5)
     ["The bus stoped near my house.", "The bus stopped near my house.", "У односложного глагола с одной гласной перед конечной согласной здесь требуется удвоение согласной перед -ed.", "past_spelling_doubling"],
@@ -1116,6 +1146,16 @@ const exercises_past_simple_incorrect = [
     ["She shoped for clothes on Saturday.", "She shopped for clothes on Saturday.", "У односложного глагола с одной гласной перед конечной согласной здесь требуется удвоение согласной перед -ed.", "past_spelling_doubling"],
     ["We bookked a room for two nights.", "We booked a room for two nights.", "Конечная согласная здесь не удваивается дополнительно перед -ed.", "past_spelling_doubling"],
     ["I misssed the last bus.", "I missed the last bus.", "Конечная согласная здесь не удваивается дополнительно перед -ed.", "past_spelling_doubling"],
+    ["He planed a trip for the summer.", "He planned a trip for the summer.", "В односложном глаголе с одной гласной перед конечной согласной здесь требуется удвоение согласной перед -ed.", "past_spelling_doubling"],
+    ["I stoped the car near the shop.", "I stopped the car near the shop.", "В односложном глаголе с одной гласной перед конечной согласной здесь требуется удвоение согласной перед -ed.", "past_spelling_doubling"],
+    ["They clapd their hands after the show.", "They clapped their hands after the show.", "В односложном глаголе с одной гласной перед конечной согласной здесь требуется удвоение согласной перед -ed.", "past_spelling_doubling"],
+    ["She grabed her bag and left.", "She grabbed her bag and left.", "В односложном глаголе с одной гласной перед конечной согласной здесь требуется удвоение согласной перед -ed.", "past_spelling_doubling"],
+    ["We swimmed in the pool yesterday.", "We swam in the pool yesterday.", "Swim — неправильный глагол. В Past Simple используется форма swam, без окончания -ed.", "past_spelling_doubling"],
+    ["He begined his work at nine.", "He began his work at nine.", "Begin — неправильный глагол. В Past Simple используется форма began, без окончания -ed.", "past_spelling_doubling"],
+    ["I travelld to London last year.", "I travelled to London last year.", "В британском английском конечная согласная удваивается в глаголах типа travel перед -ed. В американском английском обычно пишут traveled.", "past_spelling_doubling"],
+    ["She prefered tea to coffee.", "She preferred tea to coffee.", "В глаголе с ударением на последнем слоге конечная согласная удваивается перед -ed.", "past_spelling_doubling"],
+    ["He openend the window.", "He opened the window.", "В глаголе с безударным последним слогом конечная согласная обычно не удваивается перед -ed.", "past_spelling_doubling"],
+    ["We visitted our friends last weekend.", "We visited our friends last weekend.", "В глаголе с безударным последним слогом конечная согласная обычно не удваивается перед -ed.", "past_spelling_doubling"],
 
     // Do / does instead of did (5)
     ["Do you visit your parents last weekend?", "Did you visit your parents last weekend?", "Для вопроса или отрицания о завершённом прошлом с обычным глаголом нужна форма did / didn’t, а не do / does или don’t / doesn’t.", "present_auxiliary_in_past"],
@@ -1129,6 +1169,16 @@ const exercises_past_simple_incorrect = [
     ["She is ill last week.", "She was ill last week.", "Для состояния или местонахождения в завершённом прошлом нужна форма was, а не is.", "present_be_in_past"],
     ["They are in London three days ago.", "They were in London three days ago.", "Для состояния или местонахождения в завершённом прошлом нужна форма were, а не are.", "present_be_in_past"],
     ["It is very cold yesterday morning.", "It was very cold yesterday morning.", "Для состояния или местонахождения в завершённом прошлом нужна форма was, а не is.", "present_be_in_past"],
+    ["I am at school yesterday.", "I was at school yesterday.", "Для состояния или местонахождения в завершённом прошлом нужна форма was, а не am.", "present_be_in_past"],
+    ["My brother is tired last night.", "My brother was tired last night.", "Для состояния в завершённом прошлом с he, she, it используется was, а не is.", "present_be_in_past"],
+    ["We are at the park two hours ago.", "We were at the park two hours ago.", "Для местонахождения в завершённом прошлом с we используется were, а не are.", "present_be_in_past"],
+    ["You are very happy yesterday.", "You were very happy yesterday.", "Для состояния в завершённом прошлом с you используется were, а не are.", "present_be_in_past"],
+    ["My parents are at work yesterday morning.", "My parents were at work yesterday morning.", "Для местонахождения в завершённом прошлом с подлежащим во множественном числе используется were, а не are.", "present_be_in_past"],
+    ["The film is very good last night.", "The film was very good last night.", "Для описания в завершённом прошлом с существительным в единственном числе используется was, а не is.", "present_be_in_past"],
+    ["Anna and Tom are at home last Sunday.", "Anna and Tom were at home last Sunday.", "Для местонахождения в завершённом прошлом с несколькими людьми используется were, а не are.", "present_be_in_past"],
+    ["It is sunny yesterday afternoon.", "It was sunny yesterday afternoon.", "Для описания погоды в прошлом используется was, а не is.", "present_be_in_past"],
+    ["My dog is in the garden this morning.", "My dog was in the garden this morning.", "Если речь идёт о завершённом прошлом, с существительным в единственном числе используется was.", "present_be_in_past"],
+    ["The children are happy last weekend.", "The children were happy last weekend.", "Для описания состояния в завершённом прошлом с подлежащим во множественном числе используется were, а не are.", "present_be_in_past"]
 ];
 
 const past_simple_error_labels = {
