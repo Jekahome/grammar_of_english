@@ -1254,7 +1254,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
-                exercises: exercises_nouns_incorrect,
+                exercises: getRandomMix(exercises_nouns_incorrect),
                 error_labels: nouns_error_labels,
                 practice_id: "a1_singular_and_plural_nouns",
                 practice_title: "Singular and Plural Nouns"

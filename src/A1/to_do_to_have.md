@@ -1285,7 +1285,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
-                exercises: exercises_do_have_incorrect,
+                exercises: getRandomMix(exercises_do_have_incorrect),
                 error_labels: do_have_error_labels,
                 practice_id: "a1_do_have_have_got",
                 practice_title: "Do, Have, Have got"
