@@ -13,6 +13,7 @@ additional-css = ["theme/css/theme.css","theme/css/listen.css","theme/css/Garamo
 additional-js = [
     
     "src/js/general.js",
+    "src/js/language_skills.js",
     "src/js/grammar_access.js",
     "src/js/record.js",
     "src/js/practice.js",

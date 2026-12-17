@@ -18,9 +18,12 @@ class EditorVoice {
     static speechStart = false;
     static storeAudio = null;
     static isActivePractice3 = false;
+    static #skillEvidence = null;
 
-    speak(val){
+    speak(val, skillEvidence = null){
         const synth = window.speechSynthesis;
+        EditorVoice.#skillEvidence?.cancel();
+        EditorVoice.#skillEvidence = skillEvidence ?? null;
         synth.cancel();  // Останавливаем предыдущее воспроизведение
         // Создаём отдельный объект для каждого предложения
         const utterance = new SpeechSynthesisUtterance(val);
@@ -31,12 +34,17 @@ class EditorVoice {
             utterance.voice = this.#voice;
         }
         utterance.onstart = () => {
+            skillEvidence?.start();
             console.log('Speech started:', val);
         };
         utterance.onend = () => {
+            skillEvidence?.end();
+            if (EditorVoice.#skillEvidence === skillEvidence) EditorVoice.#skillEvidence = null;
             console.log('Speech finished:', val);
         };
         utterance.onerror = (event) => {
+            skillEvidence?.cancel();
+            if (EditorVoice.#skillEvidence === skillEvidence) EditorVoice.#skillEvidence = null;
             console.error('Speech error:', event.error, event);
         };
         synth.speak(utterance);            

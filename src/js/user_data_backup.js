@@ -1,6 +1,6 @@
 'use strict';
 
-// A portable backup of the three independent localStorage stores.
+// A portable backup of the independent localStorage stores.
 class UserDataBackup {
     static #object(value) {
         return value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -103,7 +103,8 @@ class UserDataBackup {
             exported_at: new Date().toISOString(),
             grammar_statistics: GrammarStatisticsStorage.getAll(),
             grammar_access: this.#validateAccess(rawAccess === null ? {version: 1, lessons: {}} : JSON.parse(rawAccess)),
-            daily_activity: this.#validateActivity(DailyActivity.getBackupData())
+            daily_activity: this.#validateActivity(DailyActivity.getBackupData()),
+            language_skills: LanguageSkills.getBackupData()
         };
     }
 
@@ -134,7 +135,12 @@ class UserDataBackup {
             [GrammarStatisticsStorage.storageKey, GrammarStatisticsStorage.validateData(data.grammar_statistics)],
             [GrammarAccess.storageKey, this.#validateAccess(data.grammar_access)],
             [DailyActivity.storageKey, this.#validateActivity(data.daily_activity)]
-        ].map(([key, value]) => [key, JSON.stringify(value)]);
+        ];
+        // Older v2 backups have no skills field; leave the existing skills untouched.
+        if (Object.hasOwn(data, 'language_skills')) {
+            entries.push([LanguageSkills.storageKey, LanguageSkills.validateData(data.language_skills)]);
+        }
+        for (const entry of entries) entry[1] = JSON.stringify(entry[1]);
         const previous = entries.map(([key]) => [key, localStorage.getItem(key)]);
         const written = [];
         try {
@@ -160,6 +166,9 @@ class UserDataBackup {
         // Same-tab localStorage writes do not fire a storage event.
         try { DailyActivity.refreshAfterImport(); } catch (error) { console.error(error); }
         try { GrammarAccess.refresh(); } catch (error) { console.error(error); }
+        if (Object.hasOwn(data, 'language_skills')) {
+            try { LanguageSkills.refreshAfterImport(); } catch (error) { console.error(error); }
+        }
         return {legacy: false};
     }
 }

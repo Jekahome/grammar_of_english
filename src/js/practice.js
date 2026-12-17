@@ -14,6 +14,7 @@ class Practice {
     #completed = new Set();
     #statisticsCallback = null;
     #show_word_puzzle = false;
+    #skills = null;
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[], editor_symbol}) {
         this.#el_listen_and_write = el_listen_and_write;
@@ -79,7 +80,7 @@ class Practice {
         let example = this.#exercises_listen_and_write[this.#index_listen_and_write];
 
         let origin = example[0];
-        this.#answer = g_textNormalize(origin);
+        this.#answer = g_textNormalize(origin);      
 
         let control = `
             <label>
@@ -111,9 +112,15 @@ class Practice {
             '.word-puzzle'
         );
         wordPuzzle.textContent = this.shuffleWords(origin);
+        this.#skills = LanguageSkills.begin({
+            field: this.#editor_symbol.inputElement,
+            prompt: () => LanguageSkills.visible(wordPuzzle) || LanguageSkills.visible(this.#el_exercise_control.querySelector('.text-span')),
+            listening: true
+        });
         puzzleCheckbox.addEventListener('change', (e) => {
             this.#show_word_puzzle = e.target.checked;
             wordPuzzle.hidden = !this.#show_word_puzzle;
+            this.#skills?.observe();
         });
 
   
@@ -129,6 +136,7 @@ class Practice {
         this.#el_exercise_control.querySelector(`.help-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
             // TODO: there is no reason to keep the logic of showing the tooltip in EditorVoice
             showClue(`clue-easy-${this.#el_exercise_control.id}-${this.#index_listen_and_write}`);
+            this.#skills?.observe();
         });
 
         this.#el_exercise_control.querySelector(`.next-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
@@ -157,7 +165,7 @@ class Practice {
     }
 
     playSentence(sentence) {
-        this.speak(sentence);
+        this.#editor_voice.speak(sentence, this.#skills?.audioEvidence());
     }
  
     nextSentence() {
@@ -184,6 +192,7 @@ class Practice {
 
         if (typeof DailyActivity !== "undefined") {
             DailyActivity.addGrammar();
+            this.#skills?.complete();
         }
 
         this.updateProgress();

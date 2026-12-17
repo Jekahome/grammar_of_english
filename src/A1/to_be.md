@@ -59,7 +59,7 @@
 
 Говорим о состоянии или качестве человека.
 
-**Vocabulary:** happy — счастливый; sad — грустный; ready — готовый; quiet — тихий; careful — осторожный; kind — добрый; strong — сильный; healthy — здоровый; free — свободный; busy — занятый; late — опоздавший.
+**Vocabulary:** `happy` — счастливый; `sad` — грустный; `ready` — готовый; `quiet` — тихий; `careful` — осторожный; `kind` — добрый; `strong` — сильный; `healthy` — здоровый; `free` — свободный; `busy` — занятый; `late` — опоздавший.
 
 - *I want **to be happy**. — Я хочу быть счастливым.*
 - *I need **to be ready**. — Мне нужно быть готовым.*
@@ -81,7 +81,7 @@
 
 ### To be + place (местоположение)
 
-**Vocabulary:** here — здесь; there — там; at home — дома; at work — на работе; at school — в школе; with you — с тобой; on time — вовремя; together — вместе.
+**Vocabulary:** `here` — здесь; `there` — там; `at home` — дома; `at work` — на работе; `at school` — в школе; `with you` — с тобой; `on time` — вовремя; `together` — вместе.
 
 - *I need **to be here**. — Мне нужно быть здесь.*
 - *I want **to be at home**. — Я хочу быть дома.*
@@ -97,7 +97,7 @@
 
 Правило не ограничивается глаголом `be`. Вместо него можно использовать другие глаголы в начальной форме.
 
-**Vocabulary:** want — хотеть; need — нуждаться, необходимо; hope — надеяться; try — стараться; plan — планировать; decide — решать; learn — учиться.
+**Vocabulary:** `want` — хотеть; `need` — нуждаться, необходимо; `hope` — надеяться; `try` — стараться; `plan` — планировать; `decide` — решать; `learn` — учиться.
 
 - *I want **to eat**. — Я хочу есть.*
 - *I need **to sleep**. — Мне нужно поспать.*
@@ -462,7 +462,7 @@ function checkAnswerBasicInfinitive(value){
 }
 function checkAnswerEverydayUsage(value){
     value = g_textNormalize(value);
-    return value==g_practice_basic_infinitive.getAnswer();
+    return value==g_practice_infinitive_everyday.getAnswer();
 }
 
 

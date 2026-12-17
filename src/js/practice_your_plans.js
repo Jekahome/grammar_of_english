@@ -14,6 +14,7 @@ class PracticeYourPlans {
     #exercises_listen_and_write = [];
     recognition_timer = null;
     #records = [];
+    #skills = [];
     static #microphoneInitialized = false;
 
     constructor({el_listen_and_write, el_exercise_control, exercises_listen_and_write=[]}) {
@@ -120,6 +121,7 @@ class PracticeYourPlans {
         const answer = this.#el_exercise_control.querySelector(`#answer-${question_number}-${this.#el_exercise_control.id}`);
         if (answer) {
             answer.value = recognition;
+            LanguageSkills.markSpeech(answer);
             this.#checkActivity();
         }
     }
@@ -135,7 +137,7 @@ class PracticeYourPlans {
             if (!field || !field.value.trim()) return;
         }
 
-        DailyActivity.addPlan(example[0]);
+        if (DailyActivity.addPlan(example[0])) this.#skills.forEach(attempt => attempt.complete());
     }
 
     genExercisesListenAndWrite(){
@@ -205,6 +207,10 @@ class PracticeYourPlans {
             `;
         
         this.#el_exercise_control.innerHTML = `<p>${control}</p>`;
+        this.#skills = Array.from({length: 5}, (_, i) => LanguageSkills.begin({
+            field: this.#el_exercise_control.querySelector(`#answer-${i + 1}-${this.#el_exercise_control.id}`),
+            prompt: () => LanguageSkills.visible(this.#el_exercise_control.querySelector(`.play-btn-${i + 1}-${this.#el_exercise_control.id}`))
+        }));
          
         // Each Record only receives its generated <audio> element.
         for (let n = 1; n <= 5; n++) {

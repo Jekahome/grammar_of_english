@@ -6477,6 +6477,10 @@ return input
     // 2. lowercase
     .toLowerCase()
 
+    // Обработка неоднозначного сокращения it's
+    .replace(/\bit's\s+been\b/g, 'it has been')
+    .replace(/\bit's\b/g, 'it is')
+
     // 3. раскрытие сокращений
     .replace(/\b[\w']+\b/g, word => contractions[word] || word)
     .replace(/[.—?!]/g, '')

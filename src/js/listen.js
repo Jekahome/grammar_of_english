@@ -23,6 +23,8 @@ class Listen {
     #activityRecording = false;
     #activitySpeech = null;
     #activityToken = 0;
+    #skills = null;
+    #skillsIndex = -1;
     static #microphoneInitialized = false;
     #savedRecordings = new Map();
     #downloadBtn = null;
@@ -76,6 +78,11 @@ class Listen {
             console.error("Listen: Элементы не найдены");
             return;
         }
+        LanguageSkills.watchMedia(this.#audio, () => {
+            const sub = this.subs[this.index];
+            const attempt = this.#skillsForSubtitle();
+            return sub && attempt ? {attempt, start: sub.start, end: sub.end} : null;
+        });
         this.#audio.addEventListener('timeupdate', () => this.update());
         this.#audio.addEventListener('seeked', () => {
             const t = this.#audio.currentTime;
@@ -91,6 +98,20 @@ class Listen {
                 this.updateBody();
             }
         });
+    }
+
+    #skillsForSubtitle() {
+        if (!this.#activityRecording || !this.#manualInputRecord || !this.subs[this.index]) {
+            this.#skills = null;
+            return null;
+        }
+        if (!this.#skills || this.#skillsIndex !== this.index) {
+            this.#skillsIndex = this.index;
+            const index = this.index;
+            this.#skills = LanguageSkills.begin({field: this.#manualInputRecord, listening: true,
+                prompt: () => LanguageSkills.visible(this.#subsDiv.querySelector(`.listen-line[data-index="${index}"]`))});
+        }
+        return this.#skills;
     }
 
     recognition(recognition, id=null) {
@@ -117,7 +138,9 @@ class Listen {
         if (!this.#manualInputRecord || !this.#activityRecording ||
             !this.subs[this.index]) return;
 
+        this.#skillsForSubtitle();
         this.#manualInputRecord.value = recognition;
+        LanguageSkills.markSpeech(this.#manualInputRecord);
         this.#checkSubtitleAnswer();
     }
 
@@ -148,7 +171,7 @@ class Listen {
         field.style.borderColor = correct ? '#2ea043' : '';
 
         if (correct && typeof DailyActivity !== 'undefined') {
-            DailyActivity.addSubtitle(this.#activityBook, this.index);
+            if (DailyActivity.addSubtitle(this.#activityBook, this.index)) this.#skillsForSubtitle()?.complete();
         }
         return correct;
     }
@@ -159,6 +182,7 @@ class Listen {
         this.recognition_timer = null;
         if (this.#manualInputRecord) {
             this.#manualInputRecord.value = '';
+            LanguageSkills.clearInput(this.#manualInputRecord);
             this.#manualInputRecord.style.backgroundColor = '';
             this.#manualInputRecord.style.borderColor = '';
         }
@@ -215,6 +239,7 @@ class Listen {
             this.drawPage();
         }
         this.highlight();
+        this.#skillsForSubtitle()?.observe();
         this.updateSubtitleTimeInfo();
     } 
 
@@ -235,6 +260,7 @@ class Listen {
 
         this.#subsDiv.innerHTML = html;
         if (this.index !== -1) this.highlight();
+        this.#skillsForSubtitle()?.observe();
     }
 
     highlightLevels(text) {
@@ -487,6 +513,7 @@ class Listen {
         listen_mode_auto.addEventListener('change', (e) => {
             if (e.target.checked) { 
                 this.#activityRecording = false;
+                this.#skills = null;
                 this.#resetRecognition();
                 this.#mode = "auto"; 
                 this.#manualBtnNext.style.display = 'none'; 
@@ -503,6 +530,7 @@ class Listen {
         listen_mode_manual.addEventListener('change', (e) => {
             if (e.target.checked) {
                 this.#activityRecording = false;
+                this.#skills = null;
                 this.#resetRecognition(); 
                 this.#mode = "manual"; 
                 this.#manualBtnNext.style.display = ''; 
@@ -540,6 +568,7 @@ class Listen {
                 this.#manualBtnRecordSave.style.display = '';
                 this.#downloadBtn.style.display = '';
                 this.#manualInputRecord.style.display = '';
+                this.#skillsForSubtitle()?.observe();
                 this.#manualRecordedAudio.style.display = '';
                 this.#manualControls.style.cssText = `
                     display: flex;
@@ -769,6 +798,7 @@ class Listen {
             clearTimeout(this.#timer_css_editor);
             this.#timer_css_editor = setTimeout(() => {
                 styleTag.textContent = listen_css_editor.value; // Применяем CSS
+                this.#skillsForSubtitle()?.observe();
             }, 200);
         });
 

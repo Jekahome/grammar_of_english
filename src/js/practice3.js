@@ -5,6 +5,7 @@ class Practice3 {
     #editor_symbol = null;
     #record = null;
     #activityCredited = false;
+    #skills = null;
     current_index_data = 0;
     current_index_inner_data = 0;
     recognition_timer = null;
@@ -50,6 +51,7 @@ class Practice3 {
         }
         this.recognition_timer = setTimeout(() => {
             this.el_input.value = this.capitalize(recognition) + '.';
+            LanguageSkills.markSpeech(this.el_input);
             this.el_input.dispatchEvent(new Event('input'));
             this.recognition_timer = null;
         }, 500);
@@ -168,6 +170,8 @@ class Practice3 {
         this.el_make_help.innerHTML = this.getTask();
         this.el_make_clue.innerHTML = this.getClue();
         this.el_make_picture.src = this.getImage();
+        this.#skills = LanguageSkills.begin({field: this.el_input,
+            prompt: () => LanguageSkills.visible(this.el_make_help) || LanguageSkills.visible(this.el_make_clue)});
     }
 
     bindInput() {
@@ -247,7 +251,10 @@ class Practice3 {
                 this.el_result_list.classList.add('success-result');
                 if (!this.#activityCredited) {
                     this.#activityCredited = true;
-                    if (typeof DailyActivity !== "undefined") DailyActivity.addGrammar();
+                    if (typeof DailyActivity !== "undefined") {
+                        DailyActivity.addGrammar();
+                        this.#skills?.complete();
+                    }
                 }
                 /*setTimeout(async () => {
                     this.nextSentence();

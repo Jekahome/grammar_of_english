@@ -7,6 +7,7 @@ class Practice2 {
     #elProgressBar = null;
     #elProgressText = null;
     #validationVersion = 0;
+    #skills = null;
 
     el_make_control = null;
     el_make_input = null;
@@ -140,6 +141,12 @@ class Practice2 {
         );
 
         this.bindInput();
+        this.#beginSkills();
+    }
+
+    #beginSkills() {
+        this.#skills = LanguageSkills.begin({field: this.el_input,
+            prompt: () => LanguageSkills.visible(this.el_make_help) || LanguageSkills.visible(this.el_make_clue)});
     }
 
     getTask() {
@@ -175,6 +182,7 @@ class Practice2 {
         // Display next unfinished exercise.
         this.el_make_help.innerHTML = this.getTask();
         this.el_make_clue.innerHTML = this.getClue();
+        this.#beginSkills();
 
         this.el_input.focus();
     }
@@ -230,6 +238,7 @@ class Practice2 {
                 ? text
                 : text + '.';
 
+            LanguageSkills.markSpeech(this.el_input);
             this.el_input.dispatchEvent(new Event('input'));
         }, 500);
     }
@@ -377,6 +386,7 @@ class Practice2 {
 
         if (typeof DailyActivity !== "undefined") {
             DailyActivity.addGrammar();
+            this.#skills?.complete();
         }
 
         this.updateProgress();

@@ -6,6 +6,7 @@ class PracticeWordsAssociations {
     #el_menu_words = null;
     #el_pixel = null;
     #editor_voice = null;
+    #skills = null;
     #results = [];
  
     #editor_symbol = null;
@@ -37,8 +38,9 @@ class PracticeWordsAssociations {
          if (this.recognition_timer) {
             clearTimeout(this.recognition_timer);
         }
+        const attempt = this.#skills;
         this.recognition_timer = setTimeout(() => {
-            this.setRecognition(recognition);
+            if (attempt === this.#skills) this.setRecognition(recognition);
             this.recognition_timer = null;  
         }, 500); 
     }
@@ -205,6 +207,13 @@ class PracticeWordsAssociations {
         `;
         
         this.#el_exercise_control.innerHTML = `<p>${control}</p>`;
+        this.#skills = LanguageSkills.begin({
+            field: this.#editor_symbol.inputElement,
+            prompt: () => LanguageSkills.visible(this.#el_exercise_control.querySelector('.word-help')),
+            reading: () => LanguageSkills.visible(this.#el_exercise_control.querySelector('.word-help')) || LanguageSkills.visible(this.#el_exercise_control.querySelector('#quiz_associations')) || LanguageSkills.visible(this.#el_exercise_control.querySelector('.text-span')),
+            blocked: () => LanguageSkills.visible(this.#el_exercise_control.querySelector('.text-span')),
+            listening: true, word: true
+        });
         
         this.#el_exercise_control.querySelector(`.play-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
             this.playSentence(associations);
@@ -213,6 +222,7 @@ class PracticeWordsAssociations {
         this.#el_exercise_control.querySelector(`.help-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
            // TODO: there is no reason to keep the logic of showing the tooltip in EditorVoice
            showClue(`clue-easy-${this.#el_exercise_control.id}-${this.#index_listen_and_write}`);// from EditorVoice
+           this.#skills?.observe();
         });
         
         this.#el_exercise_control.querySelector(`.next-btn-${this.#el_exercise_control.id}`).addEventListener('click', () => {
@@ -237,6 +247,7 @@ class PracticeWordsAssociations {
                 this.#results[this.#index_listen_and_write] += 1;
                 if (typeof DailyActivity !== "undefined") {
                     DailyActivity.addWord("associations");
+                    this.#skills?.complete();
                 }
             } else {
                 e.target.classList.add('error');
@@ -249,7 +260,7 @@ class PracticeWordsAssociations {
     }
 
     playSentence(sentence){
-        this.speak(sentence);
+        this.#editor_voice.speak(sentence, this.#skills?.audioEvidence());
     }
  
     nextSentence(){
@@ -344,6 +355,7 @@ class PracticeWordsAssociations {
 
             if (help) {
                 help.hidden = !this.#show_help;
+                this.#skills?.observe();
             }
         });
     }
@@ -433,4 +445,3 @@ class PracticeWordsAssociations {
         );
     }
 }
-

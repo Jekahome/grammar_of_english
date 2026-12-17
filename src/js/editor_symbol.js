@@ -13,6 +13,8 @@ class EditorSymbol {
         this.#callback = callback;
         this.#id = this.#id + `_${crypto.randomUUID()}`;
     }
+    get inputElement() { return this.#elEditorText; }
+
     attachCallback(callback_practice){
         this.#callback_practice = callback_practice;
     }
@@ -29,6 +31,7 @@ class EditorSymbol {
             this.#elEditorText.classList.remove('on');
             this.#elEditorText.classList.add('error');
         }
+        if (typeof LanguageSkills !== "undefined") LanguageSkills.noteInputResult(this.#elEditorText, result);
         if (this.#callback_practice){
             this.#callback_practice(result);
         }
@@ -36,6 +39,7 @@ class EditorSymbol {
 
     clearEditor() {
         this.#elEditorText.value = '';
+        if (typeof LanguageSkills !== 'undefined') LanguageSkills.clearInput(this.#elEditorText);
         this.#currentText = '';
         this.#elEditorText.classList.remove('on', 'error');
         this.#elEditorText.focus();
@@ -57,6 +61,7 @@ class EditorSymbol {
     setRecognition(text){
         if (text && this.isAllowedSentence(text)) {
             this.#currentText = text;
+            if (typeof LanguageSkills !== "undefined") LanguageSkills.markSpeech(this.#elEditorText, text);
             this.renderText(this.#currentText);
                 
         } else {
