@@ -59,13 +59,13 @@ class GrammarStatistics {
             const file = this.#input.files[0];
             this.#input.value = '';
             if (!file || this.#busy) return;
-            if (!confirm('Replace your current statistics with this JSON file?')) return;
+            if (!confirm('Replace the saved data included in this backup? A full backup replaces statistics, course progress and daily activity. An old statistics-only file replaces statistics only.')) return;
             this.#busy = true;
             this.#buttons.forEach(button => button.disabled = true);
             try {
-                await GrammarStatisticsStorage.importJSON(file);
+                const result = await UserDataBackup.importJSON(file);
                 this.refresh();
-                this.#message('Statistics imported.');
+                this.#message(result.legacy ? 'Statistics imported. Course progress and activity unchanged.' : 'Backup imported.');
             } catch (error) {
                 this.#message('Import failed: ' + error.message, true);
             } finally {
@@ -75,12 +75,12 @@ class GrammarStatistics {
         });
         toolbar.append(
             this.#button('Export JSON', () => {
-                try { GrammarStatisticsStorage.exportJSON(); this.#message('Export requested.'); }
+                try { UserDataBackup.exportJSON(); this.#message('Export requested.'); }
                 catch (error) { this.#message('Export failed: ' + error.message, true); }
             }),
             this.#button('Import JSON', () => this.#input.click()),
             this.#button('Reset statistics', () => {
-                if (!confirm('Delete all saved Correct vs. Incorrect statistics? This cannot be undone without a backup.')) return;
+                if (!confirm('Delete all saved Correct vs. Incorrect statistics? Course progress and daily activity will be preserved.')) return;
                 try { GrammarStatisticsStorage.reset(); this.refresh(); this.#message('Statistics reset.'); }
                 catch (error) { this.#message('Reset failed: ' + error.message, true); }
             }),

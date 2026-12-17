@@ -104,6 +104,19 @@ class DailyActivity {
         window.dispatchEvent(new Event(this.eventName));
     }
 
+    // Export the normalized state, including history, rollover and session fallback.
+    static getBackupData() {
+        const data = this.#read();
+        data.history[data.date] = this.#snapshot(data);
+        return data;
+    }
+
+    // Called only after all imported stores have been saved successfully.
+    static refreshAfterImport() {
+        this.#fallback = null;
+        window.dispatchEvent(new Event(this.eventName));
+    }
+
     static getToday() {
         const {date, goals, counts} = this.#read();
         return this.#summarize(date, goals, counts);

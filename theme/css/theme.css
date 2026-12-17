@@ -378,3 +378,29 @@ a[data-ga-status="locked"]::before { content: '🔒 '; font-size: .85em; }
 a[data-ga-status="completed"]::before { content: '✓ '; color: #35965a; font-weight: bold; }
 .pci-course-repeat { margin-top: .5rem; }
 .pci-course-repeat[hidden] { display: none !important; }
+
+
+/* daily-joke */
+.daily-joke {
+    background-color: #faf4e5;
+    color: #382d20;
+    border: 1px solid #d8c49b;
+    border-left: 4px solid #b89a5e;
+    border-radius: 8px;
+    padding: 24px;
+    margin: 16px 0;
+    font-family: Georgia, serif;
+    font-size: 1.2em;
+    font-style: italic;
+    line-height: 1.8;
+    white-space: pre-wrap;
+}
+/* Dark mdBook themes */
+.navy .daily-joke,
+.coal .daily-joke,
+.ayu .daily-joke {
+    background-color: #302b22;
+    color: #e8dcc5;
+    border-color: #66583d;
+    border-left-color: #b89a5e;
+}

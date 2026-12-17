@@ -43,6 +43,9 @@ additional-js = [
     "src/js/grammar_statistics.js",
     "src/js/grammar_statistics_analyzer.js",
     "src/js/daily_activity.js",
+    "src/js/british_jokes.js",
+    "src/js/daily_reward.js",
+    "src/js/user_data_backup.js"
     
 ]
 

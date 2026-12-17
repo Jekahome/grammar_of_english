@@ -58,6 +58,10 @@ class GrammarStatisticsStorage {
         return clean;
     }
 
+    static get storageKey() { return this.#key; }
+
+    static validateData(data) { return this.#validate(data); }
+
     static getAll() {
         const raw = localStorage.getItem(this.#key);
         return raw === null ? this.#empty() : this.#validate(JSON.parse(raw));
@@ -125,24 +129,3 @@ class GrammarStatisticsStorage {
         localStorage.removeItem(this.#key);
     }
 }
-/*
-Получить всю статистику:
-
-```
-const statistics = GrammarStatisticsStorage.getAll();
-
-console.log(statistics);
-```
-
-Экспортировать: (Браузер скачает файл grammar-statistics.json.)
-```
-GrammarStatisticsStorage.exportJSON();
-```
-
-
-Импортировать:
-```
-await GrammarStatisticsStorage.importJSON(file);
-```
-
-*/
