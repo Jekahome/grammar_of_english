@@ -247,8 +247,7 @@ class PracticeCorrectIncorrect {
         if (!this.#mic) return;
         const row = this.#mic;
         this.#mic = null;
-        // EditorVoice.micOn is assumed to toggle an active microphone.
-        this.#editor_voice.micOn(row.mic, row.token);
+        this.#editor_voice.stopMic(row.mic);
     }
 
     recognition(result, id = null) {

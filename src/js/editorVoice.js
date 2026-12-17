@@ -62,7 +62,17 @@ class EditorVoice {
             EditorVoice.recognizer.stop();
         }
     }
- 
+     
+    stopMic(micEl) {
+        if (EditorVoice.activeMicEl !== micEl) return;
+
+        if (EditorVoice.speechStart) {
+            EditorVoice.recognizer.stop();
+        }
+
+        micEl.style.backgroundColor = '';
+    }
+    
     #setVoice(lang = "en-US") {
         const voices = EditorVoice.synth.getVoices();
         this.#voice =
