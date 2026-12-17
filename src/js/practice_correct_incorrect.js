@@ -72,9 +72,20 @@ class PracticeCorrectIncorrect {
         this.buildInterface();
         this.#saveCourseProgress();
         if (this.isCompleted()) {
+            this.#checked = true;
+
+            for (const item of this.getNextItems(true)) {
+                this.buildRow(item);
+            }
+
+            for (const row of this.#rows) {
+                row.checkbox.disabled = true;
+                row.answer.readOnly = true;
+                row.mic.disabled = true;
+            }
+
             this.#check.disabled = true;
             this.#next.disabled = true;
-            this.#list.textContent = 'Completed. You can practise again whenever you want.';
             this.updateProgress();
         } else {
             this.nextSentence();
@@ -132,8 +143,13 @@ class PracticeCorrectIncorrect {
     }
 
     // Prioritise unfinished items; use completed items as fillers only.
-    getNextItems() {
-        const pending = this.shuffle(this.#items.filter(item => !this.#completed.has(item.id)));
+    getNextItems(showCompleted = false) {
+        const pending = this.shuffle(
+            this.#items.filter(item =>
+                showCompleted || !this.#completed.has(item.id)
+            )
+        );
+
         if (!pending.length) return [];
 
         const goodCount = Math.random() < 0.5 ? 2 : 3;
