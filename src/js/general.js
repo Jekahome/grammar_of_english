@@ -6483,7 +6483,7 @@ return input
 
     // 3. раскрытие сокращений
     .replace(/\b[\w']+\b/g, word => contractions[word] || word)
-    .replace(/[.—?!]/g, '')
+    .replace(/[.,—?!;:]/g, '')
     // 4. схлопывание пробелов
     .replace(/\s+/g, " ")
     .trim();
