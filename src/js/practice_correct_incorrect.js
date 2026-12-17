@@ -233,11 +233,16 @@ class PracticeCorrectIncorrect {
 
     micOn(row) {
         if (this.#checked) return;
-        if (this.#mic === row) {
-            // Same toggle convention as the existing Practice class.
+
+        if (
+            this.#mic === row &&
+            EditorVoice.speechStart &&
+            EditorVoice.activeMicEl === row.mic
+        ) {
             this.stopMicrophone();
             return;
         }
+
         this.stopMicrophone();
         this.#mic = row;
         this.#editor_voice.micOn(row.mic, row.token);
