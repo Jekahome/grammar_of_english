@@ -10,13 +10,13 @@
 [Как произносить слово that, звук ð, th](https://www.youtube.com/shorts/uYBm4T9bWGI)
 
 <video width="400" controls volume="0.3" class="quiet-loop">
-  <source src="/sources/that.mp4" type="video/mp4">
+  <source data-src="/sources/that.mp4" type="video/mp4">
 </video>
 
 Как произносят сочетания TH носители языка ([englishbad: Th](https://www.youtube.com/watch?v=w5ZhhGQrAwE))
 
 <video width="400" controls volume="0.3" class="quiet-loop">
-  <source src="/sources/englishbad_th.mp4" type="video/mp4">
+  <source data-src="/sources/englishbad_th.mp4" type="video/mp4">
 </video>
  
 Тренировка: слушать и повторять
@@ -24,11 +24,11 @@
 * They gather. Those other. This brother. These mothers. That feather.
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/th_pronouns.mp3" type="audio/mpeg">
+    <source data-src="/sources/th_pronouns.mp3" type="audio/mpeg">
   </audio>
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/th_pronouns_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/th_pronouns_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 <details>
@@ -50,11 +50,11 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/than_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/than_google.mp3" type="audio/mpeg">
   </audio>
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/than_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/than_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
   ```
@@ -64,11 +64,11 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/that_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/that_google.mp3" type="audio/mpeg">
   </audio>
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/that_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/that_tophonetics.mp3" type="audio/mpeg">
   </audio>
   
   ```
@@ -78,11 +78,11 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/father_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/father_google.mp3" type="audio/mpeg">
   </audio>
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/father_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/father_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -96,11 +96,11 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/them_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/them_google.mp3" type="audio/mpeg">
   </audio>
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/them_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/them_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -113,12 +113,12 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/this_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/this_google.mp3" type="audio/mpeg">
   </audio>
 
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/this_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/this_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -132,12 +132,12 @@
   ```
  
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/other_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/other_google.mp3" type="audio/mpeg">
   </audio>
 
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/other_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/other_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -152,12 +152,12 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/thus_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/thus_google.mp3" type="audio/mpeg">
   </audio>
 
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/thus_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/thus_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -175,12 +175,12 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/clothe_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/clothe_google.mp3" type="audio/mpeg">
   </audio>
 
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/clothe_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/clothe_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -200,12 +200,12 @@
   ```
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/farther_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/farther_google.mp3" type="audio/mpeg">
   </audio>
 
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/farther_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/farther_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -223,12 +223,12 @@
   All paths lead to Rome. — Все пути ведут в Рим.
   ```
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/mouths_google.mp3" type="audio/mpeg">
+    <source data-src="/sources/mouths_google.mp3" type="audio/mpeg">
   </audio>
 
 
   <audio controls loop volume="0.3" class="quiet-loop">
-    <source src="/sources/mouths_tophonetics.mp3" type="audio/mpeg">
+    <source data-src="/sources/mouths_tophonetics.mp3" type="audio/mpeg">
   </audio>
 
 
@@ -277,7 +277,7 @@
 **Прослушать текст со звонким звуком $[\eth]$ и посчитать его количество:**
 
 <audio controls loop volume="0.3" class="quiet-loop">
-  <source src="/sources/the_ringing_sound_of_th_google.mp3" type="audio/mpeg">
+  <source data-src="/sources/the_ringing_sound_of_th_google.mp3" type="audio/mpeg">
 </audio>
 
 <details>
@@ -374,7 +374,7 @@ Do you need anything else? — Вам нужно что-нибудь еще?
 ```
 
 <audio controls loop volume="0.3" class="quiet-loop">
-  <source src="/sources/dull_sound_th.mp3" type="audio/mpeg">
+  <source data-src="/sources/dull_sound_th.mp3" type="audio/mpeg">
 </audio>
  
 

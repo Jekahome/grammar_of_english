@@ -2,17 +2,24 @@
 window.globalScriptReady = new Promise(resolve => {
     document.addEventListener('DOMContentLoaded', async () => {
         document.querySelectorAll('.quiet-loop').forEach(function(audio) {
-          audio.volume = 0.2;
-          audio.loop = true;
+            audio.volume = 0.2;
+            audio.loop = true;
 
-          const isGithub = window.location.hostname.includes('github.io');
-          const base = isGithub ? '/grammar_of_english' : '';
-          const source = audio.querySelector('source');
-          if (source) {
-            const originalSrc = source.getAttribute('src');
-            source.src = base + originalSrc;
-            audio.load();
-          }
+            const isGithub = window.location.hostname.includes('github.io');
+            const base = isGithub ? '/grammar_of_english' : '';
+            const source = audio.querySelector('source');
+            if (source) {
+                const originalSrc =
+                    source.dataset.src ?? source.getAttribute('src');
+
+                if (originalSrc) {
+                    source.src = originalSrc.startsWith('/sources/')
+                        ? base + originalSrc
+                        : originalSrc;
+
+                    audio.load();
+                }
+            }
         });
         resolve();
     });
