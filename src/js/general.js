@@ -23,8 +23,12 @@ document.addEventListener('keydown', function(e) {
     if ((e.key === 's' || e.key === 'S' || e.key === 'ы' || e.key === '/') && !e.ctrlKey && !e.metaKey) {
         e.stopImmediatePropagation();
     }
+  
     if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !e.ctrlKey && !e.metaKey) {
         e.stopImmediatePropagation();
+        
+        if (document.getElementById('listen-mode-manual-record')?.checked) return;
+
         if (e.key === 'ArrowLeft') document.getElementById('listen-manual-repeat')?.click();
         if (e.key === 'ArrowRight') document.getElementById('listen-manual-next')?.click();
     }
@@ -6539,7 +6543,7 @@ return g_digitsToWords(input.normalize("NFKC"))
 
     // 3. раскрытие сокращений
     .replace(/\b[\w']+\b/g, word => contractions[word] || word)
-    .replace(/[.,—?!;:]/g, '')
+    .replace(/[.,—?!;:"“”„‟«»]/g, '')
     // 4. схлопывание пробелов
     .replace(/\s+/g, " ")
     .trim();

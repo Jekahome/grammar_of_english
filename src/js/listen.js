@@ -654,6 +654,8 @@ class Listen {
         this.#manualBtnReplay = manualBtnReplay;
 
         document.addEventListener('keydown', (event) => {
+            if (this.#activityRecording) return;
+       
             if (event.code !== 'ArrowUp' && event.code !== 'ArrowDown') return;
             if (event.repeat) return;
 
