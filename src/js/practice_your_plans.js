@@ -168,35 +168,35 @@ class PracticeYourPlans {
         let control = `
             Use the verb <b><i>"${origin}"</i></b> with the nouns:<br> ${nouns.join(", ")}<br><br>
              
-            <span class="icon play-btn-1-${this.#el_exercise_control.id}">${g_icons.listen} (What are you doing now?) </span></br></br>
+            <span class="icon play-btn-1-${this.#el_exercise_control.id}">${g_icons.listen} <b>What are you doing now?</b> </span></br></br>
             <span class="icon help-btn-1-${this.#el_exercise_control.id}">${g_icons.help} </span> For example: <i>${question_1[1]}</i>
             <span class="text-span" id="clue-easy-1-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> (для формы ${question_1[0]})</span></br></br>
             <span class="icon mic-btn-1-${this.#el_exercise_control.id}">${g_icons.mic} say </span></br><br>
             <textarea name="answer" id="answer-1-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-1-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-2-${this.#el_exercise_control.id}">${g_icons.listen} (What do you usually do every day?) </span></br></br>
+            <span class="icon play-btn-2-${this.#el_exercise_control.id}">${g_icons.listen} <b>What do you usually do every day?</b> </span></br></br>
             <span class="icon help-btn-2-${this.#el_exercise_control.id}">${g_icons.help} </span> For example: <i>${question_2[1]}</i>
             <span class="text-span" id="clue-easy-2-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> (для формы ${question_2[0]})</span></br></br>
             <span class="icon mic-btn-2-${this.#el_exercise_control.id}">${g_icons.mic} say </span></br><br>
             <textarea name="answer" id="answer-2-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-2-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-3-${this.#el_exercise_control.id}">${g_icons.listen} (What did you do yesterday?) </span></br></br>
+            <span class="icon play-btn-3-${this.#el_exercise_control.id}">${g_icons.listen} <b>What did you do yesterday?</b> </span></br></br>
             <span class="icon help-btn-3-${this.#el_exercise_control.id}">${g_icons.help} </span> For example: <i>${question_3[1]}</i>
             <span class="text-span" id="clue-easy-3-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> для формы (${question_3[0]})</span></br></br>
             <span class="icon mic-btn-3-${this.#el_exercise_control.id}">${g_icons.mic} say </span></br><br>
             <textarea name="answer" id="answer-3-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-3-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-4-${this.#el_exercise_control.id}">${g_icons.listen} (What are you going to do tomorrow?) </span></br></br>
+            <span class="icon play-btn-4-${this.#el_exercise_control.id}">${g_icons.listen} <b>What are you going to do tomorrow?</b> </span></br></br>
             <span class="icon help-btn-4-${this.#el_exercise_control.id}">${g_icons.help} </span> For example: <i>${question_4[1]}</i>
             <span class="text-span" id="clue-easy-4-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> для формы (${question_4[0]})</span></br></br>
             <span class="icon mic-btn-4-${this.#el_exercise_control.id}">${g_icons.mic} say </span></br><br>
             <textarea name="answer" id="answer-4-${this.#el_exercise_control.id}" style="width: 100%; min-height: 60px; resize: none;" placeholder="Write your answer in English. Use a browser extension to check grammar." lang="en" spellcheck="true" rows="4"></textarea></br>
             <audio id="recorded-audio-4-${this.#el_exercise_control.id}" controls style="display:none; width:100%;"></audio>
             <hr></br>
-            <span class="icon play-btn-5-${this.#el_exercise_control.id}">${g_icons.listen} What are your plans for today?) </span></br></br>
+            <span class="icon play-btn-5-${this.#el_exercise_control.id}">${g_icons.listen} <b>What are your plans for today?</b> </span></br></br>
             <span class="icon help-btn-5-${this.#el_exercise_control.id}">${g_icons.help} </span> For example: <i>${question_5[1]}</i>
             <span class="text-span" id="clue-easy-5-${this.#el_exercise_control.id}-${this.#index_listen_and_write}"><b>${translate}</b> для формы (${question_5[0]})</span></br></br>
             <span class="icon mic-btn-5-${this.#el_exercise_control.id}">${g_icons.mic} say </span></br><br>
