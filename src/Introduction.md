@@ -132,6 +132,11 @@ That young man is wearing brown trousers.
 
 После того как вы освоитесь с конструкцией предложений, вы начнете сами их составлять, комбинируя словосочетания.
 
+Или проговаривать такие примеры ([Ann Chegosheva | про английский](https://www.youtube.com/watch?v=o3BbVwxCNIQ&t=57s)) по схеме вопросов: 
+* *Who? (кто?) ->  What do...? (делает что?) -> Where? (где?) -> When? (когда?) -> Why? (зачем? почему?)*
+* *Tom (who) plays football (what) in the park (where) on Saturdays (when) to stay fit (why). — Том играет в футбол в парке по субботам, чтобы оставаться в форме.*
+* *My sister drinks coffee at home every morning to wake up. — Моя сестра пьёт кофе дома каждое утро, чтобы проснуться.*
+
 ### *#4 New word*
 
 [Учи Язык Эффективно: Одно выражение вместо 100 повторений: как перевести слова в актив](https://youtu.be/N2Rw0EYDhzs?is=9QV0YBQvjO17yD8t)
