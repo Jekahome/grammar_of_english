@@ -6422,6 +6422,63 @@ const words_c2 = [
 ];
 
 //---------------------------------------------------------------------------
+
+// Преобразование числа (целого) в английские слова
+function g_numberToEnglishWords(num) {
+    if (num === 0) return 'zero';
+
+    const ones = ['', 'one', 'two', 'three', 'four', 'five', 'six', 'seven',
+                  'eight', 'nine', 'ten', 'eleven', 'twelve', 'thirteen',
+                  'fourteen', 'fifteen', 'sixteen', 'seventeen', 'eighteen', 'nineteen'];
+    const tens = ['', '', 'twenty', 'thirty', 'forty', 'fifty', 'sixty',
+                  'seventy', 'eighty', 'ninety'];
+    const scales = ['', 'thousand', 'million', 'billion', 'trillion'];
+
+    function belowThousand(n) {
+        let str = '';
+        if (n >= 100) {
+            str += ones[Math.floor(n / 100)] + ' hundred';
+            n %= 100;
+            if (n > 0) str += ' ';
+        }
+        if (n >= 20) {
+            str += tens[Math.floor(n / 10)];
+            n %= 10;
+            if (n > 0) str += '-' + ones[n];
+        } else if (n > 0) {
+            str += ones[n];
+        }
+        return str;
+    }
+
+    // Разбиваем число на группы по 3 цифры
+    const groups = [];
+    let n = Math.abs(num);
+    while (n > 0) {
+        groups.push(n % 1000);
+        n = Math.floor(n / 1000);
+    }
+
+    const parts = [];
+    for (let i = groups.length - 1; i >= 0; i--) {
+        if (groups[i] === 0) continue;
+        let part = belowThousand(groups[i]);
+        if (scales[i]) part += ' ' + scales[i];
+        parts.push(part);
+    }
+
+    let result = parts.join(' ');
+    if (num < 0) result = 'minus ' + result;
+    return result;
+}
+
+function g_digitsToWords(text) {
+    return text.replace(/-?\d+/g, (match) => {
+        const num = parseInt(match, 10);
+        return g_numberToEnglishWords(num);
+    });
+}
+
 function g_textNormalize(input) {
   const contractions = { 
     "they're": "they are",
@@ -6469,8 +6526,7 @@ function g_textNormalize(input) {
     "dont": "do not"
 };
 
-return input
-    .normalize("NFKC")
+return g_digitsToWords(input.normalize("NFKC"))
     // 1. нормализация апострофов
     .replace(/[\u2018\u2019\u02BC\u2032]/g, "'")
 
