@@ -26,7 +26,7 @@ document.addEventListener('keydown', function(e) {
   
     if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && !e.ctrlKey && !e.metaKey) {
         e.stopImmediatePropagation();
-        
+
         if (document.getElementById('listen-mode-manual-record')?.checked) return;
 
         if (e.key === 'ArrowLeft') document.getElementById('listen-manual-repeat')?.click();
@@ -6538,8 +6538,8 @@ return g_digitsToWords(input.normalize("NFKC"))
     .toLowerCase()
 
     // Обработка неоднозначного сокращения it's
-    .replace(/\bit's\s+been\b/g, 'it has been')
-    .replace(/\bit's\b/g, 'it is')
+    .replace(/\b(he|she|it)'s\s+been\b/g, '$1 has been')
+    .replace(/\b(he|she|it)'s\b/g, '$1 is')
 
     // 3. раскрытие сокращений
     .replace(/\b[\w']+\b/g, word => contractions[word] || word)
