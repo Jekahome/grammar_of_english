@@ -1309,7 +1309,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
-                exercises: getRandomMix(exercises_it_incorrect),
+                exercises: exercises_it_incorrect,
+                is_third_length: true,
                 error_labels: it_error_labels,
                 practice_id: "a1_impersonal_sentences_with_it",
                 practice_title: "Impersonal sentences with It"

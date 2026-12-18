@@ -588,7 +588,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
-                exercises: getRandomMix(exercises_gerund_incorrect),
+                exercises: exercises_gerund_incorrect,
+                is_third_length: true,
                 error_labels: gerund_error_labels,
                 practice_id: "a1_gerund",
                 practice_title: "Gerund"

@@ -1333,7 +1333,8 @@ document.addEventListener('DOMContentLoaded', async () => {
          {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
-                exercises: getRandomMix(exercises_present_continuous_incorrect),
+                exercises: exercises_present_continuous_incorrect,
+                is_third_length: true,
                 error_labels: present_continuous_error_labels,
                 practice_id: "a1_present_continuous",
                 practice_title: "Present Continuous"

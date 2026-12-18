@@ -125,23 +125,75 @@ class GrammarAccess {
     }
 
     // Called at initialization and after Check. Merge another tab's saved successes.
-    static saveProgress(id, allKeys, successfulKeys = []) {
-        if (!this.lessons.some(lesson => lesson.id === id)) return [];
-        if (!Array.isArray(allKeys) || !allKeys.length || new Set(allKeys).size !== allKeys.length) {
+    static saveProgress(
+        id,
+        allKeys,
+        successfulKeys = [],
+        target = allKeys.length
+    ) {
+        if (!this.lessons.some(lesson => lesson.id === id)) {
+            return [];
+        }
+
+        if (
+            !Array.isArray(allKeys) ||
+            !allKeys.length ||
+            new Set(allKeys).size !== allKeys.length
+        ) {
             throw new Error('Invalid exercise identifiers');
         }
+
+        if (
+            !Number.isSafeInteger(target) ||
+            target < 1 ||
+            target > allKeys.length
+        ) {
+            throw new Error('Invalid exercise target');
+        }
+
         const data = this.#read();
-        if (!this.#canOpen(data, id)) throw new Error('This grammar lesson is locked');
+
+        if (!this.#canOpen(data, id)) {
+            throw new Error('This grammar lesson is locked');
+        }
+
         const previous = this.#entry(data, id);
-        const accepted = new Set([...previous.keys, ...successfulKeys]);
-        const keys = allKeys.filter(key => accepted.has(key));
-        const completedAt = previous.completedAt || (keys.length === allKeys.length ? new Date().toISOString() : null);
-        const row = {keys, total: allKeys.length, completedAt};
-        if (JSON.stringify(previous) !== JSON.stringify(row) || !Object.hasOwn(data.lessons, id)) {
+        const allowed = new Set(allKeys);
+
+        const keys = [
+            ...new Set([
+                ...previous.keys,
+                ...successfulKeys
+            ])
+        ]
+            .filter(key => allowed.has(key))
+            .slice(0, target);
+
+        const completedAt = previous.completedAt ||
+            (keys.length >= target
+                ? new Date().toISOString()
+                : null);
+
+        const row = {
+            keys,
+            total: target,
+            completedAt
+        };
+
+        if (
+            JSON.stringify(previous) !== JSON.stringify(row) ||
+            !Object.hasOwn(data.lessons, id)
+        ) {
             data.lessons[id] = row;
-            localStorage.setItem(this.storageKey, JSON.stringify(data));
+
+            localStorage.setItem(
+                this.storageKey,
+                JSON.stringify(data)
+            );
+
             this.#notify();
         }
+
         return keys;
     }
 

@@ -406,9 +406,10 @@ document.addEventListener('DOMContentLoaded', async () => {
         g_practice_correct_incorrect = new PracticeCorrectIncorrect({
             container: document.getElementById('correct_incorrect'),
             exercises: exercises_manner_incorrect,
+            is_third_length: false,
             error_labels: manner_error_labels,
-                practice_id: "a1_adverbs_of_manner",
-                practice_title: "Adverbs of Manner"
+            practice_id: "a1_adverbs_of_manner",
+            practice_title: "Adverbs of Manner"
         });
 
 

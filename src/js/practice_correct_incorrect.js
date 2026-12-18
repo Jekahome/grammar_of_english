@@ -28,8 +28,9 @@ class PracticeCorrectIncorrect {
     #revision = false;
     #repeat;
     #accessWarning = null;
+    #target = 0;
 
-    constructor({container, exercises = [], error_labels = {}, practice_id = null, practice_title = null}) {
+    constructor({container, exercises = [], error_labels = {}, practice_id = null, practice_title = null, is_third_length = false}) {
         if (!container) throw new Error('PracticeCorrectIncorrect: container is required');
         if (practice_id !== null && (typeof practice_id !== 'string' || !practice_id.trim() ||
             typeof practice_title !== 'string' || !practice_title.trim())) {
@@ -54,6 +55,11 @@ class PracticeCorrectIncorrect {
             this.#errors.get(type).total += 2;
         }
         this.#items = this.#items.map((item, id) => ({...item, id}));
+        this.#target = (
+            is_third_length && exercises.length > 20
+                ? Math.ceil(exercises.length / 3)
+                : exercises.length
+        ) * 2;
         if (new Set(this.#items.map(item => item.group)).size < 4) {
             throw new Error('At least four distinct correct sentences are required');
         }
@@ -334,14 +340,22 @@ class PracticeCorrectIncorrect {
     }
 
     #saveCourseProgress() {
+ 
         if (!this.#accessId || this.#revision) return true;
         try {
-            const keys = GrammarAccess.saveProgress(this.#accessId, this.#accessKeys,
-                [...this.#completed].map(id => this.#accessKeys[id]));
+            const keys = GrammarAccess.saveProgress(
+                this.#accessId,
+                this.#accessKeys,
+                [...this.#completed].map(id => this.#accessKeys[id]),
+                this.#target
+            );
             const saved = new Set(keys);
-            for (const item of this.#items) {
-                if (saved.has(this.#accessKeys[item.id])) this.#completed.add(item.id);
-            }
+
+            this.#completed = new Set(
+                this.#items
+                    .filter(item => saved.has(this.#accessKeys[item.id]))
+                    .map(item => item.id)
+            );
             this.#accessWarning?.remove();
             this.#accessWarning = null;
             return true;
@@ -378,9 +392,16 @@ class PracticeCorrectIncorrect {
     }
 
     getStatistics() {
-        const total = this.#items.length;
-        const completed = this.#completed.size;
-        return {total, completed, percent: total ? Math.floor(completed / total * 100) : 0};
+        const total = this.#target;
+        const completed = Math.min(this.#completed.size, total);
+
+        return {
+            total,
+            completed,
+            percent: total
+                ? Math.floor(completed / total * 100)
+                : 0
+        };
     }
 
     getErrorStatistics() {
@@ -467,7 +488,7 @@ class PracticeCorrectIncorrect {
     }
 
     isCompleted() {
-        return this.#completed.size === this.#items.length;
+        return this.#completed.size >= this.#target;
     }
 
     attachStatistics(callback) {

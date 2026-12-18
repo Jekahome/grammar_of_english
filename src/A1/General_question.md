@@ -657,6 +657,7 @@ document.addEventListener('DOMContentLoaded', async () => {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
                 exercises: exercises_questions_general_incorrect,
+                is_third_length: false,
                 error_labels: questions_general_error_labels,
                 practice_id: "a1_yes_no_questions",
                 practice_title: "Yes/No questions (General questions)"

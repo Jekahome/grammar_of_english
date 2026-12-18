@@ -1210,7 +1210,8 @@ document.addEventListener('DOMContentLoaded', async () => {
         {
             g_practice_correct_incorrect = new PracticeCorrectIncorrect({
                 container: document.getElementById('correct_incorrect'),
-                exercises: getRandomMix(exercises_modal_incorrect),
+                exercises: exercises_modal_incorrect,
+                is_third_length: true,
                 error_labels: modal_error_labels,
                 practice_id: "a1_modal_verbs",
                 practice_title: "Modal verbs"
