@@ -44,7 +44,7 @@
  
 > Примерный план занятий на день ([наблюдайте за своей активностью](My_Statistics.md#daily-activity)):
 > 1. Практиковаться упражнениями по грамматике ([тут](https://jekahome.github.io/grammar_of_english/A1/A1.html))
-> 2. Shadowing и писать под диктовку слушая адаптивные аудио ([тут](https://jekahome.github.io/grammar_of_english/listen/Intoduction.html))
+> 2. Shadowing и писать под диктовку слушая адаптивные аудио ([тут](https://jekahome.github.io/grammar_of_english/listen/Intoduction.html) и больше для практики понимать речь [тут](listen/A1/Topics/Listening_Practice.md))
 > 3. Практиковаться в понимании слов ([тут](https://jekahome.github.io/grammar_of_english/daily_practice/practice_understanding_words.html))
 > 4. Какой-либо вариант из перечисленных ниже 
 > 5. Практиковаться в составлении повседневных предложений о планах ([тут](https://jekahome.github.io/grammar_of_english/daily_practice/practice_your_plans.html)) .... после ознакомления с грамматикой времен

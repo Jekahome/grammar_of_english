@@ -52,11 +52,12 @@ class UserDataBackup {
         return {version: 1, lessons};
     }
 
-    static #snapshot(data, label) {
+    static #snapshot(data, label, withListening = false) {
         this.#require(this.#object(data) && this.#object(data.goals) && this.#object(data.counts),
             'Invalid activity: ' + label);
         const goals = {}, counts = {};
         for (const key of DailyActivity.goalCategories) {
+            if (key === 'listening' && !withListening) continue;
             // Historical goals may predate the current minimums of 20 and 5.
             const goal = data.goals[key], count = data.counts[key];
             this.#require(Number.isSafeInteger(goal) && goal >= 1 && goal <= 10000 &&
@@ -80,9 +81,9 @@ class UserDataBackup {
     }
 
     static #validateActivity(data) {
-        this.#require(this.#object(data) && data.version === 4 && this.#date(data.date) && this.#object(data.history),
+        this.#require(this.#object(data) && [4, 5].includes(data.version) && this.#date(data.date) && this.#object(data.history),
             'Invalid daily activity or unsupported version');
-        const current = this.#snapshot(data, data.date);
+        const current = this.#snapshot(data, data.date, data.version === 5);
         const subtitles = this.#strings(data.subtitles, 'subtitle identifiers', key => this.#subtitleKey(key));
         const planWords = this.#strings(data.planWords, 'plan words');
         this.#require(current.counts.speaking === subtitles.length && current.counts.plans === planWords.length,
@@ -90,10 +91,13 @@ class UserDataBackup {
         const history = {};
         for (const [date, day] of Object.entries(data.history)) {
             this.#require(this.#date(date), 'Invalid activity history date: ' + date);
-            history[date] = this.#snapshot(day, date);
+            // v5 history may contain pre-Listening days (both fields absent).
+            const withListening = data.version === 5 &&
+                (Object.hasOwn(day?.goals ?? {}, 'listening') || Object.hasOwn(day?.counts ?? {}, 'listening'));
+            history[date] = this.#snapshot(day, date, withListening);
         }
         history[data.date] = {goals: {...current.goals}, counts: {...current.counts}};
-        return {version: 4, history, date: data.date, ...current, subtitles, planWords};
+        return {version: data.version, history, date: data.date, ...current, subtitles, planWords};
     }
 
     static getData() {

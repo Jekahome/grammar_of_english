@@ -5,11 +5,11 @@ class DailyActivity {
     static eventName = 'daily-activity-change';
     static minGoal = 20;
     static minPlansGoal = 5;
-    static defaults = Object.freeze({grammar: 20, words: 60, speaking: 20, en_to_ru: 20, ru_to_en: 20, associations: 20, plans: 5});
-    static #legacyDefaults = Object.freeze({grammar: 20, words: 30, speaking: 20, en_to_ru: 10, ru_to_en: 10, associations: 10, plans: 5});
-    static categories = ['grammar', 'words', 'speaking', 'plans'];
+    static defaults = Object.freeze({grammar: 20, words: 60, speaking: 20, en_to_ru: 20, ru_to_en: 20, associations: 20, plans: 5, listening: 20});
+    static #legacyDefaults = Object.freeze({grammar: 20, words: 30, speaking: 20, en_to_ru: 10, ru_to_en: 10, associations: 10, plans: 5, listening: 20});
+    static categories = ['grammar', 'words', 'speaking', 'plans', 'listening'];
     static wordCategories = ['en_to_ru', 'ru_to_en', 'associations'];
-    static goalCategories = ['grammar', ...this.wordCategories, 'speaking', 'plans'];
+    static goalCategories = ['grammar', ...this.wordCategories, 'speaking', 'plans', 'listening'];
     static #fallback = null;
     
 
@@ -19,8 +19,8 @@ class DailyActivity {
     }
 
     static #empty(goals = this.defaults) {
-        return {version: 4, history: {}, date: this.today(), goals: {...goals},
-            counts: {grammar: 0, words: 0, speaking: 0, en_to_ru: 0, ru_to_en: 0, associations: 0, plans: 0}, subtitles: [], planWords: []};
+        return {version: 5, history: {}, date: this.today(), goals: {...goals},
+            counts: {grammar: 0, words: 0, speaking: 0, en_to_ru: 0, ru_to_en: 0, associations: 0, plans: 0, listening: 0}, subtitles: [], planWords: []};
     }
 
     static #validGoal(n) { return Number.isSafeInteger(n) && n >= 1 && n <= 10000; }
@@ -49,22 +49,22 @@ class DailyActivity {
         data.goals.words = this.wordCategories.reduce(
             (sum, key) => sum + data.goals[key], 0
         );
-        if (![1, 2, 3, 4].includes(raw?.version)) return data;
+        if (![1, 2, 3, 4, 5].includes(raw?.version)) return data;
         if (raw.history && typeof raw.history === 'object') {
             for (const [date, day] of Object.entries(raw.history)) {
                 if (/^\d{4}-\d{2}-\d{2}$/.test(date) && day?.goals && day?.counts) {
-                    data.history[date] = this.#snapshot(day);
+                    data.history[date] = this.#snapshot(day, raw.version >= 5 && this.#validGoal(day.goals.listening));
                 }
             }
         }
         // Preserve the last saved day even when the first visit is after midnight.
         if (raw.date !== data.date) {
             if (/^\d{4}-\d{2}-\d{2}$/.test(raw.date)) {
-                data.history[raw.date] = this.#snapshot({...raw, goals});
+                data.history[raw.date] = this.#snapshot({...raw, goals}, raw.version >= 5);
             }
             return data;
         }
-        for (const key of this.goalCategories.filter(key => key !== 'speaking' && key !== 'plans' && (raw.version >= 2 || key === 'grammar'))) {
+        for (const key of this.goalCategories.filter(key => key !== 'speaking' && key !== 'plans' && (raw.version >= 2 || key === 'grammar') && (key !== 'listening' || raw.version >= 5))) {
             const n = raw.counts?.[key];
             if (Number.isSafeInteger(n) && n >= 0) data.counts[key] = n;
         }
@@ -80,9 +80,11 @@ class DailyActivity {
         return data;
     }
 
-    static #snapshot(data) {
+    // A historical day without a Listening goal keeps its original four-direction scoring.
+    static #snapshot(data, withListening = this.#validGoal(data.goals?.listening)) {
         const goals = {}, counts = {};
         for (const key of this.goalCategories) {
+            if (key === 'listening' && !withListening) continue;
             goals[key] = this.#validGoal(data.goals?.[key]) ? data.goals[key] : this.defaults[key];
             const n = data.counts?.[key];
             counts[key] = Number.isSafeInteger(n) && n >= 0 ? n : 0;
@@ -123,11 +125,14 @@ class DailyActivity {
     }
 
     static #summarize(date, goals, counts) {
-        const progress = Object.fromEntries(this.goalCategories.map(key =>
+        const withListening = this.#validGoal(goals.listening);
+        const categories = this.categories.filter(key => key !== 'listening' || withListening);
+        const goalCategories = this.goalCategories.filter(key => key !== 'listening' || withListening);
+        const progress = Object.fromEntries(goalCategories.map(key =>
             [key, Math.min(100, counts[key] / goals[key] * 100)]));
         progress.words = this.wordCategories.reduce((sum, key) => sum + progress[key], 0) / 3;
-        return {date, goals, counts, progress,
-            percent: Math.floor(this.categories.reduce((sum, key) => sum + progress[key], 0) / this.categories.length)};
+        return {date, goals, counts, progress, categories,
+            percent: Math.floor(categories.reduce((sum, key) => sum + progress[key], 0) / categories.length)};
     }
 
     static getHistory(days = 90) {
@@ -164,6 +169,7 @@ class DailyActivity {
     }
 
     static addGrammar() { this.#increment('grammar'); }
+    static addListening() { this.#increment('listening'); }
     static addWord(category) {
         if (!this.wordCategories.includes(category)) return false;
         this.#increment(category);
@@ -218,7 +224,7 @@ class DailyActivity {
 }
 
 class DailyActivityWidget {
-    static labels = {grammar: 'Grammar', words: 'Words', speaking: 'Speaking', en_to_ru: 'En to Ru', ru_to_en: 'Ru to En', associations: 'Associations', plans: 'Plans'};
+    static labels = {grammar: 'Grammar', words: 'Words', speaking: 'Speaking', en_to_ru: 'En to Ru', ru_to_en: 'Ru to En', associations: 'Associations', plans: 'Plans', listening: 'Listening'};
 
     static mountHeader() {
         const menu = document.getElementById('menu-bar');
@@ -311,7 +317,7 @@ class DailyActivityWidget {
             title.textContent = `${day.date} — ${day.known ? day.percent + '%' : 'No data'}`;
             detail.appendChild(title);
             if (!day.counts) return;
-            for (const key of DailyActivity.categories) {
+            for (const key of day.categories) {
                 const row = document.createElement('div'); row.className = 'daily-history-row';
                 const label = document.createElement('span'); label.textContent = this.labels[key];
                 const track = document.createElement('div'); track.className = `daily-activity-track daily-activity-${key}`;
@@ -328,7 +334,7 @@ class DailyActivityWidget {
         const refresh = () => {
             const days = DailyActivity.getHistory(Number(period.value));
             const known = days.filter(d => d.known);
-            const active = known.filter(d => d.counts && DailyActivity.goalCategories.some(k => d.counts[k] > 0));
+            const active = known.filter(d => d.counts && d.categories.some(k => d.counts[k] > 0));
             const full = known.filter(d => d.percent === 100);
             const average = known.length ? Math.round(known.reduce((sum,d) => sum+d.percent,0)/known.length) : 0;
             summary.textContent = `Active days: ${active.length} / ${known.length} · Goal reached: ${full.length} · Average: ${average}%`;
@@ -341,7 +347,7 @@ class DailyActivityWidget {
                 const cell = document.createElement('button'); cell.type = 'button';
                 const level = !day.known ? 'unknown' : day.percent === 100 ? '5' : day.percent === 0 ? '0' : String(Math.min(4,Math.floor(day.percent/25)+1));
                 cell.className = `daily-history-cell level-${level}`;
-                cell.title = `${day.date}: ${day.known ? day.percent+'%' : 'No data'}` + (day.counts ? '\n'+DailyActivity.categories.map(k => `${this.labels[k]}: ${day.counts[k]}/${day.goals[k]}`).join('\n') : '');
+                cell.title = `${day.date}: ${day.known ? day.percent+'%' : 'No data'}` + (day.counts ? '\n'+day.categories.map(k => `${this.labels[k]}: ${day.counts[k]}/${day.goals[k]}`).join('\n') : '');
                 cell.setAttribute('aria-label', cell.title);
                 cell.addEventListener('mouseenter', () => showDay(day));
                 cell.addEventListener('focus', () => showDay(day));

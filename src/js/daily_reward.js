@@ -40,7 +40,7 @@ class DailyReward {
                 const today = DailyActivity.getToday();
                 // Do not unlock on a rounded percentage.
                 const earned = today.percent === 100 &&
-                    ['grammar','en_to_ru','ru_to_en','associations','speaking','plans']
+                    DailyActivity.goalCategories
                         .every(key => today.counts[key] >= today.goals[key]);
                 if (!earned) {
                     message.classList.remove('daily-joke');

@@ -358,7 +358,9 @@ body {
 .daily-history-legend { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
 .daily-history-legend > span { display: inline-flex; gap: 4px; align-items: center; }
 .daily-history-legend .daily-history-cell { display: inline-block; cursor: default; box-sizing: border-box; }
-
+.daily-activity-listening > span {
+    background: #368f9c;
+}
 
 /* Course access, independent of the existing statistics and daily activity CSS. */
 .ga-locked-main { display: none !important; }
@@ -465,3 +467,6 @@ a[data-ga-status="completed"]::before { content: '✓ '; color: #35965a; font-we
     margin-top: 4px;
     font-variant-numeric: tabular-nums;
 }
+
+
+ 

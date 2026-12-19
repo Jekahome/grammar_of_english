@@ -36,6 +36,7 @@ additional-js = [
     "src/js/practice_speaking.js",
     "src/js/textual_analysis.js",
     "src/js/practice_irregular_verbs.js",
+    "src/js/practice_listening.js",
     "src/js/compromise_v14.15.0.js",
     "src/js/lame.min.js",
     "src/js/practice_statistics.js",

@@ -182,8 +182,8 @@ class GrammarStatistics {
             card.append(this.#element('h3', item.title), this.#element('p', item.advice));
             const s = item.stats;
             card.append(this.#element('p', `${this.#accuracy(s.accuracy)} accuracy · ${s.mistakes} / ${s.attempts} mistakes`, 'gs-note'));
-            if (s.detectionMistakes > s.correctionMistakes) card.append(this.#element('p', 'Чаще возникают ошибки определения правильности. Тренируй распознавание грамматически правильной формы.', 'gs-note'));
-            else if (s.correctionMistakes > s.detectionMistakes) card.append(this.#element('p', 'Чаще возникают ошибки при исправлении. Тренируй самостоятельное построение правильной формы.', 'gs-note'));
+            if (s.detectionMistakes > s.correctionMistakes) card.append(this.#element('p', 'Чаще возникают ошибки определения правильности. Тренируйте распознавание грамматически правильной формы.', 'gs-note'));
+            else if (s.correctionMistakes > s.detectionMistakes) card.append(this.#element('p', 'Чаще возникают ошибки при исправлении. Тренируйте самостоятельное построение правильной формы.', 'gs-note'));
             const links = this.#element('div', null, 'gs-revision-links');
             for (const id of new Set([item.lesson, ...item.rows.map(r => r.id)])) {
                 if (!Object.hasOwn(this.#links, id)) continue;
