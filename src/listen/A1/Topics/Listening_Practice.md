@@ -20,11 +20,12 @@
 
 <script>
 const listening_topics_a1 = [
-    "About myself", "Family and friends", "Daily routine", "My home",
+    "About myself", 
+    /*"Family and friends", "Daily routine", "My home",
     "Housework", "Food and drinks", "Shopping and prices", "Clothes and appearance",
     "Hobbies and free time", "Time and dates", "Weather and seasons",
     "Pets and animals", "My town", "Transport", "Work and studies",
-    "Health", "Feelings and emotions", "My plans", "Holidays and birthdays"
+    "Health", "Feelings and emotions", "My plans", "Holidays and birthdays"*/
 ];
 
  

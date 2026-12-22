@@ -19,18 +19,22 @@ class PracticeListening {
     #current = null;
     #queue = [];
     #playToken = 0;
-    #playing = false;
-    #timer = null;
-    #toneContext = null;
-    #oscillator = null;
-    #utterance = null;
+    #audio = null;
     #ui = {};
     #skills = null;
 
-    constructor({container, topics = [], exercises = {}}) {
+    constructor({container, topics = [], exercises = {}, audioTopics = ['About myself']}) {
         if (!container) throw new Error('PracticeListening: container is required');
         this.#container = container;
-        this.#topics = topics;
+        // Only topics with prepared audio are shown. Add new topics to audioTopics as needed.
+        this.#topics = (topics.length ? topics : Object.keys(exercises))
+            .filter(topic => audioTopics.includes(topic));
+
+        const isGithub = window.location.hostname.includes('github.io');
+        this.path_url= isGithub
+            ? 'https://raw.githubusercontent.com/Jekahome/grammar_of_english_audio/main'
+            : '/local_audio';    
+        
         this.#exercises = exercises;
         if (typeof EditorVoice !== 'undefined' && 'webkitSpeechRecognition' in window) {
             this.#voice = new EditorVoice({
@@ -179,7 +183,9 @@ class PracticeListening {
     }
 
     #fullAnswers() {
-        const [type, start, end, answers, extra = []] = this.#current;
+        const [type, start, end, answers, fullAnswers] = this.#current;
+        // An ID immediately after short answers is also supported for complete/missing.
+        const extra = Array.isArray(fullAnswers) ? fullAnswers : [];
         if (type === 'riddle') return extra;
         return [...answers.map(answer =>
             [start, answer, end].filter(Boolean).join(' ')
@@ -363,104 +369,63 @@ class PracticeListening {
 
     #stopPlayback() {
         this.#playToken++;
-        if (this.#timer !== null) clearTimeout(this.#timer);
-        this.#timer = null;
-        if (this.#oscillator) {
-            try { this.#oscillator.stop(); } catch {}
-            this.#oscillator = null;
+        if (this.#audio) {
+            const audio = this.#audio;
+            this.#audio = null;
+            audio.onended = null;
+            audio.onerror = null;
+            audio.pause();
         }
-        if (this.#playing) window.speechSynthesis?.cancel();
-        this.#playing = false;
-        this.#utterance = null;
-        if (this.#ui.listen) this.#ui.listen.setAttribute('aria-pressed', 'false');
+        this.#ui.listen?.setAttribute('aria-pressed', 'false');
     }
 
     #listen() {
         if (!this.#current) return;
+
         this.#stopMic();
         this.#stopPlayback();
-        if (!window.speechSynthesis || !window.SpeechSynthesisUtterance) {
-            this.#ui.status.textContent = 'Audio playback is not available in this browser.';
+
+        const [type] = this.#current;
+        // ID: index 5. Also accept index 4 when complete/missing omit fullAnswers.
+        const id = this.#current[5] ?? this.#current[4];
+        if (!((typeof id === 'number' && Number.isSafeInteger(id) && id >= 0) ||
+              (typeof id === 'string' && /^\d+$/.test(id)))) {
+            this.#ui.status.textContent = 'Audio ID is missing.';
             return;
         }
-        const [type, start, end] = this.#current;
+
+        // Preserve the case of the folder name: About myself -> About_myself.
+        const topic = this.#ui.topic.value.trim().replace(/\s+/g, '_');
+        const src = `${this.path_url}/listen/A1/Topics/listening_practice/${encodeURIComponent(topic)}/${type}/${id}.opus`;
         const token = this.#playToken;
         const skills = this.#skillsForToday();
-        this.#playing = true;
+        const audio = new Audio(src);
+
+        this.#audio = audio;
         this.#ui.listen.setAttribute('aria-pressed', 'true');
         this.#ui.status.textContent = '';
-        if (type === 'missing') {
-            // Resume on the user's actual click, before asynchronous speech callbacks.
-            try {
-                const AudioContext = window.AudioContext || window.webkitAudioContext;
-                if (AudioContext) {
-                    this.#toneContext ??= new AudioContext();
-                    if (this.#toneContext.state === 'suspended') this.#toneContext.resume().catch(() => {});
-                }
-            } catch {}
-        }
-        const finish = () => {
-            if (token !== this.#playToken) return;
-            if (skills && skills === this.#skills && skills.date === (typeof LanguageSkills !== 'undefined' ? LanguageSkills.today() : DailyActivity.today()) && !skills.helped) {
+
+        audio.onended = () => {
+            if (token !== this.#playToken || this.#audio !== audio) return;
+
+            // Count listening only after the entire file has played.
+            if (skills && skills === this.#skills && skills.date ===
+                (typeof LanguageSkills !== 'undefined' ? LanguageSkills.today() : DailyActivity.today()) &&
+                !skills.helped) {
                 skills.heard = true;
             }
-            this.#playing = false;
-            this.#utterance = null;
-            this.#ui.listen.setAttribute('aria-pressed', 'false');
-        };
-        this.#speak(start, token, () => {
-            if (type !== 'missing') { finish(); return; }
-            this.#gap(token, () => {
-                if (end) this.#speak(end, token, finish);
-                else finish();
-            });
-        });
-    }
 
-    #speak(text, token, done) {
-        if (token !== this.#playToken) return;
-        if (!text.trim()) { done(); return; }
-        const utterance = new SpeechSynthesisUtterance(text);
-        utterance.lang = 'en-US';
-        utterance.rate = 0.8;
-        const voices = window.speechSynthesis.getVoices();
-        utterance.voice = voices.find(voice => voice.lang === 'en-US') ??
-            voices.find(voice => voice.lang.startsWith('en-')) ?? null;
-        utterance.onend = () => { if (token === this.#playToken) done(); };
-        utterance.onerror = () => {
-            if (token !== this.#playToken) return;
             this.#stopPlayback();
-            this.#ui.status.textContent = 'Audio playback failed. Try again.';
         };
-        this.#utterance = utterance;
-        window.speechSynthesis.speak(utterance);
-    }
 
-    #gap(token, done) {
-        if (token !== this.#playToken) return;
-        try {
-            if (this.#toneContext?.state === 'running') {
-                const ctx = this.#toneContext;
-                const oscillator = ctx.createOscillator();
-                const gain = ctx.createGain();
-                oscillator.frequency.value = 650;
-                gain.gain.value = 0.045;
-                oscillator.connect(gain);
-                gain.connect(ctx.destination);
-                oscillator.start();
-                oscillator.stop(ctx.currentTime + 0.18);
-                this.#oscillator = oscillator;
-                oscillator.onended = () => {
-                    oscillator.disconnect();
-                    gain.disconnect();
-                    if (this.#oscillator === oscillator) this.#oscillator = null;
-                };
-            }
-        } catch {}
-        // A short pause remains even if the device cannot play the tone.
-        this.#timer = setTimeout(() => {
-            this.#timer = null;
-            if (token === this.#playToken) done();
-        }, 500);
+        const onError = () => {
+            if (token !== this.#playToken || this.#audio !== audio) return;
+            this.#stopPlayback();
+            this.#ui.status.textContent = 'Audio playback failed. Check the audio file.';
+            console.error('PracticeListening: audio playback failed:', src);
+        };
+
+        audio.onerror = onError;
+        audio.play().catch(onError);
     }
 }
