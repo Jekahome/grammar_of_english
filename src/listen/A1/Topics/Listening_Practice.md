@@ -21,7 +21,8 @@
 <script>
 const listening_topics_a1 = [
     "About myself", 
-    /*"Family and friends", "Daily routine", "My home",
+    "Family and friends", 
+    /*"Daily routine", "My home",
     "Housework", "Food and drinks", "Shopping and prices", "Clothes and appearance",
     "Hobbies and free time", "Time and dates", "Weather and seasons",
     "Pets and animals", "My town", "Transport", "Work and studies",
@@ -191,7 +192,7 @@ const listening_exercises_a1 = {
         ["complete", "Which do you see more often, your friends or your family? I usually see my", "", ["friends", "family"], [],15],
         ["complete", "Would you rather meet at my house or at your house? Let's meet at", "", ["your house", "my house", "your place", "my place"], [],16],
         ["complete", "Do you want to call your friend or send a message? I want to", "", ["call", "call my friend", "send a message", "send my friend a message", "text my friend", "text", "do both"], [],17],
-        ["complete", "Would you like to visit your aunt or your uncle? I would like to visit my", "", ["aunt", "uncle", "both", "both of them"], [],18],
+        ["complete", "Would you like to visit your aunt or your uncle? I would like to visit my", "", ["aunt", "uncle", "aunt and uncle", "uncle and aunt"], [],18],
 
         // Missing words
         ["missing", "This", "my brother, Tom.", ["is"], [],0],

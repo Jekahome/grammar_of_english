@@ -23,12 +23,11 @@ class PracticeListening {
     #ui = {};
     #skills = null;
 
-    constructor({container, topics = [], exercises = {}, audioTopics = ['About myself']}) {
+    constructor({container, topics = [], exercises = {} }) {
         if (!container) throw new Error('PracticeListening: container is required');
         this.#container = container;
         // Only topics with prepared audio are shown. Add new topics to audioTopics as needed.
-        this.#topics = (topics.length ? topics : Object.keys(exercises))
-            .filter(topic => audioTopics.includes(topic));
+        this.#topics = topics;
 
         const isGithub = window.location.hostname.includes('github.io');
         this.path_url= isGithub
