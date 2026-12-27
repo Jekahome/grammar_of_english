@@ -18,6 +18,7 @@
   - [Future Simple and Be Going To](A1/Future_Simple.md)
   - [Present Continuous](A1/Present_Continuous.md)
   - [Gerund](A1/Gerund.md)  
+  - [Collocations](A1/Collocations.md)
   - [------Workbook 3------](A1/workbook_3.md) 
   - [Verbs: to do, to have](A1/to_do_to_have.md)
   - [Table of irregular verbs](A1/Irregular_verbs.md)
